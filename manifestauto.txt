@@ -1,5 +1,5 @@
 {
-  "football::chelsea-liverpool::2026-12-05T12:30:00.000Z": [
+  "cricket::jersey-united-arab-emirates::2026-12-05T03:30:00.000Z": [
     {
       "name": "Server 1",
       "url": "https://ytvs-frame.pages.dev/frame?direct-nosandbox=https://sporrtsonline.top/channels/hd/hd2.php",
