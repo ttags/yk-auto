@@ -1,352 +1,22 @@
 [
   {
-    "id": "cricket::jersey-united-arab-emirates::2026-12-05T03:30:00.000Z",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "home_team": "United Arab Emirates",
-    "home_flag": "https://flagcdn.com/w160/ae.png",
-    "away_team": "Jersey",
-    "away_flag": "https://flagcdn.com/w160/je.png",
-    "start_time": "2026-12-05T09:15:00+05:45",
-    "end_time": "2026-12-05T18:00:00+05:45"
-  },
-  {
-    "id": "cricket::canada-kuwait::2026-12-05T03:30:00.000Z",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "home_team": "Kuwait",
-    "home_flag": "https://flagcdn.com/w160/kw.png",
-    "away_team": "Canada",
-    "away_flag": "https://flagcdn.com/w160/ca.png",
-    "start_time": "2026-12-05T09:15:00+05:45",
-    "end_time": "2026-12-05T18:00:00+05:45"
-  },
-  {
-    "id": "cricket::bahrain-bhutan::2026-12-05T03:30:00.000Z",
-    "league": "Gelephu Men's T20I Series",
-    "home_team": "Bahrain",
-    "home_flag": "https://flagcdn.com/w160/bh.png",
-    "away_team": "Bhutan",
-    "away_flag": "https://flagcdn.com/w160/bt.png",
-    "start_time": "2026-12-05T09:15:00+05:45",
-    "end_time": "2026-12-05T13:15:00+05:45"
-  },
-  {
-    "id": "cricket::nepal-a-thailand::2026-12-05T07:30:00.000Z",
-    "league": "Gelephu Men's T20I Series",
-    "home_team": "Nepal A",
-    "home_flag": "https://flagcdn.com/w160/np.png",
-    "away_team": "Thailand",
-    "away_flag": "https://flagcdn.com/w160/th.png",
-    "start_time": "2026-12-05T13:15:00+05:45",
-    "end_time": "2026-12-05T17:15:00+05:45"
-  },
-  {
-    "id": "football::chelsea-liverpool::2026-12-05T12:30:00.000Z",
-    "league": "Premier League",
-    "home_team": "Chelsea",
-    "home_flag": "https://assets.footylogos.com/logos/chelsea/chelsea-logo-footylogos.svg",
-    "away_team": "Liverpool",
-    "away_flag": "https://assets.footylogos.com/logos/liverpool/liverpool-logo-footylogos.svg",
-    "start_time": "2026-12-05T18:15:00+05:45",
-    "end_time": "2026-12-05T20:15:00+05:45"
-  },
-  {
-    "id": "football::bayer-leverkusen-borussia-m-gladbach::2026-12-05T14:30:00.000Z",
-    "league": "Bundesliga",
-    "home_team": "Bayer Leverkusen",
-    "home_flag": "https://assets.footylogos.com/logos/bayer-leverkusen/bayer-leverkusen-logo-footylogos.svg",
-    "away_team": "Borussia M'gladbach",
-    "away_flag": "https://assets.footylogos.com/logos/borussia-monchengladbach/borussia-monchengladbach-logo-footylogos.svg",
-    "start_time": "2026-12-05T20:15:00+05:45",
-    "end_time": "2026-12-05T22:15:00+05:45"
-  },
-  {
-    "id": "football::mainz-05-rb-leipzig::2026-12-05T14:30:00.000Z",
-    "league": "Bundesliga",
-    "home_team": "RB Leipzig",
-    "home_flag": "https://assets.footylogos.com/logos/rb-leipzig/rb-leipzig-logo-footylogos.svg",
-    "away_team": "Mainz 05",
-    "away_flag": "https://assets.footylogos.com/logos/1-fsv-mainz-05/1-fsv-mainz-05-logo-footylogos.svg",
-    "start_time": "2026-12-05T20:15:00+05:45",
-    "end_time": "2026-12-05T22:15:00+05:45"
-  },
-  {
-    "id": "football::aston-villa-crystal-palace::2026-12-05T15:00:00.000Z",
-    "league": "Premier League",
-    "home_team": "Aston Villa",
-    "home_flag": "https://assets.footylogos.com/logos/aston-villa/aston-villa-logo-footylogos.svg",
-    "away_team": "Crystal Palace",
-    "away_flag": "https://assets.footylogos.com/logos/crystal-palace/crystal-palace-logo-footylogos.svg",
-    "start_time": "2026-12-05T20:45:00+05:45",
-    "end_time": "2026-12-05T22:45:00+05:45"
-  },
-  {
-    "id": "football::levante-rayo-vallecano::2026-12-05T15:00:00.000Z",
-    "league": "LaLiga",
-    "home_team": "Rayo Vallecano",
-    "home_flag": "https://assets.footylogos.com/logos/rayo-vallecano/rayo-vallecano-logo-footylogos.svg",
-    "away_team": "Levante",
-    "away_flag": "https://assets.footylogos.com/logos/levante-ud/levante-ud-logo-footylogos.svg",
-    "start_time": "2026-12-05T21:00:00+05:45",
-    "end_time": "2026-12-05T23:00:00+05:45"
-  },
-  {
-    "id": "football::auxerre-lille::2026-12-05T16:00:00.000Z",
-    "league": "Ligue 1",
-    "home_team": "Lille",
-    "home_flag": "https://assets.footylogos.com/logos/lille-osc/lille-osc-logo-footylogos.svg",
-    "away_team": "Auxerre",
-    "away_flag": "https://assets.footylogos.com/logos/aj-auxerre/aj-auxerre-logo-footylogos.svg",
-    "start_time": "2026-12-05T22:00:00+05:45",
-    "end_time": "2026-12-06T00:00:00+05:45"
-  },
-  {
-    "id": "football::brighton-hove-albion-nottingham-forest::2026-12-05T17:30:00.000Z",
-    "league": "Premier League",
-    "home_team": "Nottingham Forest",
-    "home_flag": "https://assets.footylogos.com/logos/nottingham-forest/nottingham-forest-logo-footylogos.svg",
-    "away_team": "Brighton & Hove Albion",
-    "away_flag": "https://assets.footylogos.com/logos/brighton-hove-albion/brighton-hove-albion-logo-footylogos.svg",
-    "start_time": "2026-12-05T23:15:00+05:45",
-    "end_time": "2026-12-06T01:15:00+05:45"
-  },
-  {
-    "id": "football::real-sociedad-villarreal::2026-12-05T17:30:00.000Z",
-    "league": "LaLiga",
-    "home_team": "Villarreal",
-    "home_flag": "https://assets.footylogos.com/logos/villarreal-cf/villarreal-cf-logo-footylogos.svg",
-    "away_team": "Real Sociedad",
-    "away_flag": "https://assets.footylogos.com/logos/real-sociedad/real-sociedad-logo-footylogos.svg",
-    "start_time": "2026-12-05T23:15:00+05:45",
-    "end_time": "2026-12-06T01:15:00+05:45"
-  },
-  {
-    "id": "football::eintracht-frankfurt-werder-bremen::2026-12-05T17:30:00.000Z",
-    "league": "Bundesliga",
-    "home_team": "Eintracht Frankfurt",
-    "home_flag": "https://assets.footylogos.com/logos/eintracht-frankfurt/eintracht-frankfurt-logo-footylogos.svg",
-    "away_team": "Werder Bremen",
-    "away_flag": "https://assets.footylogos.com/logos/werder-bremen/werder-bremen-logo-footylogos.svg",
-    "start_time": "2026-12-05T23:15:00+05:45",
-    "end_time": "2026-12-06T01:15:00+05:45"
-  },
-  {
-    "id": "football::lecce-napoli::2026-12-05T19:30:00.000Z",
-    "league": "Serie A",
-    "home_team": "Napoli",
-    "home_flag": "https://assets.footylogos.com/logos/ssc-napoli/ssc-napoli-logo-footylogos.svg",
-    "away_team": "Lecce",
-    "away_flag": "https://assets.footylogos.com/logos/us-lecce/us-lecce-logo-footylogos.svg",
-    "start_time": "2026-12-06T01:30:00+05:45",
-    "end_time": "2026-12-06T03:30:00+05:45"
-  },
-  {
-    "id": "football::le-havre-lens::2026-12-05T19:30:00.000Z",
-    "league": "Ligue 1",
-    "home_team": "Lens",
-    "home_flag": "https://assets.footylogos.com/logos/rc-lens/rc-lens-logo-footylogos.svg",
-    "away_team": "Le Havre",
-    "away_flag": "https://assets.footylogos.com/logos/le-havre-ac/le-havre-ac-logo-footylogos.svg",
-    "start_time": "2026-12-06T01:30:00+05:45",
-    "end_time": "2026-12-06T03:30:00+05:45"
-  },
-  {
-    "id": "football::angers-sco-monaco::2026-12-05T19:30:00.000Z",
-    "league": "Ligue 1",
-    "home_team": "Monaco",
-    "home_flag": "https://assets.footylogos.com/logos/as-monaco/as-monaco-logo-footylogos.svg",
-    "away_team": "Angers SCO",
-    "away_flag": "https://assets.footylogos.com/logos/angers-sco/angers-sco-logo-footylogos.svg",
-    "start_time": "2026-12-06T01:30:00+05:45",
-    "end_time": "2026-12-06T03:30:00+05:45"
-  },
-  {
-    "id": "football::lorient-strasbourg::2026-12-05T19:30:00.000Z",
-    "league": "Ligue 1",
-    "home_team": "Strasbourg",
-    "home_flag": "https://assets.footylogos.com/logos/rc-strasbourg-alsace/rc-strasbourg-alsace-logo-footylogos.svg",
-    "away_team": "Lorient",
-    "away_flag": "https://assets.footylogos.com/logos/fc-lorient/fc-lorient-logo-footylogos.svg",
-    "start_time": "2026-12-06T01:30:00+05:45",
-    "end_time": "2026-12-06T03:30:00+05:45"
-  },
-  {
-    "id": "football::brentford-manchester-city::2026-12-05T20:00:00.000Z",
-    "league": "Premier League",
-    "home_team": "Brentford",
-    "home_flag": "https://assets.footylogos.com/logos/brentford/brentford-logo-footylogos.svg",
-    "away_team": "Manchester City",
-    "away_flag": "https://assets.footylogos.com/logos/manchester-city/manchester-city-logo-footylogos.svg",
-    "start_time": "2026-12-06T01:45:00+05:45",
-    "end_time": "2026-12-06T03:45:00+05:45"
-  },
-  {
-    "id": "football::barcelona-celta-de-vigo::2026-12-05T20:00:00.000Z",
-    "league": "LaLiga",
-    "home_team": "Barcelona",
-    "home_flag": "https://assets.footylogos.com/logos/fc-barcelona/fc-barcelona-logo-footylogos.svg",
-    "away_team": "Celta de Vigo",
-    "away_flag": "https://assets.footylogos.com/logos/rc-celta/rc-celta-logo-footylogos.svg",
-    "start_time": "2026-12-06T01:45:00+05:45",
-    "end_time": "2026-12-06T03:45:00+05:45"
-  },
-  {
-    "id": "cricket::nepal-uganda::2026-12-06T03:30:00.000Z",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "home_team": "Nepal",
-    "home_flag": "https://flagcdn.com/w160/np.png",
-    "away_team": "Uganda",
-    "away_flag": "https://flagcdn.com/w160/ug.png",
-    "start_time": "2026-12-06T09:15:00+05:45",
-    "end_time": "2026-12-06T18:00:00+05:45"
-  },
-  {
-    "id": "cricket::italy-namibia::2026-12-06T03:30:00.000Z",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "home_team": "Italy",
-    "home_flag": "https://flagcdn.com/w160/it.png",
-    "away_team": "Namibia",
-    "away_flag": "https://flagcdn.com/w160/na.png",
-    "start_time": "2026-12-06T09:15:00+05:45",
-    "end_time": "2026-12-06T18:00:00+05:45"
-  },
-  {
-    "id": "football::genoa-torino::2026-12-06T11:30:00.000Z",
-    "league": "Serie A",
-    "home_team": "Genoa",
-    "home_flag": "https://assets.footylogos.com/logos/genoa-cfc/genoa-cfc-logo-footylogos.svg",
-    "away_team": "Torino",
-    "away_flag": "https://assets.footylogos.com/logos/torino-fc/torino-fc-logo-footylogos.svg",
-    "start_time": "2026-12-06T17:15:00+05:45",
-    "end_time": "2026-12-06T19:15:00+05:45"
-  },
-  {
-    "id": "football::elche-osasuna::2026-12-06T13:00:00.000Z",
-    "league": "LaLiga",
-    "home_team": "Osasuna",
-    "home_flag": "https://assets.footylogos.com/logos/ca-osasuna/ca-osasuna-logo-footylogos.svg",
-    "away_team": "Elche",
-    "away_flag": "https://assets.footylogos.com/logos/elche-cf/elche-cf-logo-footylogos.svg",
-    "start_time": "2026-12-06T18:45:00+05:45",
-    "end_time": "2026-12-06T20:45:00+05:45"
-  },
-  {
-    "id": "football::newcastle-united-sunderland::2026-12-06T14:00:00.000Z",
-    "league": "Premier League",
-    "home_team": "Newcastle United",
-    "home_flag": "https://assets.footylogos.com/logos/newcastle-united/newcastle-united-logo-footylogos.svg",
-    "away_team": "Sunderland",
-    "away_flag": "https://assets.footylogos.com/logos/sunderland/sunderland-logo-footylogos.svg",
-    "start_time": "2026-12-06T19:45:00+05:45",
-    "end_time": "2026-12-06T21:45:00+05:45"
-  },
-  {
-    "id": "football::everton-fulham::2026-12-06T14:00:00.000Z",
-    "league": "Premier League",
-    "home_team": "Everton",
-    "home_flag": "https://assets.footylogos.com/logos/everton/everton-logo-footylogos.svg",
-    "away_team": "Fulham",
-    "away_flag": "https://assets.footylogos.com/logos/fulham/fulham-logo-footylogos.svg",
-    "start_time": "2026-12-06T19:45:00+05:45",
-    "end_time": "2026-12-06T21:45:00+05:45"
-  },
-  {
-    "id": "football::atalanta-lazio::2026-12-06T14:00:00.000Z",
-    "league": "Serie A",
-    "home_team": "Lazio",
-    "home_flag": "https://assets.footylogos.com/logos/ss-lazio/ss-lazio-logo-footylogos.svg",
-    "away_team": "Atalanta",
-    "away_flag": "https://assets.footylogos.com/logos/atalanta/atalanta-logo-footylogos.svg",
-    "start_time": "2026-12-06T19:45:00+05:45",
-    "end_time": "2026-12-06T21:45:00+05:45"
-  },
-  {
-    "id": "football::borussia-dortmund-schalke-04::2026-12-06T14:30:00.000Z",
-    "league": "Bundesliga",
-    "home_team": "Schalke 04",
-    "home_flag": "https://assets.footylogos.com/logos/fc-schalke-04/fc-schalke-04-logo-footylogos.svg",
-    "away_team": "Borussia Dortmund",
-    "away_flag": "https://assets.footylogos.com/logos/borussia-dortmund/borussia-dortmund-logo-footylogos.svg",
-    "start_time": "2026-12-06T20:15:00+05:45",
-    "end_time": "2026-12-06T22:15:00+05:45"
-  },
-  {
-    "id": "football::athletic-club-real-madrid::2026-12-06T15:00:00.000Z",
-    "league": "LaLiga",
-    "home_team": "Athletic Club",
-    "home_flag": "https://assets.footylogos.com/logos/athletic-club/athletic-club-logo-footylogos.svg",
-    "away_team": "Real Madrid",
-    "away_flag": "https://assets.footylogos.com/logos/real-madrid/real-madrid-logo-footylogos.svg",
-    "start_time": "2026-12-06T21:00:00+05:45",
-    "end_time": "2026-12-06T23:00:00+05:45"
-  },
-  {
-    "id": "football::juventus-udinese::2026-12-06T17:00:00.000Z",
-    "league": "Serie A",
-    "home_team": "Juventus",
-    "home_flag": "https://assets.footylogos.com/logos/juventus/juventus-logo-footylogos.svg",
-    "away_team": "Udinese",
-    "away_flag": "https://assets.footylogos.com/logos/udinese/udinese-logo-footylogos.svg",
-    "start_time": "2026-12-06T22:45:00+05:45",
-    "end_time": "2026-12-07T00:45:00+05:45"
-  },
-  {
-    "id": "football::getafe-valencia::2026-12-06T17:30:00.000Z",
-    "league": "LaLiga",
-    "home_team": "Getafe",
-    "home_flag": "https://assets.footylogos.com/logos/getafe-cf/getafe-cf-logo-footylogos.svg",
-    "away_team": "Valencia",
-    "away_flag": "https://assets.footylogos.com/logos/valencia-cf/valencia-cf-logo-footylogos.svg",
-    "start_time": "2026-12-06T23:15:00+05:45",
-    "end_time": "2026-12-07T01:15:00+05:45"
-  },
-  {
-    "id": "football::nice-olympique-marseille::2026-12-06T19:30:00.000Z",
-    "league": "Ligue 1",
-    "home_team": "Olympique Marseille",
-    "home_flag": "https://assets.footylogos.com/logos/olympique-marseille/olympique-marseille-logo-footylogos.svg",
-    "away_team": "Nice",
-    "away_flag": "https://assets.footylogos.com/logos/ogc-nice/ogc-nice-logo-footylogos.svg",
-    "start_time": "2026-12-07T01:30:00+05:45",
-    "end_time": "2026-12-07T03:30:00+05:45"
-  },
-  {
-    "id": "football::milan-parma::2026-12-06T19:30:00.000Z",
-    "league": "Serie A",
-    "home_team": "Milan",
-    "home_flag": "https://assets.footylogos.com/logos/ac-milan/ac-milan-logo-footylogos.svg",
-    "away_team": "Parma",
-    "away_flag": "https://assets.footylogos.com/logos/parma-calcio/parma-calcio-logo-footylogos.svg",
-    "start_time": "2026-12-07T01:30:00+05:45",
-    "end_time": "2026-12-07T03:30:00+05:45"
-  },
-  {
-    "id": "football::atletico-madrid-real-betis::2026-12-06T20:00:00.000Z",
-    "league": "LaLiga",
-    "home_team": "Atlético Madrid",
-    "home_flag": "https://assets.footylogos.com/logos/atletico-madrid/atletico-madrid-logo-footylogos.svg",
-    "away_team": "Real Betis",
-    "away_flag": "https://assets.footylogos.com/logos/real-betis/real-betis-logo-footylogos.svg",
-    "start_time": "2026-12-07T01:45:00+05:45",
-    "end_time": "2026-12-07T03:45:00+05:45"
-  },
-  {
-    "id": "cricket::jersey-kuwait::2026-12-07T03:30:00.000Z",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "home_team": "Kuwait",
-    "home_flag": "https://flagcdn.com/w160/kw.png",
-    "away_team": "Jersey",
-    "away_flag": "https://flagcdn.com/w160/je.png",
-    "start_time": "2026-12-07T09:15:00+05:45",
-    "end_time": "2026-12-07T18:00:00+05:45"
-  },
-  {
-    "id": "cricket::canada-united-arab-emirates::2026-12-07T03:30:00.000Z",
+    "id": "cricket::canada-united-arab-emirates::2026-12-07T03:00:00.000Z",
     "league": "ICC Cricket World Cup Qualifier Play-off",
     "home_team": "Canada",
     "home_flag": "https://flagcdn.com/w160/ca.png",
     "away_team": "United Arab Emirates",
     "away_flag": "https://flagcdn.com/w160/ae.png",
-    "start_time": "2026-12-07T09:15:00+05:45",
+    "start_time": "2026-12-07T09:00:00+05:45",
+    "end_time": "2026-12-07T18:00:00+05:45"
+  },
+  {
+    "id": "cricket::jersey-kuwait::2026-12-07T03:00:00.000Z",
+    "league": "ICC Cricket World Cup Qualifier Play-off",
+    "home_team": "Kuwait",
+    "home_flag": "https://flagcdn.com/w160/kw.png",
+    "away_team": "Jersey",
+    "away_flag": "https://flagcdn.com/w160/je.png",
+    "start_time": "2026-12-07T09:00:00+05:45",
     "end_time": "2026-12-07T18:00:00+05:45"
   },
   {
@@ -368,5 +38,65 @@
     "away_flag": "https://flagcdn.com/w160/th.png",
     "start_time": "2026-12-07T13:15:00+05:45",
     "end_time": "2026-12-07T17:15:00+05:45"
+  },
+  {
+    "id": "cricket::bangladesh-south-africa::2026-12-07T11:30:00.000Z",
+    "league": "Bangladesh Tour of South Africa",
+    "home_team": "South Africa",
+    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/382700/382733.png",
+    "away_team": "Bangladesh",
+    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/341400/341456.png",
+    "start_time": "2026-12-07T17:15:00+05:45",
+    "end_time": "2026-12-08T01:15:00+05:45"
+  },
+  {
+    "id": "cricket::gulf-giants-mi-emirates::2026-12-07T14:30:00.000Z",
+    "league": "ILT20 2026",
+    "home_team": "Gulf Giants",
+    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/411100/411154.png",
+    "away_team": "MI Emirates",
+    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/344000/344077.png",
+    "start_time": "2026-12-07T20:15:00+05:45",
+    "end_time": "2026-12-08T00:15:00+05:45"
+  },
+  {
+    "id": "football::sassuolo-venezia::2026-12-07T17:30:00.000Z",
+    "league": "Serie A",
+    "home_team": "Venezia",
+    "home_flag": "https://assets.footylogos.com/logos/venezia-fc/venezia-fc-logo-footylogos.svg",
+    "away_team": "Sassuolo",
+    "away_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/GoeTFIVAZLA5JWk0-A6B0A_96x96.png",
+    "start_time": "2026-12-07T23:15:00+05:45",
+    "end_time": "2026-12-08T01:15:00+05:45"
+  },
+  {
+    "id": "football::cagliari-fiorentina::2026-12-07T19:30:00.000Z",
+    "league": "Serie A",
+    "home_team": "Fiorentina",
+    "home_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/h-HS2cEVCwMJZFSlwYeWmA_96x96.png",
+    "away_team": "Cagliari",
+    "away_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/e9XfySyGdfyJ4UzEkYwENw_96x96.png",
+    "start_time": "2026-12-08T01:30:00+05:45",
+    "end_time": "2026-12-08T03:30:00+05:45"
+  },
+  {
+    "id": "cricket::bahrain-nepal-a::2026-12-08T03:30:00.000Z",
+    "league": "Gelephu Men's T20I Series",
+    "home_team": "Nepal A",
+    "home_flag": "https://flagcdn.com/w160/np.png",
+    "away_team": "Bahrain",
+    "away_flag": "https://flagcdn.com/w160/bh.png",
+    "start_time": "2026-12-08T09:15:00+05:45",
+    "end_time": "2026-12-08T13:15:00+05:45"
+  },
+  {
+    "id": "cricket::bhutan-maldives::2026-12-08T07:30:00.000Z",
+    "league": "Gelephu Men's T20I Series",
+    "home_team": "Maldives",
+    "home_flag": "https://flagcdn.com/w160/mv.png",
+    "away_team": "Bhutan",
+    "away_flag": "https://flagcdn.com/w160/bt.png",
+    "start_time": "2026-12-08T13:15:00+05:45",
+    "end_time": "2026-12-08T17:15:00+05:45"
   }
 ]
