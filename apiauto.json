@@ -37,7 +37,7 @@
     "away_team": "Thailand",
     "away_flag": "https://flagcdn.com/w160/th.png",
     "start_time": "2026-12-07T13:15:00+05:45",
-    "end_time": "2026-12-07T17:15:00+05:45"
+    "end_time": "2026-12-07T13:55:00+05:45"
   },
   {
     "id": "cricket::bangladesh-south-africa::2026-12-07T11:30:00.000Z",
@@ -78,6 +78,16 @@
     "away_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/e9XfySyGdfyJ4UzEkYwENw_96x96.png",
     "start_time": "2026-12-08T01:30:00+05:45",
     "end_time": "2026-12-08T03:30:00+05:45"
+  },
+  {
+    "id": "football::malaga-sevilla::2026-12-07T20:00:00.000Z",
+    "league": "LaLiga",
+    "home_team": "Sevilla",
+    "home_flag": "https://img.singhs.com.np/team/8302.png",
+    "away_team": "Málaga",
+    "away_flag": "https://img.singhs.com.np/team/9864.png",
+    "start_time": "2026-12-08T01:45:00+05:45",
+    "end_time": "2026-12-08T01:47:12+05:45"
   },
   {
     "id": "cricket::bahrain-nepal-a::2026-12-08T03:30:00.000Z",
