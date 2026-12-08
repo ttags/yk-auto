@@ -200,12 +200,42 @@
     "end_time": "2026-12-09T01:30:00+05:45"
   },
   {
+    "id": "football::aluron-cmc-warta-zawiercie-cv-guaguas::2026-12-08T17:00:00.000Z",
+    "league": "Champions League",
+    "home_team": "Aluron CMC Warta Zawiercie",
+    "home_flag": "https://img.sofascore.com/api/v1/team/209571/image",
+    "away_team": "CV Guaguas",
+    "away_flag": "https://img.sofascore.com/api/v1/team/363296/image",
+    "start_time": "2026-12-08T23:00:00+05:45",
+    "end_time": "2026-12-09T01:00:00+05:45"
+  },
+  {
+    "id": "football::ao-panathinaikos-galatasaray::2026-12-08T17:00:00.000Z",
+    "league": "Champions League",
+    "home_team": "Galatasaray",
+    "home_flag": "https://img.sofascore.com/api/v1/team/57511/image",
+    "away_team": "AO Panathinaikos",
+    "away_flag": "https://img.sofascore.com/api/v1/team/25954/image",
+    "start_time": "2026-12-08T23:00:00+05:45",
+    "end_time": "2026-12-09T01:00:00+05:45"
+  },
+  {
     "id": "football::futbol-club-barcelona-rcd-espanyol-de-barcelona::2026-12-08T17:00:00.000Z",
     "league": "Liga F Moeve",
     "home_team": "Fútbol Club Barcelona",
     "home_flag": "https://img.sofascore.com/api/v1/team/77889/image",
     "away_team": "RCD Espanyol de Barcelona",
     "away_flag": "https://img.sofascore.com/api/v1/team/38323/image",
+    "start_time": "2026-12-08T23:00:00+05:45",
+    "end_time": "2026-12-09T01:00:00+05:45"
+  },
+  {
+    "id": "football::karmiotissa-polemidion-nea-salamina-famagusta::2026-12-08T17:00:00.000Z",
+    "league": "Cyprus League by Stoiximan",
+    "home_team": "Nea Salamina Famagusta",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3399/image",
+    "away_team": "Karmiotissa Polemidion",
+    "away_flag": "https://img.sofascore.com/api/v1/team/120838/image",
     "start_time": "2026-12-08T23:00:00+05:45",
     "end_time": "2026-12-09T01:00:00+05:45"
   },
@@ -338,6 +368,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/6889/image",
     "start_time": "2026-12-09T01:00:00+05:45",
     "end_time": "2026-12-09T04:00:00+05:45"
+  },
+  {
+    "id": "football::cucine-lube-civitanova-itas-trentino::2026-12-08T19:30:00.000Z",
+    "league": "Champions League",
+    "home_team": "Cucine Lube Civitanova",
+    "home_flag": "https://img.sofascore.com/api/v1/team/24222/image",
+    "away_team": "Itas Trentino",
+    "away_flag": "https://img.sofascore.com/api/v1/team/24221/image",
+    "start_time": "2026-12-09T01:30:00+05:45",
+    "end_time": "2026-12-09T03:30:00+05:45"
   },
   {
     "id": "unknown::croatia-netherlands::2026-12-08T19:30:00.000Z",
@@ -786,6 +826,16 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/271240/image",
     "away_team": "North Dakota Fighting Hawks",
     "away_flag": "https://img.sofascore.com/api/v1/team/271046/image",
+    "start_time": "2026-12-09T07:00:00+05:45",
+    "end_time": "2026-12-09T09:30:00+05:45"
+  },
+  {
+    "id": "basketball::nebraska-cornhuskers-penn-st-nittany-lions::2026-12-09T01:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Penn St Nittany Lions",
+    "home_flag": "https://img.sofascore.com/api/v1/team/49856/image",
+    "away_team": "Nebraska Cornhuskers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/86762/image",
     "start_time": "2026-12-09T07:00:00+05:45",
     "end_time": "2026-12-09T09:30:00+05:45"
   },
