@@ -170,6 +170,16 @@
     "end_time": "2026-12-09T01:00:00+05:45"
   },
   {
+    "id": "unknown::romania-switzerland::2026-12-08T16:30:00.000Z",
+    "league": "European Championship Women",
+    "home_team": "Switzerland",
+    "home_flag": "https://img.sofascore.com/api/v1/team/38452/image",
+    "away_team": "Romania",
+    "away_flag": "https://img.sofascore.com/api/v1/team/6873/image",
+    "start_time": "2026-12-08T22:30:00+05:45",
+    "end_time": "2026-12-09T01:30:00+05:45"
+  },
+  {
     "id": "basketball::bv-chemnitz-99-klaipedos-neptunas::2026-12-08T17:00:00.000Z",
     "league": "Eurocup",
     "home_team": "Klaipėdos Neptūnas",
@@ -198,6 +208,26 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/38323/image",
     "start_time": "2026-12-08T23:00:00+05:45",
     "end_time": "2026-12-09T01:00:00+05:45"
+  },
+  {
+    "id": "unknown::austria-czechia::2026-12-08T17:00:00.000Z",
+    "league": "European Championship Women",
+    "home_team": "Austria",
+    "home_flag": "https://img.sofascore.com/api/v1/team/6883/image",
+    "away_team": "Czechia",
+    "away_flag": "https://img.sofascore.com/api/v1/team/38453/image",
+    "start_time": "2026-12-08T23:00:00+05:45",
+    "end_time": "2026-12-09T02:00:00+05:45"
+  },
+  {
+    "id": "unknown::germany-slovakia::2026-12-08T17:00:00.000Z",
+    "league": "European Championship Women",
+    "home_team": "Slovakia",
+    "home_flag": "https://img.sofascore.com/api/v1/team/38459/image",
+    "away_team": "Germany",
+    "away_flag": "https://img.sofascore.com/api/v1/team/6887/image",
+    "start_time": "2026-12-08T23:00:00+05:45",
+    "end_time": "2026-12-09T02:00:00+05:45"
   },
   {
     "id": "basketball::peristeri-bc-ucam-murcia::2026-12-08T17:30:00.000Z",
@@ -298,6 +328,36 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/174558/image",
     "start_time": "2026-12-09T01:00:00+05:45",
     "end_time": "2026-12-09T03:30:00+05:45"
+  },
+  {
+    "id": "unknown::north-macedonia-norway::2026-12-08T19:00:00.000Z",
+    "league": "European Championship Women",
+    "home_team": "North Macedonia",
+    "home_flag": "https://img.sofascore.com/api/v1/team/6886/image",
+    "away_team": "Norway",
+    "away_flag": "https://img.sofascore.com/api/v1/team/6889/image",
+    "start_time": "2026-12-09T01:00:00+05:45",
+    "end_time": "2026-12-09T04:00:00+05:45"
+  },
+  {
+    "id": "unknown::croatia-netherlands::2026-12-08T19:30:00.000Z",
+    "league": "European Championship Women",
+    "home_team": "Croatia",
+    "home_flag": "https://img.sofascore.com/api/v1/team/6884/image",
+    "away_team": "Netherlands",
+    "away_flag": "https://img.sofascore.com/api/v1/team/6871/image",
+    "start_time": "2026-12-09T01:30:00+05:45",
+    "end_time": "2026-12-09T04:30:00+05:45"
+  },
+  {
+    "id": "unknown::serbia-sweden::2026-12-08T19:30:00.000Z",
+    "league": "European Championship Women",
+    "home_team": "Serbia",
+    "home_flag": "https://img.sofascore.com/api/v1/team/6890/image",
+    "away_team": "Sweden",
+    "away_flag": "https://img.sofascore.com/api/v1/team/6875/image",
+    "start_time": "2026-12-09T01:30:00+05:45",
+    "end_time": "2026-12-09T04:30:00+05:45"
   },
   {
     "id": "football::aek-athens-galatasaray::2026-12-08T20:00:00.000Z",
