@@ -50,6 +50,66 @@
     "end_time": "2026-12-09T03:30:00+05:45"
   },
   {
+    "id": "football::accrington-stanley-tranmere-rovers::2026-12-08T19:00:00.000Z",
+    "league": "Football League Trophy",
+    "home_team": "Accrington Stanley",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187/image",
+    "away_team": "Tranmere Rovers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/51/image",
+    "start_time": "2026-12-09T01:00:00+05:45",
+    "end_time": "2026-12-09T03:00:00+05:45"
+  },
+  {
+    "id": "football::brentford-u21-oxford-united::2026-12-08T19:00:00.000Z",
+    "league": "Football League Trophy",
+    "home_team": "Oxford United",
+    "home_flag": "https://img.sofascore.com/api/v1/team/95/image",
+    "away_team": "Brentford U21",
+    "away_flag": "https://img.sofascore.com/api/v1/team/457809/image",
+    "start_time": "2026-12-09T01:00:00+05:45",
+    "end_time": "2026-12-09T03:00:00+05:45"
+  },
+  {
+    "id": "football::cambridge-united-exeter-city::2026-12-08T19:00:00.000Z",
+    "league": "Football League Trophy",
+    "home_team": "Cambridge United",
+    "home_flag": "https://img.sofascore.com/api/v1/team/63/image",
+    "away_team": "Exeter City",
+    "away_flag": "https://img.sofascore.com/api/v1/team/86/image",
+    "start_time": "2026-12-09T01:00:00+05:45",
+    "end_time": "2026-12-09T03:00:00+05:45"
+  },
+  {
+    "id": "football::chelsea-u21-milton-keynes-dons::2026-12-08T19:00:00.000Z",
+    "league": "Football League Trophy",
+    "home_team": "Milton Keynes Dons",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4/image",
+    "away_team": "Chelsea U21",
+    "away_flag": "https://img.sofascore.com/api/v1/team/36539/image",
+    "start_time": "2026-12-09T01:00:00+05:45",
+    "end_time": "2026-12-09T03:00:00+05:45"
+  },
+  {
+    "id": "football::chesterfield-oldham-athletic::2026-12-08T19:00:00.000Z",
+    "league": "Football League Trophy",
+    "home_team": "Chesterfield",
+    "home_flag": "https://img.sofascore.com/api/v1/team/68/image",
+    "away_team": "Oldham Athletic",
+    "away_flag": "https://img.sofascore.com/api/v1/team/65/image",
+    "start_time": "2026-12-09T01:00:00+05:45",
+    "end_time": "2026-12-09T03:00:00+05:45"
+  },
+  {
+    "id": "football::huddersfield-town-newcastle-united-u21::2026-12-08T19:00:00.000Z",
+    "league": "Football League Trophy",
+    "home_team": "Huddersfield Town",
+    "home_flag": "https://img.sofascore.com/api/v1/team/59/image",
+    "away_team": "Newcastle United U21",
+    "away_flag": "https://img.sofascore.com/api/v1/team/43511/image",
+    "start_time": "2026-12-09T01:00:00+05:45",
+    "end_time": "2026-12-09T03:00:00+05:45"
+  },
+  {
     "id": "unknown::north-macedonia-norway::2026-12-08T19:00:00.000Z",
     "league": "European Championship Women",
     "home_team": "North Macedonia",
