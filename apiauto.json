@@ -1,5 +1,15 @@
 [
   {
+    "id": "football::madrid-cff-real-madrid::2026-12-08T18:00:00.000Z",
+    "league": "Liga F Moeve",
+    "home_team": "Real Madrid",
+    "home_flag": "https://img.sofascore.com/api/v1/team/305051/image",
+    "away_team": "Madrid CFF",
+    "away_flag": "https://img.sofascore.com/api/v1/team/253896/image",
+    "start_time": "2026-12-09T00:00:00+05:45",
+    "end_time": "2026-12-09T02:00:00+05:45"
+  },
+  {
     "id": "football::aston-villa-paris-saint-germain::2026-12-08T20:00:00.000Z",
     "league": "🏆UEFA Champions League",
     "home_team": "Paris Saint-Germain",
@@ -150,6 +160,26 @@
     "end_time": "2026-12-09T18:00:00+05:45"
   },
   {
+    "id": "football::borneo-fc-samarinda-kuching-city::2026-12-09T11:30:00.000Z",
+    "league": "ASEAN Club Championship",
+    "home_team": "Kuching City",
+    "home_flag": "https://img.sofascore.com/api/v1/team/338334/image",
+    "away_team": "Borneo FC Samarinda",
+    "away_flag": "https://img.sofascore.com/api/v1/team/189945/image",
+    "start_time": "2026-12-09T17:30:00+05:45",
+    "end_time": "2026-12-09T19:30:00+05:45"
+  },
+  {
+    "id": "football::cong-an-ho-chi-minh-city-tampines-rovers::2026-12-09T11:30:00.000Z",
+    "league": "ASEAN Club Championship",
+    "home_team": "Tampines Rovers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3043/image",
+    "away_team": "Công An Hồ Chí Minh City",
+    "away_flag": "https://img.sofascore.com/api/v1/team/33120/image",
+    "start_time": "2026-12-09T17:30:00+05:45",
+    "end_time": "2026-12-09T19:30:00+05:45"
+  },
+  {
     "id": "football::fc-goa-odisha-fc::2026-12-09T11:30:00.000Z",
     "league": "Indian Super League",
     "home_team": "Odisha FC",
@@ -158,6 +188,56 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/174594/image",
     "start_time": "2026-12-09T17:30:00+05:45",
     "end_time": "2026-12-09T19:30:00+05:45"
+  },
+  {
+    "id": "football::manila-digger-fc-ratchaburi::2026-12-09T12:00:00.000Z",
+    "league": "ASEAN Club Championship",
+    "home_team": "Ratchaburi",
+    "home_flag": "https://img.sofascore.com/api/v1/team/85743/image",
+    "away_team": "Manila Digger FC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/512469/image",
+    "start_time": "2026-12-09T18:00:00+05:45",
+    "end_time": "2026-12-09T20:00:00+05:45"
+  },
+  {
+    "id": "football::arsenal-u19-real-madrid-u19::2026-12-09T13:00:00.000Z",
+    "league": "UEFA Youth League",
+    "home_team": "Arsenal U19",
+    "home_flag": "https://img.sofascore.com/api/v1/team/90120/image",
+    "away_team": "Real Madrid U19",
+    "away_flag": "https://img.sofascore.com/api/v1/team/120854/image",
+    "start_time": "2026-12-09T19:00:00+05:45",
+    "end_time": "2026-12-09T21:00:00+05:45"
+  },
+  {
+    "id": "football::al-jazira-arkadag-fk::2026-12-09T14:00:00.000Z",
+    "league": "AFC Champions League Two",
+    "home_team": "Arkadag FK",
+    "home_flag": "https://img.sofascore.com/api/v1/team/469420/image",
+    "away_team": "Al-Jazira",
+    "away_flag": "https://img.sofascore.com/api/v1/team/8090/image",
+    "start_time": "2026-12-09T19:45:00+05:45",
+    "end_time": "2026-12-09T21:45:00+05:45"
+  },
+  {
+    "id": "football::al-muharraq-sc-gol-gohar-sirjan::2026-12-09T14:00:00.000Z",
+    "league": "AFC Champions League Two",
+    "home_team": "Gol Gohar Sirjan",
+    "home_flag": "https://img.sofascore.com/api/v1/team/275525/image",
+    "away_team": "Al-Muharraq SC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/45474/image",
+    "start_time": "2026-12-09T19:45:00+05:45",
+    "end_time": "2026-12-09T21:45:00+05:45"
+  },
+  {
+    "id": "football::bengaluru-fc-mohun-bagan-super-giant::2026-12-09T14:00:00.000Z",
+    "league": "Indian Super League",
+    "home_team": "Mohun Bagan Super Giant",
+    "home_flag": "https://img.sofascore.com/api/v1/team/370834/image",
+    "away_team": "Bengaluru FC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/118670/image",
+    "start_time": "2026-12-09T20:00:00+05:45",
+    "end_time": "2026-12-09T22:00:00+05:45"
   },
   {
     "id": "cricket::abu-dhabi-knight-riders-sharjah-warriorz::2026-12-09T14:30:00.000Z",
@@ -180,6 +260,66 @@
     "end_time": "2026-12-10T00:30:00+05:45"
   },
   {
+    "id": "football::al-faisaly-sc-al-nahda-sc::2026-12-09T16:00:00.000Z",
+    "league": "AFC Champions League Two",
+    "home_team": "Al Nahda SC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/40648/image",
+    "away_team": "Al Faisaly SC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/47482/image",
+    "start_time": "2026-12-09T22:00:00+05:45",
+    "end_time": "2026-12-10T00:00:00+05:45"
+  },
+  {
+    "id": "football::al-khaldiya-al-kuwait-sc::2026-12-09T16:00:00.000Z",
+    "league": "AFC Champions League Two",
+    "home_team": "Al Khaldiya",
+    "home_flag": "https://img.sofascore.com/api/v1/team/371631/image",
+    "away_team": "Al Kuwait SC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/32525/image",
+    "start_time": "2026-12-09T22:00:00+05:45",
+    "end_time": "2026-12-10T00:00:00+05:45"
+  },
+  {
+    "id": "football::al-rayyan-al-taawoun::2026-12-09T16:00:00.000Z",
+    "league": "AFC Champions League Two",
+    "home_team": "Al-Rayyan",
+    "home_flag": "https://img.sofascore.com/api/v1/team/40660/image",
+    "away_team": "Al-Taawoun",
+    "away_flag": "https://img.sofascore.com/api/v1/team/56021/image",
+    "start_time": "2026-12-09T22:00:00+05:45",
+    "end_time": "2026-12-10T00:00:00+05:45"
+  },
+  {
+    "id": "football::al-wahda-fc-nasaf-qarshi::2026-12-09T16:00:00.000Z",
+    "league": "AFC Champions League Two",
+    "home_team": "Al-Wahda FC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/264115/image",
+    "away_team": "Nasaf Qarshi",
+    "away_flag": "https://img.sofascore.com/api/v1/team/34017/image",
+    "start_time": "2026-12-09T22:00:00+05:45",
+    "end_time": "2026-12-10T00:00:00+05:45"
+  },
+  {
+    "id": "football::cd-toluca-palmeiras::2026-12-09T17:00:00.000Z",
+    "league": "FIFA Intercontinental Cup",
+    "home_team": "Palmeiras",
+    "home_flag": "https://img.sofascore.com/api/v1/team/1963/image",
+    "away_team": "CD Toluca",
+    "away_flag": "https://img.sofascore.com/api/v1/team/1931/image",
+    "start_time": "2026-12-09T23:00:00+05:45",
+    "end_time": "2026-12-10T01:00:00+05:45"
+  },
+  {
+    "id": "football::real-club-deportivo-de-a-coruna-real-sociedad::2026-12-09T17:00:00.000Z",
+    "league": "Liga F Moeve",
+    "home_team": "Real Club Deportivo de A Coruña",
+    "home_flag": "https://img.sofascore.com/api/v1/team/262253/image",
+    "away_team": "Real Sociedad",
+    "away_flag": "https://img.sofascore.com/api/v1/team/77897/image",
+    "start_time": "2026-12-09T23:00:00+05:45",
+    "end_time": "2026-12-10T01:00:00+05:45"
+  },
+  {
     "id": "football::como-real-betis::2026-12-09T17:30:00.000Z",
     "league": "UEFA Champions League",
     "home_team": "Real Betis",
@@ -187,7 +327,7 @@
     "away_team": "Como",
     "away_flag": "https://assets.footylogos.com/logos/como-1907/como-1907-logo-footylogos.svg",
     "start_time": "2026-12-09T23:30:00+05:45",
-    "end_time": "2026-12-10T01:30:00+05:45"
+    "end_time": "2026-12-10T01:45:00+05:45"
   },
   {
     "id": "football::shakhtar-donetsk-slovan-bratislava::2026-12-09T17:30:00.000Z",
@@ -197,7 +337,87 @@
     "away_team": "Shakhtar Donetsk",
     "away_flag": "https://assets.footylogos.com/logos/shakhtar-donetsk/shakhtar-donetsk-logo-footylogos.svg",
     "start_time": "2026-12-09T23:30:00+05:45",
-    "end_time": "2026-12-10T01:30:00+05:45"
+    "end_time": "2026-12-10T01:45:00+05:45"
+  },
+  {
+    "id": "football::hellas-verona-us-avellino-1912::2026-12-09T18:00:00.000Z",
+    "league": "Serie B",
+    "home_team": "Hellas Verona",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2701/image",
+    "away_team": "US Avellino 1912",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2730/image",
+    "start_time": "2026-12-10T00:00:00+05:45",
+    "end_time": "2026-12-10T02:00:00+05:45"
+  },
+  {
+    "id": "football::logrono-united-sd-eibar::2026-12-09T18:00:00.000Z",
+    "league": "Liga F Moeve",
+    "home_team": "SD Eibar",
+    "home_flag": "https://img.sofascore.com/api/v1/team/362904/image",
+    "away_team": "Logroño United",
+    "away_flag": "https://img.sofascore.com/api/v1/team/861598/image",
+    "start_time": "2026-12-10T00:00:00+05:45",
+    "end_time": "2026-12-10T02:00:00+05:45"
+  },
+  {
+    "id": "football::arezzo-cesena::2026-12-09T19:00:00.000Z",
+    "league": "Serie B",
+    "home_team": "Arezzo",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2731/image",
+    "away_team": "Cesena",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2742/image",
+    "start_time": "2026-12-10T01:00:00+05:45",
+    "end_time": "2026-12-10T03:00:00+05:45"
+  },
+  {
+    "id": "football::athletic-club-rayo-vallecano::2026-12-09T19:00:00.000Z",
+    "league": "LaLiga",
+    "home_team": "Rayo Vallecano",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2818/image",
+    "away_team": "Athletic Club",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2825/image",
+    "start_time": "2026-12-10T01:00:00+05:45",
+    "end_time": "2026-12-10T03:00:00+05:45"
+  },
+  {
+    "id": "football::catanzaro-virtus-entella::2026-12-09T19:00:00.000Z",
+    "league": "Serie B",
+    "home_team": "Catanzaro",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2796/image",
+    "away_team": "Virtus Entella",
+    "away_flag": "https://img.sofascore.com/api/v1/team/43680/image",
+    "start_time": "2026-12-10T01:00:00+05:45",
+    "end_time": "2026-12-10T03:00:00+05:45"
+  },
+  {
+    "id": "football::cremonese-palermo::2026-12-09T19:00:00.000Z",
+    "league": "Serie B",
+    "home_team": "Palermo",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2715/image",
+    "away_team": "Cremonese",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2761/image",
+    "start_time": "2026-12-10T01:00:00+05:45",
+    "end_time": "2026-12-10T03:00:00+05:45"
+  },
+  {
+    "id": "football::empoli-sudtirol::2026-12-09T19:00:00.000Z",
+    "league": "Serie B",
+    "home_team": "Empoli",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2705/image",
+    "away_team": "Südtirol",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2760/image",
+    "start_time": "2026-12-10T01:00:00+05:45",
+    "end_time": "2026-12-10T03:00:00+05:45"
+  },
+  {
+    "id": "football::granada-club-de-futbol-sevilla-fc::2026-12-09T19:00:00.000Z",
+    "league": "Liga F Moeve",
+    "home_team": "Sevilla FC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/77903/image",
+    "away_team": "Granada Club de Fútbol",
+    "away_flag": "https://img.sofascore.com/api/v1/team/114819/image",
+    "start_time": "2026-12-10T01:00:00+05:45",
+    "end_time": "2026-12-10T03:00:00+05:45"
   },
   {
     "id": "football::arsenal-real-madrid::2026-12-09T20:00:00.000Z",
@@ -207,7 +427,7 @@
     "away_team": "Real Madrid",
     "away_flag": "https://assets.footylogos.com/logos/real-madrid/real-madrid-logo-footylogos.svg",
     "start_time": "2026-12-10T01:45:00+05:45",
-    "end_time": "2026-12-10T03:45:00+05:45"
+    "end_time": "2026-12-10T04:00:00+05:45"
   },
   {
     "id": "football::atletico-madrid-psv-eindhoven::2026-12-09T20:00:00.000Z",
@@ -217,7 +437,7 @@
     "away_team": "Atlético Madrid",
     "away_flag": "https://img.singhs.com.np/team/9906.png",
     "start_time": "2026-12-10T01:45:00+05:45",
-    "end_time": "2026-12-10T03:45:00+05:45"
+    "end_time": "2026-12-10T04:00:00+05:45"
   },
   {
     "id": "football::atletico-madrid-psv::2026-12-09T20:00:00.000Z",
@@ -250,6 +470,16 @@
     "end_time": "2026-12-10T03:45:00+05:45"
   },
   {
+    "id": "football::bristol-city-derby-county::2026-12-09T20:00:00.000Z",
+    "league": "Championship",
+    "home_team": "Derby County",
+    "home_flag": "https://img.sofascore.com/api/v1/team/27/image",
+    "away_team": "Bristol City",
+    "away_flag": "https://img.sofascore.com/api/v1/team/58/image",
+    "start_time": "2026-12-10T01:45:00+05:45",
+    "end_time": "2026-12-10T03:45:00+05:45"
+  },
+  {
     "id": "football::fenerbahce-lask-linz::2026-12-09T20:00:00.000Z",
     "league": "UEFA Champions League",
     "home_team": "LASK Linz",
@@ -257,7 +487,7 @@
     "away_team": "Fenerbahçe",
     "away_flag": "https://assets.footylogos.com/logos/fenerbahce/fenerbahce-logo-footylogos.svg",
     "start_time": "2026-12-10T01:45:00+05:45",
-    "end_time": "2026-12-10T03:45:00+05:45"
+    "end_time": "2026-12-10T04:00:00+05:45"
   },
   {
     "id": "football::lille-stuttgart::2026-12-09T20:00:00.000Z",
@@ -270,6 +500,16 @@
     "end_time": "2026-12-10T03:45:00+05:45"
   },
   {
+    "id": "football::lincoln-city-stoke-city::2026-12-09T20:00:00.000Z",
+    "league": "Championship",
+    "home_team": "Lincoln City",
+    "home_flag": "https://img.sofascore.com/api/v1/team/92/image",
+    "away_team": "Stoke City",
+    "away_flag": "https://img.sofascore.com/api/v1/team/29/image",
+    "start_time": "2026-12-10T01:45:00+05:45",
+    "end_time": "2026-12-10T03:45:00+05:45"
+  },
+  {
     "id": "football::liverpool-porto::2026-12-09T20:00:00.000Z",
     "league": "UEFA Champions League",
     "home_team": "Liverpool",
@@ -277,7 +517,97 @@
     "away_team": "Porto",
     "away_flag": "https://assets.footylogos.com/logos/fc-porto/fc-porto-logo-footylogos.svg",
     "start_time": "2026-12-10T01:45:00+05:45",
+    "end_time": "2026-12-10T04:00:00+05:45"
+  },
+  {
+    "id": "football::portsmouth-preston-north-end::2026-12-09T20:00:00.000Z",
+    "league": "Championship",
+    "home_team": "Preston North End",
+    "home_flag": "https://img.sofascore.com/api/v1/team/21/image",
+    "away_team": "Portsmouth",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2/image",
+    "start_time": "2026-12-10T01:45:00+05:45",
     "end_time": "2026-12-10T03:45:00+05:45"
+  },
+  {
+    "id": "football::bod-glimt-rc-lens::2026-12-09T20:00:00.000Z",
+    "league": "UEFA Champions League",
+    "home_team": "RC Lens",
+    "home_flag": "https://img.sofascore.com/api/v1/team/1648/image",
+    "away_team": "Bodø/Glimt",
+    "away_flag": "https://img.sofascore.com/api/v1/team/656/image",
+    "start_time": "2026-12-10T02:00:00+05:45",
+    "end_time": "2026-12-10T04:00:00+05:45"
+  },
+  {
+    "id": "football::borussia-dortmund-inter::2026-12-09T20:00:00.000Z",
+    "league": "UEFA Champions League",
+    "home_team": "Borussia Dortmund",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2673/image",
+    "away_team": "Inter",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2697/image",
+    "start_time": "2026-12-10T02:00:00+05:45",
+    "end_time": "2026-12-10T04:00:00+05:45"
+  },
+  {
+    "id": "football::burnley-southampton::2026-12-09T20:00:00.000Z",
+    "league": "Championship",
+    "home_team": "Southampton",
+    "home_flag": "https://img.sofascore.com/api/v1/team/45/image",
+    "away_team": "Burnley",
+    "away_flag": "https://img.sofascore.com/api/v1/team/6/image",
+    "start_time": "2026-12-10T02:00:00+05:45",
+    "end_time": "2026-12-10T04:00:00+05:45"
+  },
+  {
+    "id": "football::cd-castellon-eibar::2026-12-09T20:00:00.000Z",
+    "league": "LaLiga 2",
+    "home_team": "CD Castellón",
+    "home_flag": "https://img.sofascore.com/api/v1/team/5067/image",
+    "away_team": "Eibar",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2839/image",
+    "start_time": "2026-12-10T02:00:00+05:45",
+    "end_time": "2026-12-10T04:00:00+05:45"
+  },
+  {
+    "id": "football::cd-tenerife-granada::2026-12-09T20:00:00.000Z",
+    "league": "LaLiga 2",
+    "home_team": "Granada",
+    "home_flag": "https://img.sofascore.com/api/v1/team/33779/image",
+    "away_team": "CD Tenerife",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2822/image",
+    "start_time": "2026-12-10T02:00:00+05:45",
+    "end_time": "2026-12-10T04:00:00+05:45"
+  },
+  {
+    "id": "football::fc-andorra-mallorca::2026-12-09T20:00:00.000Z",
+    "league": "LaLiga 2",
+    "home_team": "FC Andorra",
+    "home_flag": "https://img.sofascore.com/api/v1/team/324871/image",
+    "away_team": "Mallorca",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2826/image",
+    "start_time": "2026-12-10T02:00:00+05:45",
+    "end_time": "2026-12-10T04:00:00+05:45"
+  },
+  {
+    "id": "football::losc-lille-vfb-stuttgart::2026-12-09T20:00:00.000Z",
+    "league": "UEFA Champions League",
+    "home_team": "VfB Stuttgart",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2677/image",
+    "away_team": "LOSC Lille",
+    "away_flag": "https://img.sofascore.com/api/v1/team/1643/image",
+    "start_time": "2026-12-10T02:00:00+05:45",
+    "end_time": "2026-12-10T04:00:00+05:45"
+  },
+  {
+    "id": "football::club-deportes-antofagasta-san-luis-de-quillota::2026-12-09T23:00:00.000Z",
+    "league": "Liga de Ascenso",
+    "home_team": "Club Deportes Antofagasta",
+    "home_flag": "https://img.sofascore.com/api/v1/team/5601/image",
+    "away_team": "San Luis de Quillota",
+    "away_flag": "https://img.sofascore.com/api/v1/team/39220/image",
+    "start_time": "2026-12-10T05:00:00+05:45",
+    "end_time": "2026-12-10T07:00:00+05:45"
   },
   {
     "id": "cricket::australia-new-zealand::2026-12-10T02:00:00.000Z",
@@ -318,6 +648,16 @@
     "away_flag": "https://flagcdn.com/w160/na.png",
     "start_time": "2026-12-10T09:15:00+05:45",
     "end_time": "2026-12-10T17:15:00+05:45"
+  },
+  {
+    "id": "football::senegal-u17-spain-u17::2026-12-10T13:00:00.000Z",
+    "league": "U17 World Championship",
+    "home_team": "Spain U17",
+    "home_flag": "https://img.sofascore.com/api/v1/team/22479/image",
+    "away_team": "Senegal U17",
+    "away_flag": "https://img.sofascore.com/api/v1/team/323076/image",
+    "start_time": "2026-12-10T19:00:00+05:45",
+    "end_time": "2026-12-10T21:00:00+05:45"
   },
   {
     "id": "cricket::dubai-capitals-gulf-giants::2026-12-10T14:30:00.000Z",
