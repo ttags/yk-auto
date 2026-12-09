@@ -390,6 +390,16 @@
     "end_time": "2026-12-09T07:30:00+05:45"
   },
   {
+    "id": "basketball::bucknell-bison-maryland-baltimore-county-retrievers::2026-12-08T23:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Maryland Baltimore County Retrievers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/89128/image",
+    "away_team": "Bucknell Bison",
+    "away_flag": "https://img.sofascore.com/api/v1/team/49855/image",
+    "start_time": "2026-12-09T05:00:00+05:45",
+    "end_time": "2026-12-09T07:30:00+05:45"
+  },
+  {
     "id": "football::alianza-lima-universitario-de-deportes::2026-12-08T23:00:00.000Z",
     "league": "Liga 1 Te Apuesto",
     "home_team": "Universitario de Deportes",
@@ -406,6 +416,16 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/66366/image",
     "away_team": "Houston Cougars",
     "away_flag": "https://img.sofascore.com/api/v1/team/41223/image",
+    "start_time": "2026-12-09T05:30:00+05:45",
+    "end_time": "2026-12-09T08:00:00+05:45"
+  },
+  {
+    "id": "basketball::bob-jones-bruins-winthrop-eagles::2026-12-08T23:30:00.000Z",
+    "league": "NCAA Men",
+    "home_team": "Winthrop Eagles",
+    "home_flag": "https://img.sofascore.com/api/v1/team/41196/image",
+    "away_team": "Bob Jones Bruins",
+    "away_flag": "https://img.sofascore.com/api/v1/team/270833/image",
     "start_time": "2026-12-09T05:30:00+05:45",
     "end_time": "2026-12-09T08:00:00+05:45"
   },
@@ -430,12 +450,12 @@
     "end_time": "2026-12-09T08:30:00+05:45"
   },
   {
-    "id": "basketball::atlanta-hawks-boston-celtics::2026-12-09T00:00:00.000Z",
-    "league": "NBA",
-    "home_team": "Atlanta Hawks",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3423/image",
-    "away_team": "Boston Celtics",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3422/image",
+    "id": "basketball::belmont-bruins-uab-blazers::2026-12-09T00:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Uab Blazers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/49848/image",
+    "away_team": "Belmont Bruins",
+    "away_flag": "https://img.sofascore.com/api/v1/team/49858/image",
     "start_time": "2026-12-09T06:00:00+05:45",
     "end_time": "2026-12-09T08:30:00+05:45"
   },
@@ -450,6 +470,36 @@
     "end_time": "2026-12-09T08:30:00+05:45"
   },
   {
+    "id": "basketball::boston-university-terriers-st-joseph-s-hawks::2026-12-09T00:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "St. Joseph's Hawks",
+    "home_flag": "https://img.sofascore.com/api/v1/team/87822/image",
+    "away_team": "Boston University Terriers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/49866/image",
+    "start_time": "2026-12-09T06:00:00+05:45",
+    "end_time": "2026-12-09T08:30:00+05:45"
+  },
+  {
+    "id": "basketball::colgate-raiders-syracuse-orange::2026-12-09T00:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Syracuse Orange",
+    "home_flag": "https://img.sofascore.com/api/v1/team/34630/image",
+    "away_team": "Colgate Raiders",
+    "away_flag": "https://img.sofascore.com/api/v1/team/89116/image",
+    "start_time": "2026-12-09T06:00:00+05:45",
+    "end_time": "2026-12-09T08:30:00+05:45"
+  },
+  {
+    "id": "basketball::columbia-lions-hofstra-pride::2026-12-09T00:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Columbia Lions",
+    "home_flag": "https://img.sofascore.com/api/v1/team/88340/image",
+    "away_team": "Hofstra Pride",
+    "away_flag": "https://img.sofascore.com/api/v1/team/87466/image",
+    "start_time": "2026-12-09T06:00:00+05:45",
+    "end_time": "2026-12-09T08:30:00+05:45"
+  },
+  {
     "id": "basketball::connecticut-huskies-mississippi-valley-state-delta-devils::2026-12-09T00:00:00.000Z",
     "league": "NCAA Men's Division I",
     "home_team": "Connecticut Huskies",
@@ -460,12 +510,72 @@
     "end_time": "2026-12-09T08:30:00+05:45"
   },
   {
+    "id": "basketball::defiance-yellow-jackets-northern-kentucky-norse::2026-12-09T00:00:00.000Z",
+    "league": "NCAA Men",
+    "home_team": "Northern Kentucky Norse",
+    "home_flag": "https://img.sofascore.com/api/v1/team/210562/image",
+    "away_team": "Defiance Yellow Jackets",
+    "away_flag": "https://img.sofascore.com/api/v1/team/270860/image",
+    "start_time": "2026-12-09T06:00:00+05:45",
+    "end_time": "2026-12-09T08:30:00+05:45"
+  },
+  {
+    "id": "basketball::east-tennessee-state-bucs-presbyterian-blue-hose::2026-12-09T00:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "East Tennessee State Bucs",
+    "home_flag": "https://img.sofascore.com/api/v1/team/34639/image",
+    "away_team": "Presbyterian Blue Hose",
+    "away_flag": "https://img.sofascore.com/api/v1/team/89132/image",
+    "start_time": "2026-12-09T06:00:00+05:45",
+    "end_time": "2026-12-09T08:30:00+05:45"
+  },
+  {
+    "id": "basketball::george-mason-patriots-morgan-state-bears::2026-12-09T00:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "George Mason Patriots",
+    "home_flag": "https://img.sofascore.com/api/v1/team/49851/image",
+    "away_team": "Morgan State Bears",
+    "away_flag": "https://img.sofascore.com/api/v1/team/34625/image",
+    "start_time": "2026-12-09T06:00:00+05:45",
+    "end_time": "2026-12-09T08:30:00+05:45"
+  },
+  {
+    "id": "basketball::hampton-pirates-wake-forest-demon-deacons::2026-12-09T00:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Wake Forest Demon Deacons",
+    "home_flag": "https://img.sofascore.com/api/v1/team/34652/image",
+    "away_team": "Hampton Pirates",
+    "away_flag": "https://img.sofascore.com/api/v1/team/49854/image",
+    "start_time": "2026-12-09T06:00:00+05:45",
+    "end_time": "2026-12-09T08:30:00+05:45"
+  },
+  {
     "id": "basketball::illinois-fighting-illini-minnesota-golden-gophers::2026-12-09T00:00:00.000Z",
     "league": "NCAA Men's Division I",
     "home_team": "Minnesota Golden Gophers",
     "home_flag": "https://img.sofascore.com/api/v1/team/34617/image",
     "away_team": "Illinois Fighting Illini",
     "away_flag": "https://img.sofascore.com/api/v1/team/34628/image",
+    "start_time": "2026-12-09T06:00:00+05:45",
+    "end_time": "2026-12-09T08:30:00+05:45"
+  },
+  {
+    "id": "basketball::liu-sharks-notre-dame-fighting-irish::2026-12-09T00:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Notre Dame Fighting Irish",
+    "home_flag": "https://img.sofascore.com/api/v1/team/41198/image",
+    "away_team": "LIU Sharks",
+    "away_flag": "https://img.sofascore.com/api/v1/team/331645/image",
+    "start_time": "2026-12-09T06:00:00+05:45",
+    "end_time": "2026-12-09T08:30:00+05:45"
+  },
+  {
+    "id": "basketball::loyola-maryland-greyhounds-manhattan-jaspers::2026-12-09T00:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Manhattan Jaspers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/87210/image",
+    "away_team": "Loyola Maryland Greyhounds",
+    "away_flag": "https://img.sofascore.com/api/v1/team/66352/image",
     "start_time": "2026-12-09T06:00:00+05:45",
     "end_time": "2026-12-09T08:30:00+05:45"
   },
@@ -537,6 +647,16 @@
     "away_team": "WWE NXT",
     "away_flag": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
     "start_time": "2026-12-09T06:00:00+05:45",
+    "end_time": "2026-12-09T09:00:00+05:45"
+  },
+  {
+    "id": "basketball::bryant-bulldogs-kentucky-wildcats::2026-12-09T00:30:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Kentucky Wildcats",
+    "home_flag": "https://img.sofascore.com/api/v1/team/41210/image",
+    "away_team": "Bryant Bulldogs",
+    "away_flag": "https://img.sofascore.com/api/v1/team/101865/image",
+    "start_time": "2026-12-09T06:30:00+05:45",
     "end_time": "2026-12-09T09:00:00+05:45"
   },
   {
