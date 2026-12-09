@@ -10,36 +10,6 @@
     "end_time": "2026-12-09T02:00:00+05:45"
   },
   {
-    "id": "football::aston-villa-paris-saint-germain::2026-12-08T20:00:00.000Z",
-    "league": "🏆UEFA Champions League",
-    "home_team": "Paris Saint-Germain",
-    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/9847.png",
-    "away_team": "Aston Villa",
-    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/10252.png",
-    "start_time": "2026-12-09T01:45:00+05:45",
-    "end_time": "2026-12-09T03:45:00+05:45"
-  },
-  {
-    "id": "football::barcelona-manchester-city::2026-12-08T20:00:00.000Z",
-    "league": "🏆UEFA Champions League",
-    "home_team": "Barcelona",
-    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/8634.png",
-    "away_team": "Manchester City",
-    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/8456.png",
-    "start_time": "2026-12-09T01:45:00+05:45",
-    "end_time": "2026-12-09T03:45:00+05:45"
-  },
-  {
-    "id": "football::manchester-united-rb-leipzig::2026-12-08T20:00:00.000Z",
-    "league": "🏆UEFA Champions League",
-    "home_team": "Manchester United",
-    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
-    "away_team": "RB Leipzig",
-    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/178475.png",
-    "start_time": "2026-12-09T01:45:00+05:45",
-    "end_time": "2026-12-09T03:45:00+05:45"
-  },
-  {
     "id": "cricket::australia-new-zealand::2026-12-09T02:00:00.000Z",
     "league": "New Zealand Tour of Australia",
     "home_team": "Australia",
@@ -90,16 +60,6 @@
     "end_time": "2026-12-09T17:00:00+05:45"
   },
   {
-    "id": "cricket::jersey-uganda::2026-12-09T03:00:00.000Z",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "home_team": "Jersey",
-    "home_flag": "https://flagcdn.com/w160/je.png",
-    "away_team": "Uganda",
-    "away_flag": "https://flagcdn.com/w160/ug.png",
-    "start_time": "2026-12-09T09:00:00+05:45",
-    "end_time": "2026-12-09T17:15:00+05:45"
-  },
-  {
     "id": "hockey::san-jose-sharks-seattle-kraken::2026-12-09T03:00:00.000Z",
     "league": "NHL",
     "home_team": "San Jose Sharks",
@@ -118,6 +78,16 @@
     "away_flag": "https://flagcdn.com/w160/bh.png",
     "start_time": "2026-12-09T09:15:00+05:45",
     "end_time": "2026-12-09T13:15:00+05:45"
+  },
+  {
+    "id": "cricket::jersey-uganda::2026-12-09T03:30:00.000Z",
+    "league": "ICC Cricket World Cup Qualifier Play-off",
+    "home_team": "Jersey",
+    "home_flag": "https://flagcdn.com/w160/je.png",
+    "away_team": "Uganda",
+    "away_flag": "https://flagcdn.com/w160/ug.png",
+    "start_time": "2026-12-09T09:15:00+05:45",
+    "end_time": "2026-12-09T17:15:00+05:45"
   },
   {
     "id": "cricket::england-under-19-pakistan-under-19::2026-12-09T04:00:00.000Z",
@@ -251,12 +221,12 @@
   },
   {
     "id": "cricket::ilt20-ilt20::2026-12-09T14:30:00.000Z",
-    "league": "International League T20",
+    "league": "🏆ILT20 League 2026",
     "home_team": "ILT20",
-    "home_flag": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
     "away_team": "ILT20",
-    "away_flag": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-    "start_time": "2026-12-09T20:30:00+05:45",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+    "start_time": "2026-12-09T20:15:00+05:45",
     "end_time": "2026-12-10T00:30:00+05:45"
   },
   {
@@ -620,6 +590,16 @@
     "end_time": "2026-12-10T15:20:00+05:45"
   },
   {
+    "id": "cricket::kuwait-namibia::2026-12-10T03:00:00.000Z",
+    "league": "ICC Cricket World Cup Qualifier Play-off",
+    "home_team": "Kuwait",
+    "home_flag": "https://flagcdn.com/w160/kw.png",
+    "away_team": "Namibia",
+    "away_flag": "https://flagcdn.com/w160/na.png",
+    "start_time": "2026-12-10T09:00:00+05:45",
+    "end_time": "2026-12-10T17:15:00+05:45"
+  },
+  {
     "id": "cricket::nepal-uae::2026-12-10T03:00:00.000Z",
     "league": "CWC Qualifiers Playoff",
     "home_team": "Nepal",
@@ -637,16 +617,6 @@
     "away_team": "United Arab Emirates",
     "away_flag": "https://flagcdn.com/w160/ae.png",
     "start_time": "2026-12-10T09:00:00+05:45",
-    "end_time": "2026-12-10T17:15:00+05:45"
-  },
-  {
-    "id": "cricket::kuwait-namibia::2026-12-10T03:30:00.000Z",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "home_team": "Kuwait",
-    "home_flag": "https://flagcdn.com/w160/kw.png",
-    "away_team": "Namibia",
-    "away_flag": "https://flagcdn.com/w160/na.png",
-    "start_time": "2026-12-10T09:15:00+05:45",
     "end_time": "2026-12-10T17:15:00+05:45"
   },
   {
