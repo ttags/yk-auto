@@ -170,6 +170,16 @@
     "end_time": "2026-12-10T00:00:00+05:45"
   },
   {
+    "id": "basketball::rytas-vilnius-trabzonspor::2026-12-09T17:00:00.000Z",
+    "league": "Champions League",
+    "home_team": "Trabzonspor",
+    "home_flag": "https://img.sofascore.com/api/v1/team/45022/image",
+    "away_team": "Rytas Vilnius",
+    "away_flag": "https://img.sofascore.com/api/v1/team/5858/image",
+    "start_time": "2026-12-09T23:00:00+05:45",
+    "end_time": "2026-12-10T01:30:00+05:45"
+  },
+  {
     "id": "football::cd-toluca-palmeiras::2026-12-09T17:00:00.000Z",
     "league": "FIFA Intercontinental Cup",
     "home_team": "Palmeiras",
@@ -188,6 +198,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/77897/image",
     "start_time": "2026-12-09T23:00:00+05:45",
     "end_time": "2026-12-10T01:00:00+05:45"
+  },
+  {
+    "id": "basketball::hapoel-netanel-holon-kk-spartak-office-shoes::2026-12-09T17:30:00.000Z",
+    "league": "Champions League",
+    "home_team": "Hapoel Netanel Holon",
+    "home_flag": "https://img.sofascore.com/api/v1/team/75269/image",
+    "away_team": "KK Spartak Office Shoes",
+    "away_flag": "https://img.sofascore.com/api/v1/team/174744/image",
+    "start_time": "2026-12-09T23:30:00+05:45",
+    "end_time": "2026-12-10T02:00:00+05:45"
   },
   {
     "id": "football::como-real-betis::2026-12-09T17:30:00.000Z",
@@ -238,6 +258,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/861598/image",
     "start_time": "2026-12-10T00:00:00+05:45",
     "end_time": "2026-12-10T02:00:00+05:45"
+  },
+  {
+    "id": "basketball::bamberg-baskets-openjobmetis-varese::2026-12-09T19:00:00.000Z",
+    "league": "Champions League",
+    "home_team": "Openjobmetis Varese",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3576/image",
+    "away_team": "Bamberg Baskets",
+    "away_flag": "https://img.sofascore.com/api/v1/team/7779/image",
+    "start_time": "2026-12-10T01:00:00+05:45",
+    "end_time": "2026-12-10T03:30:00+05:45"
   },
   {
     "id": "football::arezzo-cesena::2026-12-09T19:00:00.000Z",
@@ -538,6 +568,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/3693/image",
     "start_time": "2026-12-10T06:30:00+05:45",
     "end_time": "2026-12-10T09:00:00+05:45"
+  },
+  {
+    "id": "basketball::atenas-de-cordoba-regatas-corrientes::2026-12-10T01:00:00.000Z",
+    "league": "Argentina Liga Nacional",
+    "home_team": "Regatas Corrientes",
+    "home_flag": "https://img.sofascore.com/api/v1/team/125894/image",
+    "away_team": "Atenas de Córdoba",
+    "away_flag": "https://img.sofascore.com/api/v1/team/125872/image",
+    "start_time": "2026-12-10T07:05:00+05:45",
+    "end_time": "2026-12-10T09:35:00+05:45"
   },
   {
     "id": "cricket::australia-new-zealand::2026-12-10T02:00:00.000Z",
