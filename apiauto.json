@@ -1,61 +1,31 @@
 [
   {
-    "id": "football::as-roma-sporting-cp::2026-12-08T20:00:00.000Z",
-    "league": "Champions League",
-    "home_team": "AS Roma",
-    "home_flag": "https://img.singhs.com.np/team/8686.png",
-    "away_team": "Sporting CP",
-    "away_flag": "https://img.singhs.com.np/team/9768.png",
-    "start_time": "2026-12-09T01:45:00+05:45",
-    "end_time": "2026-12-09T03:45:00+05:45"
-  },
-  {
     "id": "football::aston-villa-paris-saint-germain::2026-12-08T20:00:00.000Z",
-    "league": "Champions League",
-    "home_team": "Aston Villa",
-    "home_flag": "https://img.singhs.com.np/team/10252.png",
-    "away_team": "Paris Saint-Germain",
-    "away_flag": "https://img.singhs.com.np/team/9847.png",
+    "league": "🏆UEFA Champions League",
+    "home_team": "Paris Saint-Germain",
+    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/9847.png",
+    "away_team": "Aston Villa",
+    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/10252.png",
     "start_time": "2026-12-09T01:45:00+05:45",
     "end_time": "2026-12-09T03:45:00+05:45"
   },
   {
     "id": "football::barcelona-manchester-city::2026-12-08T20:00:00.000Z",
-    "league": "Champions League",
+    "league": "🏆UEFA Champions League",
     "home_team": "Barcelona",
-    "home_flag": "https://img.singhs.com.np/team/8634.png",
+    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/8634.png",
     "away_team": "Manchester City",
-    "away_flag": "https://img.singhs.com.np/team/8456.png",
-    "start_time": "2026-12-09T01:45:00+05:45",
-    "end_time": "2026-12-09T03:45:00+05:45"
-  },
-  {
-    "id": "football::bayern-munchen-slavia-prague::2026-12-08T20:00:00.000Z",
-    "league": "Champions League",
-    "home_team": "Bayern München",
-    "home_flag": "https://img.singhs.com.np/team/9823.png",
-    "away_team": "Slavia Prague",
-    "away_flag": "https://img.singhs.com.np/team/7787.png",
-    "start_time": "2026-12-09T01:45:00+05:45",
-    "end_time": "2026-12-09T03:45:00+05:45"
-  },
-  {
-    "id": "football::club-brugge-napoli::2026-12-08T20:00:00.000Z",
-    "league": "Champions League",
-    "home_team": "Napoli",
-    "home_flag": "https://img.singhs.com.np/team/9875.png",
-    "away_team": "Club Brugge",
-    "away_flag": "https://img.singhs.com.np/team/8342.png",
+    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/8456.png",
     "start_time": "2026-12-09T01:45:00+05:45",
     "end_time": "2026-12-09T03:45:00+05:45"
   },
   {
     "id": "football::manchester-united-rb-leipzig::2026-12-08T20:00:00.000Z",
-    "league": "Champions League",
+    "league": "🏆UEFA Champions League",
     "home_team": "Manchester United",
-    "home_flag": "https://img.singhs.com.np/team/10260.png",
+    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
     "away_team": "RB Leipzig",
-    "away_flag": "https://img.singhs.com.np/team/178475.png",
+    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/178475.png",
     "start_time": "2026-12-09T01:45:00+05:45",
     "end_time": "2026-12-09T03:45:00+05:45"
   },
@@ -236,6 +206,16 @@
     "home_flag": "https://assets.footylogos.com/logos/arsenal/arsenal-logo-footylogos.svg",
     "away_team": "Real Madrid",
     "away_flag": "https://assets.footylogos.com/logos/real-madrid/real-madrid-logo-footylogos.svg",
+    "start_time": "2026-12-10T01:45:00+05:45",
+    "end_time": "2026-12-10T03:45:00+05:45"
+  },
+  {
+    "id": "football::atletico-madrid-psv-eindhoven::2026-12-09T20:00:00.000Z",
+    "league": "Champions League",
+    "home_team": "PSV Eindhoven",
+    "home_flag": "https://img.singhs.com.np/team/8640.png",
+    "away_team": "Atlético Madrid",
+    "away_flag": "https://img.singhs.com.np/team/9906.png",
     "start_time": "2026-12-10T01:45:00+05:45",
     "end_time": "2026-12-10T03:45:00+05:45"
   },
