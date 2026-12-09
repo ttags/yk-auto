@@ -210,6 +210,16 @@
     "end_time": "2026-12-10T01:45:00+05:45"
   },
   {
+    "id": "football::aalborg-handbold-mt-melsungen::2026-12-09T18:00:00.000Z",
+    "league": "EHF Champions League",
+    "home_team": "MT Melsungen",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4007/image",
+    "away_team": "Aalborg Håndbold",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4085/image",
+    "start_time": "2026-12-09T23:45:00+05:45",
+    "end_time": "2026-12-10T01:45:00+05:45"
+  },
+  {
     "id": "football::hellas-verona-us-avellino-1912::2026-12-09T18:00:00.000Z",
     "league": "Serie B",
     "home_team": "Hellas Verona",
@@ -350,6 +360,16 @@
     "end_time": "2026-12-10T03:45:00+05:45"
   },
   {
+    "id": "football::fc-barcelona-hb-sc-magdeburg::2026-12-09T20:00:00.000Z",
+    "league": "EHF Champions League",
+    "home_team": "FC Barcelona HB",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3974/image",
+    "away_team": "SC Magdeburg",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3982/image",
+    "start_time": "2026-12-10T01:45:00+05:45",
+    "end_time": "2026-12-10T03:45:00+05:45"
+  },
+  {
     "id": "football::fenerbahce-lask-linz::2026-12-09T20:00:00.000Z",
     "league": "UEFA Champions League",
     "home_team": "LASK Linz",
@@ -480,6 +500,26 @@
     "end_time": "2026-12-10T07:00:00+05:45"
   },
   {
+    "id": "hockey::boston-fleet-ottawa-charge::2026-12-10T00:00:00.000Z",
+    "league": "Professional Women's Hockey League",
+    "home_team": "Boston Fleet",
+    "home_flag": "https://img.sofascore.com/api/v1/team/501486/image",
+    "away_team": "Ottawa Charge",
+    "away_flag": "https://img.sofascore.com/api/v1/team/501479/image",
+    "start_time": "2026-12-10T06:00:00+05:45",
+    "end_time": "2026-12-10T08:30:00+05:45"
+  },
+  {
+    "id": "hockey::detroit-red-wings-new-jersey-devils::2026-12-10T00:00:00.000Z",
+    "league": "NHL",
+    "home_team": "New Jersey Devils",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3704/image",
+    "away_team": "Detroit Red Wings",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3685/image",
+    "start_time": "2026-12-10T06:00:00+05:45",
+    "end_time": "2026-12-10T08:30:00+05:45"
+  },
+  {
     "id": "unknown::aew-collision-aew-collision::2026-12-10T00:00:00.000Z",
     "league": "AEW COLLISION",
     "home_team": "AEW COLLISION",
@@ -487,6 +527,16 @@
     "away_team": "AEW COLLISION",
     "away_flag": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
     "start_time": "2026-12-10T06:00:00+05:45",
+    "end_time": "2026-12-10T09:00:00+05:45"
+  },
+  {
+    "id": "hockey::dallas-stars-toronto-maple-leafs::2026-12-10T00:30:00.000Z",
+    "league": "NHL",
+    "home_team": "Dallas Stars",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3684/image",
+    "away_team": "Toronto Maple Leafs",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3693/image",
+    "start_time": "2026-12-10T06:30:00+05:45",
     "end_time": "2026-12-10T09:00:00+05:45"
   },
   {
@@ -498,6 +548,26 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
     "start_time": "2026-12-10T08:00:00+05:45",
     "end_time": "2026-12-10T15:20:00+05:45"
+  },
+  {
+    "id": "hockey::los-angeles-kings-san-jose-sharks::2026-12-10T02:30:00.000Z",
+    "league": "NHL",
+    "home_team": "Los Angeles Kings",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3688/image",
+    "away_team": "San Jose Sharks",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3696/image",
+    "start_time": "2026-12-10T08:30:00+05:45",
+    "end_time": "2026-12-10T11:00:00+05:45"
+  },
+  {
+    "id": "basketball::brigham-young-cougars-utah-state-aggies::2026-12-10T03:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Brigham Young Cougars",
+    "home_flag": "https://img.sofascore.com/api/v1/team/34604/image",
+    "away_team": "Utah State Aggies",
+    "away_flag": "https://img.sofascore.com/api/v1/team/34637/image",
+    "start_time": "2026-12-10T09:00:00+05:45",
+    "end_time": "2026-12-10T11:30:00+05:45"
   },
   {
     "id": "cricket::kuwait-namibia::2026-12-10T03:00:00.000Z",
