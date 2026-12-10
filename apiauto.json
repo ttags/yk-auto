@@ -1,565 +1,5 @@
 [
   {
-    "id": "football::arsenal-real-madrid::2026-12-09T20:00:00.000Z",
-    "league": "🏆UEFA Champions League",
-    "home_team": "Arsenal",
-    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/9825.png",
-    "away_team": "Real Madrid",
-    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/8633.png",
-    "start_time": "2026-12-10T01:45:00+05:45",
-    "end_time": "2026-12-10T03:45:00+05:45"
-  },
-  {
-    "id": "football::borussia-dortmund-inter-milan::2026-12-09T20:00:00.000Z",
-    "league": "🏆UEFA Champions League",
-    "home_team": "Inter Milan",
-    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/8636.png",
-    "away_team": "Borussia Dortmund",
-    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/9789.png",
-    "start_time": "2026-12-10T01:45:00+05:45",
-    "end_time": "2026-12-10T03:45:00+05:45"
-  },
-  {
-    "id": "football::fc-porto-liverpool::2026-12-09T20:00:00.000Z",
-    "league": "🏆UEFA Champions League",
-    "home_team": "Liverpool",
-    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/8650.png",
-    "away_team": "FC Porto",
-    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/9773.png",
-    "start_time": "2026-12-10T01:45:00+05:45",
-    "end_time": "2026-12-10T03:45:00+05:45"
-  },
-  {
-    "id": "unknown::aew-collision-aew-collision::2026-12-10T00:00:00.000Z",
-    "league": "AEW COLLISION",
-    "home_team": "AEW COLLISION",
-    "home_flag": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
-    "away_team": "AEW COLLISION",
-    "away_flag": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
-    "start_time": "2026-12-10T06:00:00+05:45",
-    "end_time": "2026-12-10T09:00:00+05:45"
-  },
-  {
-    "id": "cricket::australia-new-zealand::2026-12-10T02:00:00.000Z",
-    "league": "New Zealand Tour of Australia",
-    "home_team": "Australia",
-    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340400/340493.png",
-    "away_team": "New Zealand",
-    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
-    "start_time": "2026-12-10T08:00:00+05:45",
-    "end_time": "2026-12-10T15:20:00+05:45"
-  },
-  {
-    "id": "cricket::kuwait-namibia::2026-12-10T03:00:00.000Z",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "home_team": "Kuwait",
-    "home_flag": "https://flagcdn.com/w160/kw.png",
-    "away_team": "Namibia",
-    "away_flag": "https://flagcdn.com/w160/na.png",
-    "start_time": "2026-12-10T09:00:00+05:45",
-    "end_time": "2026-12-10T15:35:00+05:45"
-  },
-  {
-    "id": "cricket::nepal-uae::2026-12-10T03:00:00.000Z",
-    "league": "CWC Qualifiers Playoff",
-    "home_team": "Nepal",
-    "home_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/FLrQ4VpsM5eSQHSadNA0SQ_96x96.png",
-    "away_team": "UAE",
-    "away_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/v_vORXEGt13cTEb-zw7yWA_96x96.png",
-    "start_time": "2026-12-10T09:00:00+05:45",
-    "end_time": "2026-12-10T16:30:00+05:45"
-  },
-  {
-    "id": "cricket::nepal-united-arab-emirates::2026-12-10T03:00:00.000Z",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "home_team": "Nepal",
-    "home_flag": "https://flagcdn.com/w160/np.png",
-    "away_team": "United Arab Emirates",
-    "away_flag": "https://flagcdn.com/w160/ae.png",
-    "start_time": "2026-12-10T09:00:00+05:45",
-    "end_time": "2026-12-10T15:20:00+05:45"
-  },
-  {
-    "id": "unknown::golf-evento-golf-evento::2026-12-10T07:30:00.000Z",
-    "league": "GOLF EVENTO",
-    "home_team": "GOLF EVENTO",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
-    "away_team": "GOLF EVENTO",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
-    "start_time": "2026-12-10T13:30:00+05:45",
-    "end_time": "2026-12-10T16:30:00+05:45"
-  },
-  {
-    "id": "cricket::india-women-south-africa-women::2026-12-10T08:00:00.000Z",
-    "league": "Test International, Women",
-    "home_team": "South Africa Women",
-    "home_flag": "https://img.sofascore.com/api/v1/team/213118/image",
-    "away_team": "India Women",
-    "away_flag": "https://img.sofascore.com/api/v1/team/213119/image",
-    "start_time": "2026-12-10T14:00:00+05:45",
-    "end_time": "2026-12-10T18:00:00+05:45"
-  },
-  {
-    "id": "basketball::illawarra-hawks-tasmania-jackjumpers::2026-12-10T08:30:00.000Z",
-    "league": "NBL",
-    "home_team": "Illawarra Hawks",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3613/image",
-    "away_team": "Tasmania Jackjumpers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/400450/image",
-    "start_time": "2026-12-10T14:30:00+05:45",
-    "end_time": "2026-12-10T17:00:00+05:45"
-  },
-  {
-    "id": "unknown::darts-pdc-darts-pdc::2026-12-10T09:00:00.000Z",
-    "league": "DARTS PDC",
-    "home_team": "DARTS PDC",
-    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
-    "away_team": "DARTS PDC",
-    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
-    "start_time": "2026-12-10T15:00:00+05:45",
-    "end_time": "2026-12-10T18:00:00+05:45"
-  },
-  {
-    "id": "unknown::water-sports-water-sports::2026-12-10T11:30:00.000Z",
-    "league": "Water SPORTS",
-    "home_team": "Water SPORTS",
-    "home_flag": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
-    "away_team": "Water SPORTS",
-    "away_flag": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
-    "start_time": "2026-12-10T17:15:00+05:45",
-    "end_time": "2026-12-10T20:15:00+05:45"
-  },
-  {
-    "id": "football::kerala-blasters-sporting-delhi::2026-12-10T11:30:00.000Z",
-    "league": "Indian Super League",
-    "home_team": "Kerala Blasters",
-    "home_flag": "https://img.sofascore.com/api/v1/team/174598/image",
-    "away_team": "Sporting Delhi",
-    "away_flag": "https://img.sofascore.com/api/v1/team/331840/image",
-    "start_time": "2026-12-10T17:30:00+05:45",
-    "end_time": "2026-12-10T19:30:00+05:45"
-  },
-  {
-    "id": "football::lion-city-sailors-persib-bandung::2026-12-10T11:30:00.000Z",
-    "league": "ASEAN Club Championship",
-    "home_team": "Lion City Sailors",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3041/image",
-    "away_team": "Persib Bandung",
-    "away_flag": "https://img.sofascore.com/api/v1/team/64289/image",
-    "start_time": "2026-12-10T17:30:00+05:45",
-    "end_time": "2026-12-10T19:30:00+05:45"
-  },
-  {
-    "id": "football::johor-darul-ta-zim-shan-united::2026-12-10T12:00:00.000Z",
-    "league": "ASEAN Club Championship",
-    "home_team": "Johor Darul Ta'zim",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3327/image",
-    "away_team": "Shan United",
-    "away_flag": "https://img.sofascore.com/api/v1/team/69658/image",
-    "start_time": "2026-12-10T18:00:00+05:45",
-    "end_time": "2026-12-10T20:00:00+05:45"
-  },
-  {
-    "id": "football::abha-al-riyadh::2026-12-10T12:30:00.000Z",
-    "league": "Saudi Pro League",
-    "home_team": "Abha",
-    "home_flag": "https://img.sofascore.com/api/v1/team/168090/image",
-    "away_team": "Al-Riyadh",
-    "away_flag": "https://img.sofascore.com/api/v1/team/168088/image",
-    "start_time": "2026-12-10T18:30:00+05:45",
-    "end_time": "2026-12-10T20:30:00+05:45"
-  },
-  {
-    "id": "football::cong-an-ha-noi-preah-khan-reach-svay-rieng-fc::2026-12-10T12:30:00.000Z",
-    "league": "ASEAN Club Championship",
-    "home_team": "Công An Hà Nội",
-    "home_flag": "https://img.sofascore.com/api/v1/team/193616/image",
-    "away_team": "Preah Khan Reach Svay Rieng FC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/153474/image",
-    "start_time": "2026-12-10T18:30:00+05:45",
-    "end_time": "2026-12-10T20:30:00+05:45"
-  },
-  {
-    "id": "football::senegal-u17-spain-u17::2026-12-10T13:00:00.000Z",
-    "league": "U17 World Championship",
-    "home_team": "Spain U17",
-    "home_flag": "https://img.sofascore.com/api/v1/team/22479/image",
-    "away_team": "Senegal U17",
-    "away_flag": "https://img.sofascore.com/api/v1/team/323076/image",
-    "start_time": "2026-12-10T19:00:00+05:45",
-    "end_time": "2026-12-10T21:00:00+05:45"
-  },
-  {
-    "id": "tennis::tennis-evento-tennis-evento::2026-12-10T13:00:00.000Z",
-    "league": "TENNIS | EVENTO",
-    "home_team": "TENNIS | EVENTO",
-    "home_flag": "https://i.ibb.co/jPv7P49q/Sktenn.png",
-    "away_team": "TENNIS | EVENTO",
-    "away_flag": "https://i.ibb.co/jPv7P49q/Sktenn.png",
-    "start_time": "2026-12-10T19:00:00+05:45",
-    "end_time": "2026-12-10T22:00:00+05:45"
-  },
-  {
-    "id": "unknown::biathlon-biathlon::2026-12-10T13:00:00.000Z",
-    "league": "BIATHLON",
-    "home_team": "BIATHLON",
-    "home_flag": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
-    "away_team": "BIATHLON",
-    "away_flag": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
-    "start_time": "2026-12-10T19:00:00+05:45",
-    "end_time": "2026-12-10T22:00:00+05:45"
-  },
-  {
-    "id": "unknown::snooker-snooker::2026-12-10T13:00:00.000Z",
-    "league": "Snooker",
-    "home_team": "Snooker",
-    "home_flag": "https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg",
-    "away_team": "Snooker",
-    "away_flag": "https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg",
-    "start_time": "2026-12-10T19:00:00+05:45",
-    "end_time": "2026-12-10T22:00:00+05:45"
-  },
-  {
-    "id": "cricket::ilt20-ilt20::2026-12-10T14:00:00.000Z",
-    "league": "International League T20",
-    "home_team": "ILT20",
-    "home_flag": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-    "away_team": "ILT20",
-    "away_flag": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-    "start_time": "2026-12-10T20:00:00+05:45",
-    "end_time": "2026-12-11T00:00:00+05:45"
-  },
-  {
-    "id": "football::chennaiyin-fc-churchill-brothers-sc::2026-12-10T14:00:00.000Z",
-    "league": "Indian Super League",
-    "home_team": "Chennaiyin FC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/174590/image",
-    "away_team": "Churchill Brothers SC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/40078/image",
-    "start_time": "2026-12-10T20:00:00+05:45",
-    "end_time": "2026-12-10T22:00:00+05:45"
-  },
-  {
-    "id": "cricket::dubai-capitals-gulf-giants::2026-12-10T14:30:00.000Z",
-    "league": "ILT20",
-    "home_team": "Dubai Capitals",
-    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/411100/411155.png",
-    "away_team": "Gulf Giants",
-    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/411100/411154.png",
-    "start_time": "2026-12-10T20:15:00+05:45",
-    "end_time": "2026-12-11T00:15:00+05:45"
-  },
-  {
-    "id": "football::al-faisaly-al-khaleej::2026-12-10T15:00:00.000Z",
-    "league": "Saudi Pro League",
-    "home_team": "Al Faisaly",
-    "home_flag": "https://img.sofascore.com/api/v1/team/56035/image",
-    "away_team": "Al-Khaleej",
-    "away_flag": "https://img.sofascore.com/api/v1/team/167228/image",
-    "start_time": "2026-12-10T20:45:00+05:45",
-    "end_time": "2026-12-10T22:45:00+05:45"
-  },
-  {
-    "id": "football::france-u17-italy-u17::2026-12-10T15:00:00.000Z",
-    "league": "U17 World Championship",
-    "home_team": "France U17",
-    "home_flag": "https://img.sofascore.com/api/v1/team/22474/image",
-    "away_team": "Italy U17",
-    "away_flag": "https://img.sofascore.com/api/v1/team/22616/image",
-    "start_time": "2026-12-10T21:00:00+05:45",
-    "end_time": "2026-12-10T23:00:00+05:45"
-  },
-  {
-    "id": "football::csu-craiova-kairat::2026-12-10T15:30:00.000Z",
-    "league": "Club Football",
-    "home_team": "Kairat",
-    "home_flag": "https://assets.footylogos.com/logos/fk-kairat-almaty/fk-kairat-almaty-logo-footylogos.svg",
-    "away_team": "CSU Craiova",
-    "away_flag": "https://assets.footylogos.com/logos/csu-craiova/csu-craiova-logo-footylogos.svg",
-    "start_time": "2026-12-10T21:15:00+05:45",
-    "end_time": "2026-12-10T23:15:00+05:45"
-  },
-  {
-    "id": "football::fc-kairat-almaty-universitatea-craiova::2026-12-10T15:30:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "FC Kairat Almaty",
-    "home_flag": "https://img.sofascore.com/api/v1/team/5172/image",
-    "away_team": "Universitatea Craiova",
-    "away_flag": "https://img.sofascore.com/api/v1/team/116223/image",
-    "start_time": "2026-12-10T21:30:00+05:45",
-    "end_time": "2026-12-10T23:30:00+05:45"
-  },
-  {
-    "id": "cricket::bangladesh-south-africa::2026-12-10T16:00:00.000Z",
-    "league": "Bangladesh in South Africa, 3 T20I Series, 2026",
-    "home_team": "South Africa",
-    "home_flag": "https://aimages.willow.tv/teamLogos/southafrica.png",
-    "away_team": "Bangladesh",
-    "away_flag": "https://aimages.willow.tv/teamLogos/bangladesh.png",
-    "start_time": "2026-12-10T21:45:00+05:45",
-    "end_time": "2026-12-11T02:00:00+05:45"
-  },
-  {
-    "id": "unknown::horse-racing-horse-racing::2026-12-10T17:00:00.000Z",
-    "league": "Horse Racing",
-    "home_team": "Horse Racing",
-    "home_flag": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
-    "away_team": "Horse Racing",
-    "away_flag": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
-    "start_time": "2026-12-10T23:00:00+05:45",
-    "end_time": "2026-12-11T02:00:00+05:45"
-  },
-  {
-    "id": "football::al-fayha-diriyah::2026-12-10T17:30:00.000Z",
-    "league": "Saudi Pro League",
-    "home_team": "Diriyah",
-    "home_flag": "https://img.sofascore.com/api/v1/team/853574/image",
-    "away_team": "Al-Fayha",
-    "away_flag": "https://img.sofascore.com/api/v1/team/168094/image",
-    "start_time": "2026-12-10T23:30:00+05:45",
-    "end_time": "2026-12-11T01:30:00+05:45"
-  },
-  {
-    "id": "football::anderlecht-hoffenheim::2026-12-10T17:30:00.000Z",
-    "league": "Club Football",
-    "home_team": "Anderlecht",
-    "home_flag": "https://assets.footylogos.com/logos/rsc-anderlecht/rsc-anderlecht-logo-footylogos.svg",
-    "away_team": "Hoffenheim",
-    "away_flag": "https://assets.footylogos.com/logos/tsg-hoffenheim/tsg-hoffenheim-logo-footylogos.svg",
-    "start_time": "2026-12-10T23:30:00+05:45",
-    "end_time": "2026-12-11T01:30:00+05:45"
-  },
-  {
-    "id": "football::ararat-armenia-nec::2026-12-10T17:30:00.000Z",
-    "league": "Club Football",
-    "home_team": "Ararat-Armenia",
-    "home_flag": "https://assets.footylogos.com/logos/fc-ararat-armenia/fc-ararat-armenia-logo-footylogos.svg",
-    "away_team": "NEC",
-    "away_flag": "https://assets.footylogos.com/logos/nec-nijmegen/nec-nijmegen-logo-footylogos.svg",
-    "start_time": "2026-12-10T23:30:00+05:45",
-    "end_time": "2026-12-11T01:30:00+05:45"
-  },
-  {
-    "id": "football::atalanta-riga::2026-12-10T17:30:00.000Z",
-    "league": "Club Football",
-    "home_team": "Riga",
-    "home_flag": "https://assets.footylogos.com/logos/riga-fc/riga-fc-logo-footylogos.svg",
-    "away_team": "Atalanta",
-    "away_flag": "https://assets.footylogos.com/logos/atalanta/atalanta-logo-footylogos.svg",
-    "start_time": "2026-12-10T23:30:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::az-sturm-graz::2026-12-10T17:30:00.000Z",
-    "league": "Club Football",
-    "home_team": "AZ",
-    "home_flag": "https://assets.footylogos.com/logos/az-alkmaar/az-alkmaar-logo-footylogos.svg",
-    "away_team": "Sturm Graz",
-    "away_flag": "https://assets.footylogos.com/logos/sk-sturm-graz/sk-sturm-graz-logo-footylogos.svg",
-    "start_time": "2026-12-10T23:30:00+05:45",
-    "end_time": "2026-12-11T01:30:00+05:45"
-  },
-  {
-    "id": "football::brann-sporting-braga::2026-12-10T17:30:00.000Z",
-    "league": "Club Football",
-    "home_team": "Brann",
-    "home_flag": "https://assets.footylogos.com/logos/sk-brann/sk-brann-logo-footylogos.svg",
-    "away_team": "Sporting Braga",
-    "away_flag": "https://assets.footylogos.com/logos/sc-braga/sc-braga-logo-footylogos.svg",
-    "start_time": "2026-12-10T23:30:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::celje-olympiakos-piraeus::2026-12-10T17:30:00.000Z",
-    "league": "Club Football",
-    "home_team": "Celje",
-    "home_flag": "https://assets.footylogos.com/logos/nk-celje/nk-celje-logo-footylogos.svg",
-    "away_team": "Olympiakos Piraeus",
-    "away_flag": "https://assets.footylogos.com/logos/olympiacos/olympiacos-logo-footylogos.svg",
-    "start_time": "2026-12-10T23:30:00+05:45",
-    "end_time": "2026-12-11T01:30:00+05:45"
-  },
-  {
-    "id": "football::celta-de-vigo-olympique-marseille::2026-12-10T17:30:00.000Z",
-    "league": "Club Football",
-    "home_team": "Olympique Marseille",
-    "home_flag": "https://assets.footylogos.com/logos/olympique-de-marseille/olympique-de-marseille-logo-footylogos.svg",
-    "away_team": "Celta de Vigo",
-    "away_flag": "https://assets.footylogos.com/logos/celta-de-vigo/celta-de-vigo-logo-footylogos.svg",
-    "start_time": "2026-12-10T23:30:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::celtic-omonia-nicosia::2026-12-10T17:30:00.000Z",
-    "league": "Club Football",
-    "home_team": "Omonia Nicosia",
-    "home_flag": "https://assets.footylogos.com/logos/ac-omonia-nicosia/ac-omonia-nicosia-logo-footylogos.svg",
-    "away_team": "Celtic",
-    "away_flag": "https://assets.footylogos.com/logos/celtic/celtic-logo-footylogos.svg",
-    "start_time": "2026-12-10T23:30:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::crystal-palace-jagiellonia-bia-ystok::2026-12-10T17:30:00.000Z",
-    "league": "Club Football",
-    "home_team": "Jagiellonia Białystok",
-    "home_flag": "https://assets.footylogos.com/logos/jagiellonia-bialystok/jagiellonia-bialystok-logo-footylogos.svg",
-    "away_team": "Crystal Palace",
-    "away_flag": "https://assets.footylogos.com/logos/crystal-palace/crystal-palace-logo-footylogos.svg",
-    "start_time": "2026-12-10T23:30:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::dinamo-zagreb-rennes::2026-12-10T17:30:00.000Z",
-    "league": "Club Football",
-    "home_team": "Rennes",
-    "home_flag": "https://assets.footylogos.com/logos/stade-rennais/stade-rennais-logo-footylogos.svg",
-    "away_team": "Dinamo Zagreb",
-    "away_flag": "https://assets.footylogos.com/logos/gnk-dinamo-zagreb/gnk-dinamo-zagreb-logo-footylogos.svg",
-    "start_time": "2026-12-10T23:30:00+05:45",
-    "end_time": "2026-12-11T01:30:00+05:45"
-  },
-  {
-    "id": "football::hapoel-be-er-sheva-juventus::2026-12-10T17:30:00.000Z",
-    "league": "Club Football",
-    "home_team": "Hapoel Be'er Sheva",
-    "home_flag": "https://assets.footylogos.com/logos/hapoel-beer-sheva/hapoel-beer-sheva-logo-footylogos.svg",
-    "away_team": "Juventus",
-    "away_flag": "https://assets.footylogos.com/logos/juventus/juventus-logo-footylogos.svg",
-    "start_time": "2026-12-10T23:30:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "basketball::anadolu-efes-fenerbahce-tarfin::2026-12-10T18:00:00.000Z",
-    "league": "Euroleague",
-    "home_team": "Fenerbahçe Tarfin",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3514/image",
-    "away_team": "Anadolu Efes",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3515/image",
-    "start_time": "2026-12-10T23:45:00+05:45",
-    "end_time": "2026-12-11T02:15:00+05:45"
-  },
-  {
-    "id": "football::az-alkmaar-sk-sturm-graz::2026-12-10T18:00:00.000Z",
-    "league": "UEFA Europa League",
-    "home_team": "AZ Alkmaar",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2950/image",
-    "away_team": "SK Sturm Graz",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2051/image",
-    "start_time": "2026-12-10T23:45:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::cska-sofia-kuopion-palloseura::2026-12-10T18:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "Kuopion Palloseura",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2244/image",
-    "away_team": "CSKA Sofia",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3275/image",
-    "start_time": "2026-12-10T23:45:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::fc-ararat-armenia-nec-nijmegen::2026-12-10T18:00:00.000Z",
-    "league": "UEFA Europa League",
-    "home_team": "FC Ararat-Armenia",
-    "home_flag": "https://img.sofascore.com/api/v1/team/262229/image",
-    "away_team": "NEC Nijmegen",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2962/image",
-    "start_time": "2026-12-10T23:45:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::fc-iberia-1999-fk-crvena-zvezda::2026-12-10T18:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "FC Iberia 1999",
-    "home_flag": "https://img.sofascore.com/api/v1/team/116312/image",
-    "away_team": "FK Crvena zvezda",
-    "away_flag": "https://img.sofascore.com/api/v1/team/5149/image",
-    "start_time": "2026-12-10T23:45:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::fc-k-benhavn-fc-lugano::2026-12-10T18:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "FC København",
-    "home_flag": "https://img.sofascore.com/api/v1/team/1284/image",
-    "away_team": "FC Lugano",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2443/image",
-    "start_time": "2026-12-10T23:45:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::fc-midtjylland-lincoln-red-imps::2026-12-10T18:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "Lincoln Red Imps",
-    "home_flag": "https://img.sofascore.com/api/v1/team/126304/image",
-    "away_team": "FC Midtjylland",
-    "away_flag": "https://img.sofascore.com/api/v1/team/1289/image",
-    "start_time": "2026-12-10T23:45:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::fk-jablonec-trabzonspor::2026-12-10T18:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "Trabzonspor",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3051/image",
-    "away_team": "FK Jablonec",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2205/image",
-    "start_time": "2026-12-10T23:45:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::getafe-inter-club-d-escaldes::2026-12-10T18:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "Getafe",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2859/image",
-    "away_team": "Inter Club d'Escaldes",
-    "away_flag": "https://img.sofascore.com/api/v1/team/37946/image",
-    "start_time": "2026-12-10T23:45:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::gnk-dinamo-zagreb-stade-rennais::2026-12-10T18:00:00.000Z",
-    "league": "UEFA Europa League",
-    "home_team": "Stade Rennais",
-    "home_flag": "https://img.sofascore.com/api/v1/team/1658/image",
-    "away_team": "GNK Dinamo Zagreb",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2032/image",
-    "start_time": "2026-12-10T23:45:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::nk-celje-olympiacos-fc::2026-12-10T18:00:00.000Z",
-    "league": "UEFA Europa League",
-    "home_team": "NK Celje",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2413/image",
-    "away_team": "Olympiacos FC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3245/image",
-    "start_time": "2026-12-10T23:45:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::panathinaikos-fc-sc-freiburg::2026-12-10T18:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "SC Freiburg",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2538/image",
-    "away_team": "Panathinaikos FC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3248/image",
-    "start_time": "2026-12-10T23:45:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
-    "id": "football::rsc-anderlecht-tsg-hoffenheim::2026-12-10T18:00:00.000Z",
-    "league": "UEFA Europa League",
-    "home_team": "RSC Anderlecht",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2900/image",
-    "away_team": "TSG Hoffenheim",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2569/image",
-    "start_time": "2026-12-10T23:45:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
     "id": "basketball::kauno-zalgiris-kosner-baskonia::2026-12-10T18:00:00.000Z",
     "league": "Euroleague",
     "home_team": "Kauno Žalgiris",
@@ -1298,5 +738,65 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/344000/344077.png",
     "start_time": "2026-12-11T20:15:00+05:45",
     "end_time": "2026-12-12T00:15:00+05:45"
+  },
+  {
+    "id": "cricket::australia-new-zealand::2026-12-12T02:00:00.000Z",
+    "league": "New Zealand Tour of Australia",
+    "home_team": "Australia",
+    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340400/340493.png",
+    "away_team": "New Zealand",
+    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
+    "start_time": "2026-12-12T08:00:00+05:45",
+    "end_time": "2026-12-12T15:20:00+05:45"
+  },
+  {
+    "id": "cricket::canada-namibia::2026-12-12T03:30:00.000Z",
+    "league": "ICC Cricket World Cup Qualifier Play-off",
+    "home_team": "Namibia",
+    "home_flag": "https://flagcdn.com/w160/na.png",
+    "away_team": "Canada",
+    "away_flag": "https://flagcdn.com/w160/ca.png",
+    "start_time": "2026-12-12T09:15:00+05:45",
+    "end_time": "2026-12-12T17:15:00+05:45"
+  },
+  {
+    "id": "cricket::jersey-nepal::2026-12-12T03:30:00.000Z",
+    "league": "ICC Cricket World Cup Qualifier Play-off",
+    "home_team": "Nepal",
+    "home_flag": "https://flagcdn.com/w160/np.png",
+    "away_team": "Jersey",
+    "away_flag": "https://flagcdn.com/w160/je.png",
+    "start_time": "2026-12-12T09:15:00+05:45",
+    "end_time": "2026-12-12T17:15:00+05:45"
+  },
+  {
+    "id": "cricket::tbd-tbd::2026-12-12T07:30:00.000Z",
+    "league": "Gelephu Men's T20I Series",
+    "home_team": "TBD",
+    "home_flag": "",
+    "away_team": "TBD",
+    "away_flag": "",
+    "start_time": "2026-12-12T13:15:00+05:45",
+    "end_time": "2026-12-12T17:15:00+05:45"
+  },
+  {
+    "id": "cricket::melbourne-renegades-perth-scorchers::2026-12-12T09:00:00.000Z",
+    "league": "Big Bash League",
+    "home_team": "Melbourne Renegades",
+    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313469.logo.png",
+    "away_team": "Perth Scorchers",
+    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313468.logo.png",
+    "start_time": "2026-12-12T14:55:00+05:45",
+    "end_time": "2026-12-12T18:55:00+05:45"
+  },
+  {
+    "id": "cricket::abu-dhabi-knight-riders-desert-vipers::2026-12-12T14:30:00.000Z",
+    "league": "ILT20",
+    "home_team": "Desert Vipers",
+    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/411100/411156.png",
+    "away_team": "Abu Dhabi Knight Riders",
+    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/349600/349617.png",
+    "start_time": "2026-12-12T20:15:00+05:45",
+    "end_time": "2026-12-13T00:15:00+05:45"
   }
 ]
