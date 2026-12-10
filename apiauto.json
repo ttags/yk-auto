@@ -70,102 +70,12 @@
     "end_time": "2026-12-10T03:45:00+05:45"
   },
   {
-    "id": "football::panama-peru::2026-12-09T23:00:00.000Z",
-    "league": "Amistoso Internacional",
-    "home_team": "Peru",
-    "home_flag": "https://img.sofascore.com/api/v1/team/323787/image",
-    "away_team": "Panama",
-    "away_flag": "https://img.sofascore.com/api/v1/team/132954/image",
-    "start_time": "2026-12-10T05:00:00+05:45",
-    "end_time": "2026-12-10T07:00:00+05:45"
-  },
-  {
-    "id": "basketball::pittsburgh-panthers-west-virginia-mountaineers::2026-12-09T23:00:00.000Z",
-    "league": "NCAA Men's Division I",
-    "home_team": "Pittsburgh Panthers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/34638/image",
-    "away_team": "West Virginia Mountaineers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/34642/image",
-    "start_time": "2026-12-10T05:10:00+05:45",
-    "end_time": "2026-12-10T07:40:00+05:45"
-  },
-  {
-    "id": "basketball::michigan-wolverines-rutgers-scarlet-knights::2026-12-09T23:30:00.000Z",
-    "league": "NCAA Men's Division I",
-    "home_team": "Rutgers Scarlet Knights",
-    "home_flag": "https://img.sofascore.com/api/v1/team/86666/image",
-    "away_team": "Michigan Wolverines",
-    "away_flag": "https://img.sofascore.com/api/v1/team/34615/image",
-    "start_time": "2026-12-10T05:30:00+05:45",
-    "end_time": "2026-12-10T08:00:00+05:45"
-  },
-  {
-    "id": "basketball::central-michigan-chippewas-kent-state-golden-flashes::2026-12-10T00:00:00.000Z",
-    "league": "NCAA Men's Division I",
-    "home_team": "Central Michigan Chippewas",
-    "home_flag": "https://img.sofascore.com/api/v1/team/86694/image",
-    "away_team": "Kent State Golden Flashes",
-    "away_flag": "https://img.sofascore.com/api/v1/team/87818/image",
-    "start_time": "2026-12-10T06:00:00+05:45",
-    "end_time": "2026-12-10T08:30:00+05:45"
-  },
-  {
-    "id": "basketball::connecticut-huskies-notre-dame-fighting-irish::2026-12-10T00:00:00.000Z",
-    "league": "NCAA Women's Division I",
-    "home_team": "Notre Dame Fighting Irish",
-    "home_flag": "https://img.sofascore.com/api/v1/team/94657/image",
-    "away_team": "Connecticut Huskies",
-    "away_flag": "https://img.sofascore.com/api/v1/team/94659/image",
-    "start_time": "2026-12-10T06:00:00+05:45",
-    "end_time": "2026-12-10T08:30:00+05:45"
-  },
-  {
-    "id": "basketball::massachusetts-minutemen-western-michigan-broncos::2026-12-10T00:00:00.000Z",
-    "league": "NCAA Men's Division I",
-    "home_team": "Massachusetts Minutemen",
-    "home_flag": "https://img.sofascore.com/api/v1/team/86806/image",
-    "away_team": "Western Michigan Broncos",
-    "away_flag": "https://img.sofascore.com/api/v1/team/86784/image",
-    "start_time": "2026-12-10T06:00:00+05:45",
-    "end_time": "2026-12-10T08:30:00+05:45"
-  },
-  {
-    "id": "basketball::north-dakota-fighting-sioux-siu-edwardsville-cougars::2026-12-10T00:00:00.000Z",
-    "league": "NCAA Men's Division I",
-    "home_team": "SIU Edwardsville Cougars",
-    "home_flag": "https://img.sofascore.com/api/v1/team/87184/image",
-    "away_team": "North Dakota Fighting Sioux",
-    "away_flag": "https://img.sofascore.com/api/v1/team/86714/image",
-    "start_time": "2026-12-10T06:00:00+05:45",
-    "end_time": "2026-12-10T08:30:00+05:45"
-  },
-  {
-    "id": "basketball::siena-saints-st-bonaventure-bonnies::2026-12-10T00:00:00.000Z",
-    "league": "NCAA Men's Division I",
-    "home_team": "Siena Saints",
-    "home_flag": "https://img.sofascore.com/api/v1/team/34651/image",
-    "away_team": "St. Bonaventure Bonnies",
-    "away_flag": "https://img.sofascore.com/api/v1/team/66350/image",
-    "start_time": "2026-12-10T06:00:00+05:45",
-    "end_time": "2026-12-10T08:30:00+05:45"
-  },
-  {
     "id": "hockey::boston-fleet-ottawa-charge::2026-12-10T00:00:00.000Z",
     "league": "Professional Women's Hockey League",
     "home_team": "Boston Fleet",
     "home_flag": "https://img.sofascore.com/api/v1/team/501486/image",
     "away_team": "Ottawa Charge",
     "away_flag": "https://img.sofascore.com/api/v1/team/501479/image",
-    "start_time": "2026-12-10T06:00:00+05:45",
-    "end_time": "2026-12-10T08:30:00+05:45"
-  },
-  {
-    "id": "hockey::detroit-red-wings-new-jersey-devils::2026-12-10T00:00:00.000Z",
-    "league": "NHL",
-    "home_team": "New Jersey Devils",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3704/image",
-    "away_team": "Detroit Red Wings",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3685/image",
     "start_time": "2026-12-10T06:00:00+05:45",
     "end_time": "2026-12-10T08:30:00+05:45"
   },
@@ -180,136 +90,6 @@
     "end_time": "2026-12-10T09:00:00+05:45"
   },
   {
-    "id": "football::atletico-nacional-once-caldas::2026-12-10T00:30:00.000Z",
-    "league": "Primera A",
-    "home_team": "Atlético Nacional",
-    "home_flag": "https://img.sofascore.com/api/v1/team/6106/image",
-    "away_team": "Once Caldas",
-    "away_flag": "https://img.sofascore.com/api/v1/team/6118/image",
-    "start_time": "2026-12-10T06:30:00+05:45",
-    "end_time": "2026-12-10T08:30:00+05:45"
-  },
-  {
-    "id": "football::independiente-medellin-independiente-santa-fe::2026-12-10T00:30:00.000Z",
-    "league": "Primera A",
-    "home_team": "Independiente Santa Fe",
-    "home_flag": "https://img.sofascore.com/api/v1/team/6116/image",
-    "away_team": "Independiente Medellín",
-    "away_flag": "https://img.sofascore.com/api/v1/team/6115/image",
-    "start_time": "2026-12-10T06:30:00+05:45",
-    "end_time": "2026-12-10T08:30:00+05:45"
-  },
-  {
-    "id": "hockey::dallas-stars-toronto-maple-leafs::2026-12-10T00:30:00.000Z",
-    "league": "NHL",
-    "home_team": "Dallas Stars",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3684/image",
-    "away_team": "Toronto Maple Leafs",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3693/image",
-    "start_time": "2026-12-10T06:30:00+05:45",
-    "end_time": "2026-12-10T09:00:00+05:45"
-  },
-  {
-    "id": "basketball::iowa-hawkeyes-iowa-state-cyclones::2026-12-10T01:00:00.000Z",
-    "league": "NCAA Women's Division I",
-    "home_team": "Iowa Hawkeyes",
-    "home_flag": "https://img.sofascore.com/api/v1/team/271077/image",
-    "away_team": "Iowa State Cyclones",
-    "away_flag": "https://img.sofascore.com/api/v1/team/249072/image",
-    "start_time": "2026-12-10T07:00:00+05:45",
-    "end_time": "2026-12-10T09:30:00+05:45"
-  },
-  {
-    "id": "basketball::minnesota-golden-gophers-northern-iowa-panthers::2026-12-10T01:00:00.000Z",
-    "league": "NCAA Women's Division I",
-    "home_team": "Minnesota Golden Gophers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/271249/image",
-    "away_team": "Northern Iowa Panthers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/249419/image",
-    "start_time": "2026-12-10T07:00:00+05:45",
-    "end_time": "2026-12-10T09:30:00+05:45"
-  },
-  {
-    "id": "basketball::atenas-de-cordoba-regatas-corrientes::2026-12-10T01:00:00.000Z",
-    "league": "Argentina Liga Nacional",
-    "home_team": "Regatas Corrientes",
-    "home_flag": "https://img.sofascore.com/api/v1/team/125894/image",
-    "away_team": "Atenas de Córdoba",
-    "away_flag": "https://img.sofascore.com/api/v1/team/125872/image",
-    "start_time": "2026-12-10T07:05:00+05:45",
-    "end_time": "2026-12-10T09:35:00+05:45"
-  },
-  {
-    "id": "basketball::maryland-terrapins-michigan-state-spartans::2026-12-10T01:30:00.000Z",
-    "league": "NCAA Men's Division I",
-    "home_team": "Maryland Terrapins",
-    "home_flag": "https://img.sofascore.com/api/v1/team/34611/image",
-    "away_team": "Michigan State Spartans",
-    "away_flag": "https://img.sofascore.com/api/v1/team/34656/image",
-    "start_time": "2026-12-10T07:30:00+05:45",
-    "end_time": "2026-12-10T10:00:00+05:45"
-  },
-  {
-    "id": "basketball::boston-college-eagles-northeastern-huskies::2026-12-10T02:00:00.000Z",
-    "league": "NCAA Men's Division I",
-    "home_team": "Boston College Eagles",
-    "home_flag": "https://img.sofascore.com/api/v1/team/34646/image",
-    "away_team": "Northeastern Huskies",
-    "away_flag": "https://img.sofascore.com/api/v1/team/87182/image",
-    "start_time": "2026-12-10T08:00:00+05:45",
-    "end_time": "2026-12-10T10:30:00+05:45"
-  },
-  {
-    "id": "basketball::california-baptist-lancers-pepperdine-waves::2026-12-10T02:00:00.000Z",
-    "league": "NCAA Women's Division I",
-    "home_team": "California Baptist Lancers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/371228/image",
-    "away_team": "Pepperdine Waves",
-    "away_flag": "https://img.sofascore.com/api/v1/team/271038/image",
-    "start_time": "2026-12-10T08:00:00+05:45",
-    "end_time": "2026-12-10T10:30:00+05:45"
-  },
-  {
-    "id": "basketball::california-baptist-lancers-utah-utes::2026-12-10T02:00:00.000Z",
-    "league": "NCAA Men's Division I",
-    "home_team": "Utah Utes",
-    "home_flag": "https://img.sofascore.com/api/v1/team/34644/image",
-    "away_team": "California Baptist Lancers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/303671/image",
-    "start_time": "2026-12-10T08:00:00+05:45",
-    "end_time": "2026-12-10T10:30:00+05:45"
-  },
-  {
-    "id": "basketball::gonzaga-bulldogs-incarnate-word-cardinals::2026-12-10T02:00:00.000Z",
-    "league": "NCAA Men's Division I",
-    "home_team": "Gonzaga Bulldogs",
-    "home_flag": "https://img.sofascore.com/api/v1/team/34620/image",
-    "away_team": "Incarnate Word Cardinals",
-    "away_flag": "https://img.sofascore.com/api/v1/team/236896/image",
-    "start_time": "2026-12-10T08:00:00+05:45",
-    "end_time": "2026-12-10T10:30:00+05:45"
-  },
-  {
-    "id": "basketball::idaho-vandals-long-beach-state-49ers::2026-12-10T02:00:00.000Z",
-    "league": "NCAA Women's Division I",
-    "home_team": "Long Beach State 49ers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/249068/image",
-    "away_team": "Idaho Vandals",
-    "away_flag": "https://img.sofascore.com/api/v1/team/216393/image",
-    "start_time": "2026-12-10T08:00:00+05:45",
-    "end_time": "2026-12-10T10:30:00+05:45"
-  },
-  {
-    "id": "basketball::kentucky-wildcats-louisville-cardinals::2026-12-10T02:00:00.000Z",
-    "league": "NCAA Women's Division I",
-    "home_team": "Kentucky Wildcats",
-    "home_flag": "https://img.sofascore.com/api/v1/team/216413/image",
-    "away_team": "Louisville Cardinals",
-    "away_flag": "https://img.sofascore.com/api/v1/team/216384/image",
-    "start_time": "2026-12-10T08:00:00+05:45",
-    "end_time": "2026-12-10T10:30:00+05:45"
-  },
-  {
     "id": "cricket::australia-new-zealand::2026-12-10T02:00:00.000Z",
     "league": "New Zealand Tour of Australia",
     "home_team": "Australia",
@@ -318,56 +98,6 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
     "start_time": "2026-12-10T08:00:00+05:45",
     "end_time": "2026-12-10T15:20:00+05:45"
-  },
-  {
-    "id": "football::chivas-monterrey::2026-12-10T02:00:00.000Z",
-    "league": "Liga MX, Apertura Women's",
-    "home_team": "Chivas",
-    "home_flag": "https://static.flashscore.com/res/image/data/ro844CyS-lEs0thDm.png",
-    "away_team": "Monterrey",
-    "away_flag": "https://img.sofascore.com/api/v1/team/274540/image",
-    "start_time": "2026-12-10T08:00:00+05:45",
-    "end_time": "2026-12-10T10:00:00+05:45"
-  },
-  {
-    "id": "basketball::pepperdine-waves-prairie-view-a-m-panthers::2026-12-10T02:30:00.000Z",
-    "league": "NCAA Men's Division I",
-    "home_team": "Pepperdine Waves",
-    "home_flag": "https://img.sofascore.com/api/v1/team/86692/image",
-    "away_team": "Prairie View A&M Panthers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/88334/image",
-    "start_time": "2026-12-10T08:30:00+05:45",
-    "end_time": "2026-12-10T11:00:00+05:45"
-  },
-  {
-    "id": "hockey::los-angeles-kings-san-jose-sharks::2026-12-10T02:30:00.000Z",
-    "league": "NHL",
-    "home_team": "Los Angeles Kings",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3688/image",
-    "away_team": "San Jose Sharks",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3696/image",
-    "start_time": "2026-12-10T08:30:00+05:45",
-    "end_time": "2026-12-10T11:00:00+05:45"
-  },
-  {
-    "id": "basketball::brigham-young-cougars-utah-state-aggies::2026-12-10T03:00:00.000Z",
-    "league": "NCAA Men's Division I",
-    "home_team": "Brigham Young Cougars",
-    "home_flag": "https://img.sofascore.com/api/v1/team/34604/image",
-    "away_team": "Utah State Aggies",
-    "away_flag": "https://img.sofascore.com/api/v1/team/34637/image",
-    "start_time": "2026-12-10T09:00:00+05:45",
-    "end_time": "2026-12-10T11:30:00+05:45"
-  },
-  {
-    "id": "basketball::new-mexico-state-aggies-st-mary-s-gaels::2026-12-10T03:00:00.000Z",
-    "league": "NCAA Men's Division I",
-    "home_team": "St Mary's Gaels",
-    "home_flag": "https://img.sofascore.com/api/v1/team/41207/image",
-    "away_team": "New Mexico State Aggies",
-    "away_flag": "https://img.sofascore.com/api/v1/team/41220/image",
-    "start_time": "2026-12-10T09:00:00+05:45",
-    "end_time": "2026-12-10T11:30:00+05:45"
   },
   {
     "id": "cricket::bangladesh-women-new-zealand-women::2026-12-10T03:00:00.000Z",
@@ -387,7 +117,7 @@
     "away_team": "Namibia",
     "away_flag": "https://flagcdn.com/w160/na.png",
     "start_time": "2026-12-10T09:00:00+05:45",
-    "end_time": "2026-12-10T17:15:00+05:45"
+    "end_time": "2026-12-10T15:35:00+05:45"
   },
   {
     "id": "cricket::nepal-uae::2026-12-10T03:00:00.000Z",
@@ -407,7 +137,7 @@
     "away_team": "United Arab Emirates",
     "away_flag": "https://flagcdn.com/w160/ae.png",
     "start_time": "2026-12-10T09:00:00+05:45",
-    "end_time": "2026-12-10T17:00:00+05:45"
+    "end_time": "2026-12-10T15:20:00+05:45"
   },
   {
     "id": "unknown::golf-evento-golf-evento::2026-12-10T07:30:00.000Z",
@@ -430,6 +160,16 @@
     "end_time": "2026-12-10T18:00:00+05:45"
   },
   {
+    "id": "basketball::illawarra-hawks-tasmania-jackjumpers::2026-12-10T08:30:00.000Z",
+    "league": "NBL",
+    "home_team": "Illawarra Hawks",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3613/image",
+    "away_team": "Tasmania Jackjumpers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/400450/image",
+    "start_time": "2026-12-10T14:30:00+05:45",
+    "end_time": "2026-12-10T17:00:00+05:45"
+  },
+  {
     "id": "unknown::darts-pdc-darts-pdc::2026-12-10T09:00:00.000Z",
     "league": "DARTS PDC",
     "home_team": "DARTS PDC",
@@ -448,6 +188,16 @@
     "away_flag": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
     "start_time": "2026-12-10T17:15:00+05:45",
     "end_time": "2026-12-10T20:15:00+05:45"
+  },
+  {
+    "id": "football::kerala-blasters-sporting-delhi::2026-12-10T11:30:00.000Z",
+    "league": "Indian Super League",
+    "home_team": "Kerala Blasters",
+    "home_flag": "https://img.sofascore.com/api/v1/team/174598/image",
+    "away_team": "Sporting Delhi",
+    "away_flag": "https://img.sofascore.com/api/v1/team/331840/image",
+    "start_time": "2026-12-10T17:30:00+05:45",
+    "end_time": "2026-12-10T19:30:00+05:45"
   },
   {
     "id": "football::lion-city-sailors-persib-bandung::2026-12-10T11:30:00.000Z",
@@ -538,6 +288,16 @@
     "away_flag": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
     "start_time": "2026-12-10T20:00:00+05:45",
     "end_time": "2026-12-11T00:00:00+05:45"
+  },
+  {
+    "id": "football::chennaiyin-fc-churchill-brothers-sc::2026-12-10T14:00:00.000Z",
+    "league": "Indian Super League",
+    "home_team": "Chennaiyin FC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/174590/image",
+    "away_team": "Churchill Brothers SC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/40078/image",
+    "start_time": "2026-12-10T20:00:00+05:45",
+    "end_time": "2026-12-10T22:00:00+05:45"
   },
   {
     "id": "cricket::dubai-capitals-gulf-giants::2026-12-10T14:30:00.000Z",
@@ -1360,12 +1120,12 @@
     "end_time": "2026-12-11T11:30:00+05:45"
   },
   {
-    "id": "cricket::2nd-place-5th-place::2026-12-11T03:30:00.000Z",
+    "id": "cricket::maldives-nepal-a::2026-12-11T03:30:00.000Z",
     "league": "Gelephu Men's T20I Series",
-    "home_team": "2nd Place",
-    "home_flag": "",
-    "away_team": "5th Place",
-    "away_flag": "",
+    "home_team": "Nepal A",
+    "home_flag": "https://flagcdn.com/w160/np.png",
+    "away_team": "Maldives",
+    "away_flag": "https://flagcdn.com/w160/mv.png",
     "start_time": "2026-12-11T09:15:00+05:45",
     "end_time": "2026-12-11T13:15:00+05:45"
   },
@@ -1390,12 +1150,22 @@
     "end_time": "2026-12-11T13:50:00+05:45"
   },
   {
-    "id": "cricket::3rd-place-4th-place::2026-12-11T07:30:00.000Z",
+    "id": "basketball::new-zealand-breakers-sydney-kings::2026-12-11T06:30:00.000Z",
+    "league": "NBL",
+    "home_team": "New Zealand Breakers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/122090/image",
+    "away_team": "Sydney Kings",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3614/image",
+    "start_time": "2026-12-11T12:30:00+05:45",
+    "end_time": "2026-12-11T15:00:00+05:45"
+  },
+  {
+    "id": "cricket::bhutan-thailand::2026-12-11T07:30:00.000Z",
     "league": "Gelephu Men's T20I Series",
-    "home_team": "3rd Place",
-    "home_flag": "",
-    "away_team": "4th Place",
-    "away_flag": "",
+    "home_team": "Bhutan",
+    "home_flag": "https://flagcdn.com/w160/bh.png",
+    "away_team": "Thailand",
+    "away_flag": "https://flagcdn.com/w160/th.png",
     "start_time": "2026-12-11T13:15:00+05:45",
     "end_time": "2026-12-11T17:15:00+05:45"
   },
