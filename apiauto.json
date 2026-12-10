@@ -380,6 +380,16 @@
     "end_time": "2026-12-10T11:30:00+05:45"
   },
   {
+    "id": "cricket::bangladesh-women-new-zealand-women::2026-12-10T03:00:00.000Z",
+    "league": "Twenty20 International Women",
+    "home_team": "New Zealand Women",
+    "home_flag": "https://img.sofascore.com/api/v1/team/213115/image",
+    "away_team": "Bangladesh Women",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187809/image",
+    "start_time": "2026-12-10T09:00:00+05:45",
+    "end_time": "2026-12-10T13:00:00+05:45"
+  },
+  {
     "id": "cricket::kuwait-namibia::2026-12-10T03:00:00.000Z",
     "league": "ICC Cricket World Cup Qualifier Play-off",
     "home_team": "Kuwait",
