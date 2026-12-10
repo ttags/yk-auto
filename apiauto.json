@@ -10,16 +10,6 @@
     "end_time": "2026-12-10T03:45:00+05:45"
   },
   {
-    "id": "football::atletico-madrid-psv-eindhoven::2026-12-09T20:00:00.000Z",
-    "league": "Champions League",
-    "home_team": "PSV Eindhoven",
-    "home_flag": "https://img.singhs.com.np/team/8640.png",
-    "away_team": "Atlético Madrid",
-    "away_flag": "https://img.singhs.com.np/team/9906.png",
-    "start_time": "2026-12-10T01:45:00+05:45",
-    "end_time": "2026-12-10T03:45:00+05:45"
-  },
-  {
     "id": "football::atletico-madrid-psv::2026-12-09T20:00:00.000Z",
     "league": "UEFA Champions League",
     "home_team": "PSV",
@@ -620,6 +610,16 @@
     "end_time": "2026-12-11T01:30:00+05:45"
   },
   {
+    "id": "football::hapoel-beer-sheva-juventus::2026-12-10T17:30:00.000Z",
+    "league": "Europa League",
+    "home_team": "Hapoel Beer Sheva",
+    "home_flag": "https://img.singhs.com.np/team/9754.png",
+    "away_team": "Juventus",
+    "away_flag": "https://img.singhs.com.np/team/9885.png",
+    "start_time": "2026-12-10T23:30:00+05:45",
+    "end_time": "2026-12-11T01:45:00+05:45"
+  },
+  {
     "id": "basketball::anadolu-efes-fenerbahce-tarfin::2026-12-10T18:00:00.000Z",
     "league": "Euroleague",
     "home_team": "Fenerbahçe Tarfin",
@@ -760,16 +760,6 @@
     "end_time": "2026-12-11T01:45:00+05:45"
   },
   {
-    "id": "football::hapoel-be-er-sheva-juventus::2026-12-10T18:00:00.000Z",
-    "league": "UEFA Europa League",
-    "home_team": "Hapoel Be'er Sheva",
-    "home_flag": "https://img.sofascore.com/api/v1/team/5202/image",
-    "away_team": "Juventus",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2687/image",
-    "start_time": "2026-12-10T23:45:00+05:45",
-    "end_time": "2026-12-11T01:45:00+05:45"
-  },
-  {
     "id": "football::nk-celje-olympiacos-fc::2026-12-10T18:00:00.000Z",
     "league": "UEFA Europa League",
     "home_team": "NK Celje",
@@ -870,6 +860,26 @@
     "end_time": "2026-12-11T04:15:00+05:45"
   },
   {
+    "id": "football::benfica-ofi-crete::2026-12-10T20:00:00.000Z",
+    "league": "Europa League",
+    "home_team": "Benfica",
+    "home_flag": "https://img.singhs.com.np/team/9772.png",
+    "away_team": "OFI Crete",
+    "away_flag": "https://img.singhs.com.np/team/7753.png",
+    "start_time": "2026-12-11T01:45:00+05:45",
+    "end_time": "2026-12-11T04:00:00+05:45"
+  },
+  {
+    "id": "football::milan-sunderland::2026-12-10T20:00:00.000Z",
+    "league": "Europa League",
+    "home_team": "Milan",
+    "home_flag": "https://img.singhs.com.np/team/8564.png",
+    "away_team": "Sunderland",
+    "away_flag": "https://img.singhs.com.np/team/8472.png",
+    "start_time": "2026-12-11T01:45:00+05:45",
+    "end_time": "2026-12-11T03:45:00+05:45"
+  },
+  {
     "id": "football::ac-milan-sunderland::2026-12-10T20:00:00.000Z",
     "league": "UEFA Europa League",
     "home_team": "AC Milan",
@@ -926,16 +936,6 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/2681/image",
     "away_team": "Beşiktaş JK",
     "away_flag": "https://img.sofascore.com/api/v1/team/3050/image",
-    "start_time": "2026-12-11T02:00:00+05:45",
-    "end_time": "2026-12-11T04:00:00+05:45"
-  },
-  {
-    "id": "football::benfica-ofi-crete::2026-12-10T20:00:00.000Z",
-    "league": "UEFA Europa League",
-    "home_team": "Benfica",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3006/image",
-    "away_team": "OFI Crete",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3241/image",
     "start_time": "2026-12-11T02:00:00+05:45",
     "end_time": "2026-12-11T04:00:00+05:45"
   },
