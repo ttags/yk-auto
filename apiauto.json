@@ -90,6 +90,16 @@
     "end_time": "2026-12-10T07:30:00+05:45"
   },
   {
+    "id": "football::panama-peru::2026-12-09T23:00:00.000Z",
+    "league": "Amistoso Internacional",
+    "home_team": "Peru",
+    "home_flag": "https://img.sofascore.com/api/v1/team/323787/image",
+    "away_team": "Panama",
+    "away_flag": "https://img.sofascore.com/api/v1/team/132954/image",
+    "start_time": "2026-12-10T05:00:00+05:45",
+    "end_time": "2026-12-10T07:00:00+05:45"
+  },
+  {
     "id": "basketball::michigan-wolverines-rutgers-scarlet-knights::2026-12-09T23:30:00.000Z",
     "league": "NCAA Men's Division I",
     "home_team": "Rutgers Scarlet Knights",
@@ -178,6 +188,26 @@
     "away_flag": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
     "start_time": "2026-12-10T06:00:00+05:45",
     "end_time": "2026-12-10T09:00:00+05:45"
+  },
+  {
+    "id": "football::atletico-nacional-once-caldas::2026-12-10T00:30:00.000Z",
+    "league": "Primera A",
+    "home_team": "Atlético Nacional",
+    "home_flag": "https://img.sofascore.com/api/v1/team/6106/image",
+    "away_team": "Once Caldas",
+    "away_flag": "https://img.sofascore.com/api/v1/team/6118/image",
+    "start_time": "2026-12-10T06:30:00+05:45",
+    "end_time": "2026-12-10T08:30:00+05:45"
+  },
+  {
+    "id": "football::independiente-medellin-independiente-santa-fe::2026-12-10T00:30:00.000Z",
+    "league": "Primera A",
+    "home_team": "Independiente Santa Fe",
+    "home_flag": "https://img.sofascore.com/api/v1/team/6116/image",
+    "away_team": "Independiente Medellín",
+    "away_flag": "https://img.sofascore.com/api/v1/team/6115/image",
+    "start_time": "2026-12-10T06:30:00+05:45",
+    "end_time": "2026-12-10T08:30:00+05:45"
   },
   {
     "id": "hockey::dallas-stars-toronto-maple-leafs::2026-12-10T00:30:00.000Z",
