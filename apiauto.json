@@ -730,6 +730,16 @@
     "end_time": "2026-12-11T19:40:00+05:45"
   },
   {
+    "id": "cricket::ilt20-ilt20::2026-12-11T14:30:00.000Z",
+    "league": "🏆ILT20 League 2026",
+    "home_team": "ILT20",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+    "away_team": "ILT20",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+    "start_time": "2026-12-11T20:15:00+05:45",
+    "end_time": "2026-12-12T00:15:00+05:45"
+  },
+  {
     "id": "cricket::mi-emirates-sharjah-warriorz::2026-12-11T14:30:00.000Z",
     "league": "ILT20",
     "home_team": "Sharjah Warriorz",
@@ -770,6 +780,16 @@
     "end_time": "2026-12-12T17:15:00+05:45"
   },
   {
+    "id": "cricket::kuwait-namibia::2026-12-12T03:00:00.000Z",
+    "league": "🏆WC Qualifier Playoff 2026",
+    "home_team": "Kuwait",
+    "home_flag": "https://aimages.willow.tv/teamLogos/canada.png",
+    "away_team": "Namibia",
+    "away_flag": "https://aimages.willow.tv/teamLogos/namibia.png",
+    "start_time": "2026-12-12T09:00:00+05:45",
+    "end_time": "2026-12-12T13:00:00+05:45"
+  },
+  {
     "id": "cricket::tbd-tbd::2026-12-12T07:30:00.000Z",
     "league": "Gelephu Men's T20I Series",
     "home_team": "TBD",
@@ -798,5 +818,15 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/349600/349617.png",
     "start_time": "2026-12-12T20:15:00+05:45",
     "end_time": "2026-12-13T00:15:00+05:45"
+  },
+  {
+    "id": "cricket::bangladesh-south-africa::2026-12-12T16:00:00.000Z",
+    "league": "🏆ODI Series",
+    "home_team": "South Africa",
+    "home_flag": "https://aimages.willow.tv/teamLogos/southafrica.png",
+    "away_team": "Bangladesh",
+    "away_flag": "https://aimages.willow.tv/teamLogos/bangladesh.png",
+    "start_time": "2026-12-12T21:45:00+05:45",
+    "end_time": "2026-12-13T01:45:00+05:45"
   }
 ]
