@@ -790,12 +790,12 @@
     "end_time": "2026-12-12T13:00:00+05:45"
   },
   {
-    "id": "cricket::tbd-tbd::2026-12-12T07:30:00.000Z",
+    "id": "cricket::bhutan-nepal-a::2026-12-12T07:30:00.000Z",
     "league": "Gelephu Men's T20I Series",
-    "home_team": "TBD",
-    "home_flag": "",
-    "away_team": "TBD",
-    "away_flag": "",
+    "home_team": "Nepal A",
+    "home_flag": "https://flagcdn.com/w160/np.png",
+    "away_team": "Bhutan",
+    "away_flag": "https://flagcdn.com/w160/bt.png",
     "start_time": "2026-12-12T13:15:00+05:45",
     "end_time": "2026-12-12T17:15:00+05:45"
   },
