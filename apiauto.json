@@ -750,6 +750,16 @@
     "end_time": "2026-12-12T00:15:00+05:45"
   },
   {
+    "id": "football::elche-sevilla::2026-12-11T20:00:00.000Z",
+    "league": "LaLiga",
+    "home_team": "Elche",
+    "home_flag": "https://img.singhs.com.np/team/10268.png",
+    "away_team": "Sevilla",
+    "away_flag": "https://img.singhs.com.np/team/8302.png",
+    "start_time": "2026-12-12T01:45:00+05:45",
+    "end_time": "2026-12-12T03:45:00+05:45"
+  },
+  {
     "id": "cricket::australia-new-zealand::2026-12-12T02:00:00.000Z",
     "league": "New Zealand Tour of Australia",
     "home_team": "Australia",
@@ -810,6 +820,26 @@
     "end_time": "2026-12-12T18:55:00+05:45"
   },
   {
+    "id": "cricket::bangladesh-south-africa::2026-12-12T12:30:00.000Z",
+    "league": "Bangladesh in South Africa, 3 T20I Series, 2026",
+    "home_team": "South Africa",
+    "home_flag": "https://aimages.willow.tv/teamLogos/southafrica.png",
+    "away_team": "Bangladesh",
+    "away_flag": "https://aimages.willow.tv/teamLogos/bangladesh.png",
+    "start_time": "2026-12-12T18:15:00+05:45",
+    "end_time": "2026-12-12T22:15:00+05:45"
+  },
+  {
+    "id": "football::deportivo-alaves-levante::2026-12-12T13:00:00.000Z",
+    "league": "LaLiga",
+    "home_team": "Levante",
+    "home_flag": "https://img.singhs.com.np/team/8581.png",
+    "away_team": "Deportivo Alavés",
+    "away_flag": "https://img.singhs.com.np/team/9866.png",
+    "start_time": "2026-12-12T18:45:00+05:45",
+    "end_time": "2026-12-12T20:45:00+05:45"
+  },
+  {
     "id": "cricket::abu-dhabi-knight-riders-desert-vipers::2026-12-12T14:30:00.000Z",
     "league": "ILT20",
     "home_team": "Desert Vipers",
@@ -818,6 +848,16 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/349600/349617.png",
     "start_time": "2026-12-12T20:15:00+05:45",
     "end_time": "2026-12-13T00:15:00+05:45"
+  },
+  {
+    "id": "football::augsburg-borussia-dortmund::2026-12-12T14:30:00.000Z",
+    "league": "Bundesliga",
+    "home_team": "Borussia Dortmund",
+    "home_flag": "https://img.singhs.com.np/team/9789.png",
+    "away_team": "Augsburg",
+    "away_flag": "https://img.singhs.com.np/team/8406.png",
+    "start_time": "2026-12-12T20:15:00+05:45",
+    "end_time": "2026-12-12T22:15:00+05:45"
   },
   {
     "id": "cricket::bangladesh-south-africa::2026-12-12T16:00:00.000Z",
