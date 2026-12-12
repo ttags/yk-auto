@@ -140,36 +140,6 @@
     "end_time": "2026-12-12T21:45:00+05:45"
   },
   {
-    "id": "rugby::aviron-bayonnais-ulster-rugby::2026-12-12T13:00:00.000Z",
-    "league": "European Rugby Challenge Cup",
-    "home_team": "Ulster Rugby",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4211/image",
-    "away_team": "Aviron Bayonnais",
-    "away_flag": "https://img.sofascore.com/api/v1/team/5748/image",
-    "start_time": "2026-12-12T19:00:00+05:45",
-    "end_time": "2026-12-12T21:00:00+05:45"
-  },
-  {
-    "id": "rugby::fidelity-adt-lions-stade-toulousain::2026-12-12T13:00:00.000Z",
-    "league": "European Rugby Champions Cup",
-    "home_team": "Fidelity ADT Lions",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4184/image",
-    "away_team": "Stade Toulousain",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4217/image",
-    "start_time": "2026-12-12T19:00:00+05:45",
-    "end_time": "2026-12-12T21:00:00+05:45"
-  },
-  {
-    "id": "rugby::harlequin-fc-ospreys::2026-12-12T13:00:00.000Z",
-    "league": "European Rugby Challenge Cup",
-    "home_team": "Ospreys",
-    "home_flag": "https://img.sofascore.com/api/v1/team/8082/image",
-    "away_team": "Harlequin FC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4201/image",
-    "start_time": "2026-12-12T19:00:00+05:45",
-    "end_time": "2026-12-12T21:00:00+05:45"
-  },
-  {
     "id": "unknown::snooker-snooker::2026-12-12T13:00:00.000Z",
     "league": "Shoot Out 2026",
     "home_team": "SNOOKER",
@@ -187,17 +157,7 @@
     "away_team": "Venezia",
     "away_flag": "https://assets.footylogos.com/logos/venezia-fc/venezia-fc-logo-footylogos.svg",
     "start_time": "2026-12-12T19:45:00+05:45",
-    "end_time": "2026-12-12T22:00:00+05:45"
-  },
-  {
-    "id": "football::inter-kashi-fc-northeast-united-fc::2026-12-12T14:00:00.000Z",
-    "league": "Indian Super League",
-    "home_team": "Inter Kashi FC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/494686/image",
-    "away_team": "NorthEast United FC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/174602/image",
-    "start_time": "2026-12-12T20:00:00+05:45",
-    "end_time": "2026-12-12T22:00:00+05:45"
+    "end_time": "2026-12-12T21:45:00+05:45"
   },
   {
     "id": "cricket::abu-dhabi-knight-riders-desert-vipers::2026-12-12T14:30:00.000Z",
