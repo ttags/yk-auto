@@ -50,16 +50,6 @@
     "end_time": "2026-12-12T18:00:00+05:45"
   },
   {
-    "id": "cricket::bangladesh-w-sri-lanka-w::2026-12-12T09:00:00.000Z",
-    "league": "ACC Women's U19 Asia Cup 2026",
-    "home_team": "Bangladesh W",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187809/image",
-    "away_team": "Sri Lanka W",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187756/image",
-    "start_time": "2026-12-12T15:00:00+05:45",
-    "end_time": "2026-12-12T19:00:00+05:45"
-  },
-  {
     "id": "cricket::melbourne-renegades-perth-scorchers::2026-12-12T09:30:00.000Z",
     "league": "Big Bash League",
     "home_team": "Melbourne Renegades",
@@ -67,7 +57,7 @@
     "away_team": "Perth Scorchers",
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313468.logo.png",
     "start_time": "2026-12-12T15:35:00+05:45",
-    "end_time": "2026-12-12T20:00:00+05:45"
+    "end_time": "2026-12-12T19:35:00+05:45"
   },
   {
     "id": "football::bb-erzurumspor-kas-mpasa::2026-12-12T10:30:00.000Z",
@@ -486,16 +476,6 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/47/image",
     "away_team": "Swansea City",
     "away_flag": "https://img.sofascore.com/api/v1/team/74/image",
-    "start_time": "2026-12-12T21:00:00+05:45",
-    "end_time": "2026-12-12T23:00:00+05:45"
-  },
-  {
-    "id": "football::dundee-fc-kilmarnock::2026-12-12T15:00:00.000Z",
-    "league": "Scottish Premiership",
-    "home_team": "Kilmarnock",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2347/image",
-    "away_team": "Dundee FC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2357/image",
     "start_time": "2026-12-12T21:00:00+05:45",
     "end_time": "2026-12-12T23:00:00+05:45"
   },
