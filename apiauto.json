@@ -50,26 +50,6 @@
     "end_time": "2026-12-12T13:00:00+05:45"
   },
   {
-    "id": "hockey::los-angeles-kings-san-jose-sharks::2026-12-12T03:00:00.000Z",
-    "league": "NHL",
-    "home_team": "San Jose Sharks",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3696/image",
-    "away_team": "Los Angeles Kings",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3688/image",
-    "start_time": "2026-12-12T09:00:00+05:45",
-    "end_time": "2026-12-12T11:30:00+05:45"
-  },
-  {
-    "id": "football::auckland-fc-sydney-fc::2026-12-12T04:00:00.000Z",
-    "league": "A-League Men",
-    "home_team": "Auckland FC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/800224/image",
-    "away_team": "Sydney FC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/5971/image",
-    "start_time": "2026-12-12T10:00:00+05:45",
-    "end_time": "2026-12-12T12:00:00+05:45"
-  },
-  {
     "id": "cricket::nepal-uae::2026-12-12T04:30:00.000Z",
     "league": "ACC Women's U19 Asia Cup 2026",
     "home_team": "UAE",
