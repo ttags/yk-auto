@@ -97,37 +97,7 @@
     "away_team": "West Bromwich Albion",
     "away_flag": "https://assets.footylogos.com/logos/west-bromwich-albion/west-bromwich-albion-logo-footylogos.svg",
     "start_time": "2026-12-12T18:15:00+05:45",
-    "end_time": "2026-12-12T20:30:00+05:45"
-  },
-  {
-    "id": "football::middlesbrough-preston-north-end::2026-12-12T12:30:00.000Z",
-    "league": "Championship",
-    "home_team": "Preston North End",
-    "home_flag": "https://img.sofascore.com/api/v1/team/21/image",
-    "away_team": "Middlesbrough",
-    "away_flag": "https://img.sofascore.com/api/v1/team/36/image",
-    "start_time": "2026-12-12T18:30:00+05:45",
-    "end_time": "2026-12-12T20:30:00+05:45"
-  },
-  {
-    "id": "football::queens-park-rangers-watford::2026-12-12T12:30:00.000Z",
-    "league": "Championship",
-    "home_team": "Queens Park Rangers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/1/image",
-    "away_team": "Watford",
-    "away_flag": "https://img.sofascore.com/api/v1/team/24/image",
-    "start_time": "2026-12-12T18:30:00+05:45",
-    "end_time": "2026-12-12T20:30:00+05:45"
-  },
-  {
-    "id": "football::al-taawoun-neom-sc::2026-12-12T12:30:00.000Z",
-    "league": "Saudi Pro League",
-    "home_team": "Neom SC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/530631/image",
-    "away_team": "Al-Taawoun",
-    "away_flag": "https://img.sofascore.com/api/v1/team/56021/image",
-    "start_time": "2026-12-12T18:40:00+05:45",
-    "end_time": "2026-12-12T20:40:00+05:45"
+    "end_time": "2026-12-12T20:15:00+05:45"
   },
   {
     "id": "football::alanyaspor-samsunspor::2026-12-12T13:00:00.000Z",
@@ -138,16 +108,6 @@
     "away_flag": "https://assets.footylogos.com/logos/samsunspor/samsunspor-logo-footylogos.svg",
     "start_time": "2026-12-12T18:45:00+05:45",
     "end_time": "2026-12-12T21:00:00+05:45"
-  },
-  {
-    "id": "football::chelsea-fc-london-city-lionesses::2026-12-12T13:00:00.000Z",
-    "league": "Women's Super League",
-    "home_team": "Chelsea FC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/66768/image",
-    "away_team": "London City Lionesses",
-    "away_flag": "https://img.sofascore.com/api/v1/team/326573/image",
-    "start_time": "2026-12-12T18:45:00+05:45",
-    "end_time": "2026-12-12T20:45:00+05:45"
   },
   {
     "id": "football::deportivo-alaves-levante::2026-12-12T13:00:00.000Z",
@@ -188,16 +148,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/2869/image",
     "start_time": "2026-12-12T19:00:00+05:45",
     "end_time": "2026-12-12T21:00:00+05:45"
-  },
-  {
-    "id": "hockey::finland-sweden::2026-12-12T13:00:00.000Z",
-    "league": "Euro Hockey Tour",
-    "home_team": "Finland",
-    "home_flag": "https://img.sofascore.com/api/v1/team/5731/image",
-    "away_team": "Sweden",
-    "away_flag": "https://img.sofascore.com/api/v1/team/5735/image",
-    "start_time": "2026-12-12T19:00:00+05:45",
-    "end_time": "2026-12-12T21:30:00+05:45"
   },
   {
     "id": "rugby::aviron-bayonnais-ulster-rugby::2026-12-12T13:00:00.000Z",
