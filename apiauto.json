@@ -27,7 +27,7 @@
     "away_team": "Jersey",
     "away_flag": "https://flagcdn.com/w160/je.png",
     "start_time": "2026-12-12T09:00:00+05:45",
-    "end_time": "2026-12-12T17:15:00+05:45"
+    "end_time": "2026-12-12T15:30:00+05:45"
   },
   {
     "id": "cricket::kuwait-namibia::2026-12-12T03:00:00.000Z",
@@ -103,7 +103,7 @@
     "id": "football::bb-erzurumspor-kas-mpasa::2026-12-12T10:30:00.000Z",
     "league": "TFF 1. Lig",
     "home_team": "BB Erzurumspor",
-    "home_flag": "https://assets.footylogos.com/logos/erzurumspor-fk/erzurumspor-fk-logo-footylogos.svg",
+    "home_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/h56dNUpN5BOxjHl-fOiBnA_96x96.png",
     "away_team": "Kasımpaşa",
     "away_flag": "https://assets.footylogos.com/logos/kasimpasa/kasimpasa-logo-footylogos.svg",
     "start_time": "2026-12-12T16:15:00+05:45",
@@ -113,7 +113,7 @@
     "id": "football::feirense-uniao-de-leiria::2026-12-12T11:00:00.000Z",
     "league": "Liga Portugal 2",
     "home_team": "Feirense",
-    "home_flag": "https://assets.footylogos.com/logos/cd-feirense/cd-feirense-logo-footylogos.svg",
+    "home_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/gRuLaaT6A-tcHLPWs9VwHA_96x96.png",
     "away_team": "União de Leiria",
     "away_flag": "https://assets.footylogos.com/logos/ud-leiria/ud-leiria-logo-footylogos.svg",
     "start_time": "2026-12-12T16:45:00+05:45",
@@ -263,7 +263,7 @@
     "id": "football::cagliari-venezia::2026-12-12T14:00:00.000Z",
     "league": "Serie A",
     "home_team": "Cagliari",
-    "home_flag": "https://assets.footylogos.com/logos/cagliari-calcio/cagliari-calcio-logo-footylogos.svg",
+    "home_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/e9XfySyGdfyJ4UzEkYwENw_96x96.png",
     "away_team": "Venezia",
     "away_flag": "https://assets.footylogos.com/logos/venezia-fc/venezia-fc-logo-footylogos.svg",
     "start_time": "2026-12-12T19:45:00+05:45",
@@ -288,6 +288,16 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/349600/349617.png",
     "start_time": "2026-12-12T20:15:00+05:45",
     "end_time": "2026-12-13T00:15:00+05:45"
+  },
+  {
+    "id": "cricket::ilt20-ilt20::2026-12-12T14:30:00.000Z",
+    "league": "🏆ILT20 League 2026",
+    "home_team": "ILT20",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+    "away_team": "ILT20",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+    "start_time": "2026-12-12T20:15:00+05:45",
+    "end_time": "2026-12-13T00:30:00+05:45"
   },
   {
     "id": "football::augsburg-borussia-dortmund::2026-12-12T14:30:00.000Z",
@@ -330,16 +340,6 @@
     "end_time": "2026-12-12T22:25:00+05:45"
   },
   {
-    "id": "cricket::ilt-t20-ilt-t20::2026-12-12T14:30:00.000Z",
-    "league": "International League T20",
-    "home_team": "ILT T20",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
-    "away_team": "ILT T20",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
-    "start_time": "2026-12-12T20:30:00+05:45",
-    "end_time": "2026-12-13T00:30:00+05:45"
-  },
-  {
     "id": "football::1-fc-koln-rb-leipzig::2026-12-12T14:30:00.000Z",
     "league": "Bundesliga",
     "home_team": "1. FC Köln",
@@ -373,9 +373,9 @@
     "id": "football::brentford-fulham::2026-12-12T15:00:00.000Z",
     "league": "Premier League",
     "home_team": "Fulham",
-    "home_flag": "https://assets.footylogos.com/logos/fulham-fc/fulham-fc-logo-footylogos.svg",
+    "home_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Gh7_5p3n364p4vxeM8FhNg_96x96.png",
     "away_team": "Brentford",
-    "away_flag": "https://assets.footylogos.com/logos/brentford-fc/brentford-fc-logo-footylogos.svg",
+    "away_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/QOUce0WQBYqnkSmN6_TxGA_96x96.png",
     "start_time": "2026-12-12T20:45:00+05:45",
     "end_time": "2026-12-12T23:00:00+05:45"
   },
@@ -563,7 +563,7 @@
     "id": "football::paris-paris-saint-germain::2026-12-12T16:00:00.000Z",
     "league": "Coupe de France",
     "home_team": "Paris Saint-Germain",
-    "home_flag": "https://assets.footylogos.com/logos/paris-saint-germain/paris-saint-germain-logo-footylogos.svg",
+    "home_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/mcpMspef1hwHwi9qrfp4YQ_96x96.png",
     "away_team": "Paris",
     "away_flag": "https://assets.footylogos.com/logos/paris-fc/paris-fc-logo-footylogos.svg",
     "start_time": "2026-12-12T22:00:00+05:45",
@@ -583,9 +583,9 @@
     "id": "football::lecce-sassuolo::2026-12-12T17:00:00.000Z",
     "league": "Serie A",
     "home_team": "Lecce",
-    "home_flag": "https://assets.footylogos.com/logos/us-lecce/us-lecce-logo-footylogos.svg",
+    "home_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/tIaC5FB7Gm8CIULc77qMjg_96x96.png",
     "away_team": "Sassuolo",
-    "away_flag": "https://assets.footylogos.com/logos/us-sassuolo/us-sassuolo-logo-footylogos.svg",
+    "away_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/GoeTFIVAZLA5JWk0-A6B0A_96x96.png",
     "start_time": "2026-12-12T22:45:00+05:45",
     "end_time": "2026-12-13T01:00:00+05:45"
   },
@@ -645,7 +645,7 @@
     "home_team": "Manchester City",
     "home_flag": "https://assets.footylogos.com/logos/manchester-city/manchester-city-logo-footylogos.svg",
     "away_team": "Chelsea",
-    "away_flag": "https://assets.footylogos.com/logos/chelsea-fc/chelsea-fc-logo-footylogos.svg",
+    "away_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/fhBITrIlbQxhVB6IjxUO6Q_96x96.png",
     "start_time": "2026-12-12T23:15:00+05:45",
     "end_time": "2026-12-13T01:30:00+05:45"
   },
@@ -683,9 +683,9 @@
     "id": "football::maritimo-rio-ave::2026-12-12T18:00:00.000Z",
     "league": "Taça de Portugal",
     "home_team": "Marítimo",
-    "home_flag": "https://assets.footylogos.com/logos/cs-maritimo/cs-maritimo-logo-footylogos.svg",
+    "home_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/L4mOC2px5No8NzSvXAmUpw_96x96.png",
     "away_team": "Rio Ave",
-    "away_flag": "https://assets.footylogos.com/logos/rio-ave-fc/rio-ave-fc-logo-footylogos.svg",
+    "away_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/VG25vxdw0DTdTD_MIiil-Q_96x96.png",
     "start_time": "2026-12-12T23:45:00+05:45",
     "end_time": "2026-12-13T02:00:00+05:45"
   },
@@ -755,7 +755,7 @@
     "home_team": "Como",
     "home_flag": "https://assets.footylogos.com/logos/como-1907/como-1907-logo-footylogos.svg",
     "away_team": "Bologna",
-    "away_flag": "https://assets.footylogos.com/logos/bologna-fc/bologna-fc-logo-footylogos.svg",
+    "away_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/WnKdNmw06v2lz7HjhqPRPw_96x96.png",
     "start_time": "2026-12-13T01:30:00+05:45",
     "end_time": "2026-12-13T03:45:00+05:45"
   },
@@ -813,7 +813,7 @@
     "id": "football::racing-santander-real-betis::2026-12-12T20:00:00.000Z",
     "league": "Copa del Rey",
     "home_team": "Real Betis",
-    "home_flag": "https://assets.footylogos.com/logos/real-betis/real-betis-logo-footylogos.svg",
+    "home_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/XDClkrMKtkm3UTP2YKN6oQ_96x96.png",
     "away_team": "Racing Santander",
     "away_flag": "https://assets.footylogos.com/logos/racing-santander/racing-santander-logo-footylogos.svg",
     "start_time": "2026-12-13T01:45:00+05:45",
