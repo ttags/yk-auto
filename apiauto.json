@@ -1,15 +1,5 @@
 [
   {
-    "id": "football::cs-maritimo-rio-ave::2026-12-12T18:00:00.000Z",
-    "league": "Liga Portugal Betclic",
-    "home_team": "CS Marítimo",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3007/image",
-    "away_team": "Rio Ave",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3036/image",
-    "start_time": "2026-12-13T00:00:00+05:45",
-    "end_time": "2026-12-13T02:00:00+05:45"
-  },
-  {
     "id": "hockey::boston-bruins-new-jersey-devils::2026-12-12T18:00:00.000Z",
     "league": "NHL",
     "home_team": "Boston Bruins",
