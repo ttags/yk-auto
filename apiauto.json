@@ -30,26 +30,6 @@
     "end_time": "2026-12-12T15:30:00+05:45"
   },
   {
-    "id": "cricket::kuwait-namibia::2026-12-12T03:00:00.000Z",
-    "league": "🏆WC Qualifier Playoff 2026",
-    "home_team": "Kuwait",
-    "home_flag": "https://aimages.willow.tv/teamLogos/canada.png",
-    "away_team": "Namibia",
-    "away_flag": "https://aimages.willow.tv/teamLogos/namibia.png",
-    "start_time": "2026-12-12T09:00:00+05:45",
-    "end_time": "2026-12-12T13:00:00+05:45"
-  },
-  {
-    "id": "cricket::nepal-uae::2026-12-12T04:30:00.000Z",
-    "league": "ACC Women's U19 Asia Cup 2026",
-    "home_team": "UAE",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-f8WXHBnZ_I--KDLmDvYm3nSTtxI9z9hepaQhpPg_RQ&s=10",
-    "away_team": "Nepal",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187772/image",
-    "start_time": "2026-12-12T10:30:00+05:45",
-    "end_time": "2026-12-12T14:45:00+05:45"
-  },
-  {
     "id": "cricket::bhutan-nepal-a::2026-12-12T07:30:00.000Z",
     "league": "Gelephu Men's T20I Series",
     "home_team": "Nepal A",
@@ -90,14 +70,14 @@
     "end_time": "2026-12-12T19:00:00+05:45"
   },
   {
-    "id": "cricket::melbourne-renegades-perth-scorchers::2026-12-12T09:00:00.000Z",
+    "id": "cricket::melbourne-renegades-perth-scorchers::2026-12-12T09:30:00.000Z",
     "league": "Big Bash League",
     "home_team": "Melbourne Renegades",
     "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313469.logo.png",
     "away_team": "Perth Scorchers",
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313468.logo.png",
-    "start_time": "2026-12-12T15:10:00+05:45",
-    "end_time": "2026-12-12T19:35:00+05:45"
+    "start_time": "2026-12-12T15:35:00+05:45",
+    "end_time": "2026-12-12T20:00:00+05:45"
   },
   {
     "id": "football::bb-erzurumspor-kas-mpasa::2026-12-12T10:30:00.000Z",
@@ -1100,6 +1080,26 @@
     "end_time": "2026-12-13T11:30:00+05:45"
   },
   {
+    "id": "cricket::italy-united-arab-emirates::2026-12-13T03:00:00.000Z",
+    "league": "ICC Cricket World Cup Qualifier Play-off",
+    "home_team": "United Arab Emirates",
+    "home_flag": "https://flagcdn.com/w160/ae.png",
+    "away_team": "Italy",
+    "away_flag": "https://flagcdn.com/w160/it.png",
+    "start_time": "2026-12-13T09:00:00+05:45",
+    "end_time": "2026-12-13T18:00:00+05:45"
+  },
+  {
+    "id": "cricket::kuwait-uganda::2026-12-13T03:00:00.000Z",
+    "league": "ICC Cricket World Cup Qualifier Play-off",
+    "home_team": "Uganda",
+    "home_flag": "https://flagcdn.com/w160/ug.png",
+    "away_team": "Kuwait",
+    "away_flag": "https://flagcdn.com/w160/kw.png",
+    "start_time": "2026-12-13T09:00:00+05:45",
+    "end_time": "2026-12-13T18:00:00+05:45"
+  },
+  {
     "id": "hockey::los-angeles-kings-vancouver-canucks::2026-12-13T03:00:00.000Z",
     "league": "NHL",
     "home_team": "Los Angeles Kings",
@@ -1120,26 +1120,6 @@
     "end_time": "2026-12-13T11:30:00+05:45"
   },
   {
-    "id": "cricket::italy-united-arab-emirates::2026-12-13T04:00:00.000Z",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "home_team": "United Arab Emirates",
-    "home_flag": "https://flagcdn.com/w160/ae.png",
-    "away_team": "Italy",
-    "away_flag": "https://flagcdn.com/w160/it.png",
-    "start_time": "2026-12-13T10:00:00+05:45",
-    "end_time": "2026-12-13T18:00:00+05:45"
-  },
-  {
-    "id": "cricket::kuwait-uganda::2026-12-13T04:00:00.000Z",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "home_team": "Uganda",
-    "home_flag": "https://flagcdn.com/w160/ug.png",
-    "away_team": "Kuwait",
-    "away_flag": "https://flagcdn.com/w160/kw.png",
-    "start_time": "2026-12-13T10:00:00+05:45",
-    "end_time": "2026-12-13T18:00:00+05:45"
-  },
-  {
     "id": "cricket::england-under-19-pakistan-under-19::2026-12-13T04:30:00.000Z",
     "league": "Only Youth Test",
     "home_team": "Pakistan Under-19",
@@ -1148,6 +1128,26 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/213107/image",
     "start_time": "2026-12-13T10:30:00+05:45",
     "end_time": "2026-12-13T14:30:00+05:45"
+  },
+  {
+    "id": "cricket::u19-asia-cup-u19-asia-cup::2026-12-13T05:00:00.000Z",
+    "league": "🏆Women’s U19 Asia Cup 2026",
+    "home_team": "U19 Asia Cup",
+    "home_flag": "https://upload.wikimedia.org/wikipedia/en/e/e2/Women%27s_Asia_Cup.png",
+    "away_team": "U19 Asia Cup",
+    "away_flag": "https://upload.wikimedia.org/wikipedia/en/e/e2/Women%27s_Asia_Cup.png",
+    "start_time": "2026-12-13T10:45:00+05:45",
+    "end_time": "2026-12-13T14:45:00+05:45"
+  },
+  {
+    "id": "cricket::indonesia-thailand::2026-12-13T05:00:00.000Z",
+    "league": "ACC Women's U19 Asia Cup 2026",
+    "home_team": "Indonesia",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz_Gdlrj089eDWgRFRdNlGr5VTc0fRByxnGPMDfE5akQ&s=10",
+    "away_team": "Thailand",
+    "away_flag": "https://img.sofascore.com/api/v1/team/446070/image",
+    "start_time": "2026-12-13T11:00:00+05:45",
+    "end_time": "2026-12-13T15:00:00+05:45"
   },
   {
     "id": "cricket::bahrain-tbd::2026-12-13T07:30:00.000Z",
