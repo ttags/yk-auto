@@ -187,7 +187,7 @@
     "away_team": "Augsburg",
     "away_flag": "https://assets.footylogos.com/logos/fc-augsburg/fc-augsburg-logo-footylogos.svg",
     "start_time": "2026-12-12T20:15:00+05:45",
-    "end_time": "2026-12-12T22:30:00+05:45"
+    "end_time": "2026-12-12T22:15:00+05:45"
   },
   {
     "id": "football::koln-rb-leipzig::2026-12-12T14:30:00.000Z",
@@ -208,46 +208,6 @@
     "away_flag": "https://assets.footylogos.com/logos/1-fc-union-berlin/1-fc-union-berlin-logo-footylogos.svg",
     "start_time": "2026-12-12T20:15:00+05:45",
     "end_time": "2026-12-12T22:15:00+05:45"
-  },
-  {
-    "id": "football::al-ettifaq-al-hazem::2026-12-12T14:30:00.000Z",
-    "league": "Saudi Pro League",
-    "home_team": "Al-Ettifaq",
-    "home_flag": "https://img.sofascore.com/api/v1/team/34318/image",
-    "away_team": "Al-Hazem",
-    "away_flag": "https://img.sofascore.com/api/v1/team/168086/image",
-    "start_time": "2026-12-12T20:25:00+05:45",
-    "end_time": "2026-12-12T22:25:00+05:45"
-  },
-  {
-    "id": "football::1-fc-koln-rb-leipzig::2026-12-12T14:30:00.000Z",
-    "league": "Bundesliga",
-    "home_team": "1. FC Köln",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2671/image",
-    "away_team": "RB Leipzig",
-    "away_flag": "https://img.sofascore.com/api/v1/team/36360/image",
-    "start_time": "2026-12-12T20:30:00+05:45",
-    "end_time": "2026-12-12T22:30:00+05:45"
-  },
-  {
-    "id": "football::1-fc-union-berlin-vfb-stuttgart::2026-12-12T14:30:00.000Z",
-    "league": "Bundesliga",
-    "home_team": "VfB Stuttgart",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2677/image",
-    "away_team": "1. FC Union Berlin",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2547/image",
-    "start_time": "2026-12-12T20:30:00+05:45",
-    "end_time": "2026-12-12T22:30:00+05:45"
-  },
-  {
-    "id": "football::sc-paderborn-07-sv-07-elversberg::2026-12-12T14:30:00.000Z",
-    "league": "Bundesliga",
-    "home_team": "SC Paderborn 07",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2561/image",
-    "away_team": "SV 07 Elversberg",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2598/image",
-    "start_time": "2026-12-12T20:30:00+05:45",
-    "end_time": "2026-12-12T22:30:00+05:45"
   },
   {
     "id": "football::brentford-fulham::2026-12-12T15:00:00.000Z",
