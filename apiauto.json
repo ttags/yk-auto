@@ -1,15 +1,5 @@
 [
   {
-    "id": "unknown::bkfc-bkfc::2026-12-12T00:00:00.000Z",
-    "league": "BKFC 97",
-    "home_team": "BKFC",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDSrCV3GrmHUXSGDmU8Tr8RxNOSDnAYcHW6L7rHDYYNbScc9A7xDP-qEvG&s=10",
-    "away_team": "BKFC",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDSrCV3GrmHUXSGDmU8Tr8RxNOSDnAYcHW6L7rHDYYNbScc9A7xDP-qEvG&s=10",
-    "start_time": "2026-12-12T06:00:00+05:45",
-    "end_time": "2026-12-12T09:00:00+05:45"
-  },
-  {
     "id": "cricket::australia-new-zealand::2026-12-12T02:00:00.000Z",
     "league": "New Zealand Tour of Australia",
     "home_team": "Australia",
