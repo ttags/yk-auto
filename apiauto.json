@@ -140,16 +140,6 @@
     "end_time": "2026-12-12T21:45:00+05:45"
   },
   {
-    "id": "unknown::snooker-snooker::2026-12-12T13:00:00.000Z",
-    "league": "Shoot Out 2026",
-    "home_team": "SNOOKER",
-    "home_flag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-    "away_team": "SNOOKER",
-    "away_flag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-    "start_time": "2026-12-12T19:00:00+05:45",
-    "end_time": "2026-12-12T22:00:00+05:45"
-  },
-  {
     "id": "football::cagliari-venezia::2026-12-12T14:00:00.000Z",
     "league": "Serie A",
     "home_team": "Cagliari",
@@ -217,7 +207,7 @@
     "away_team": "Brentford",
     "away_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/QOUce0WQBYqnkSmN6_TxGA_96x96.png",
     "start_time": "2026-12-12T20:45:00+05:45",
-    "end_time": "2026-12-12T23:00:00+05:45"
+    "end_time": "2026-12-12T22:45:00+05:45"
   },
   {
     "id": "football::ipswich-town-newcastle-united::2026-12-12T15:00:00.000Z",
@@ -227,7 +217,7 @@
     "away_team": "Newcastle United",
     "away_flag": "https://assets.footylogos.com/logos/newcastle-united/newcastle-united-logo-footylogos.svg",
     "start_time": "2026-12-12T20:45:00+05:45",
-    "end_time": "2026-12-12T23:00:00+05:45"
+    "end_time": "2026-12-12T22:45:00+05:45"
   },
   {
     "id": "football::leeds-united-liverpool::2026-12-12T15:00:00.000Z",
@@ -237,7 +227,7 @@
     "away_team": "Leeds United",
     "away_flag": "https://assets.footylogos.com/logos/leeds-united/leeds-united-logo-footylogos.svg",
     "start_time": "2026-12-12T20:45:00+05:45",
-    "end_time": "2026-12-12T23:00:00+05:45"
+    "end_time": "2026-12-12T22:45:00+05:45"
   },
   {
     "id": "football::millwall-wolverhampton-wanderers::2026-12-12T15:00:00.000Z",
@@ -248,96 +238,6 @@
     "away_flag": "https://img.singhs.com.np/team/10004.png",
     "start_time": "2026-12-12T20:45:00+05:45",
     "end_time": "2026-12-12T22:45:00+05:45"
-  },
-  {
-    "id": "football::aberdeen-falkirk-fc::2026-12-12T15:00:00.000Z",
-    "league": "Scottish Premiership",
-    "home_team": "Falkirk FC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2363/image",
-    "away_team": "Aberdeen",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2355/image",
-    "start_time": "2026-12-12T21:00:00+05:45",
-    "end_time": "2026-12-12T23:00:00+05:45"
-  },
-  {
-    "id": "football::birmingham-city-portsmouth::2026-12-12T15:00:00.000Z",
-    "league": "Championship",
-    "home_team": "Portsmouth",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2/image",
-    "away_team": "Birmingham City",
-    "away_flag": "https://img.sofascore.com/api/v1/team/9/image",
-    "start_time": "2026-12-12T21:00:00+05:45",
-    "end_time": "2026-12-12T23:00:00+05:45"
-  },
-  {
-    "id": "football::blackburn-rovers-derby-county::2026-12-12T15:00:00.000Z",
-    "league": "Championship",
-    "home_team": "Blackburn Rovers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/46/image",
-    "away_team": "Derby County",
-    "away_flag": "https://img.sofascore.com/api/v1/team/27/image",
-    "start_time": "2026-12-12T21:00:00+05:45",
-    "end_time": "2026-12-12T23:00:00+05:45"
-  },
-  {
-    "id": "football::bristol-city-west-ham-united::2026-12-12T15:00:00.000Z",
-    "league": "Championship",
-    "home_team": "West Ham United",
-    "home_flag": "https://img.sofascore.com/api/v1/team/37/image",
-    "away_team": "Bristol City",
-    "away_flag": "https://img.sofascore.com/api/v1/team/58/image",
-    "start_time": "2026-12-12T21:00:00+05:45",
-    "end_time": "2026-12-12T23:00:00+05:45"
-  },
-  {
-    "id": "football::burnley-sheffield-united::2026-12-12T15:00:00.000Z",
-    "league": "Championship",
-    "home_team": "Sheffield United",
-    "home_flag": "https://img.sofascore.com/api/v1/team/15/image",
-    "away_team": "Burnley",
-    "away_flag": "https://img.sofascore.com/api/v1/team/6/image",
-    "start_time": "2026-12-12T21:00:00+05:45",
-    "end_time": "2026-12-12T23:00:00+05:45"
-  },
-  {
-    "id": "football::cardiff-city-southampton::2026-12-12T15:00:00.000Z",
-    "league": "Championship",
-    "home_team": "Cardiff City",
-    "home_flag": "https://img.sofascore.com/api/v1/team/61/image",
-    "away_team": "Southampton",
-    "away_flag": "https://img.sofascore.com/api/v1/team/45/image",
-    "start_time": "2026-12-12T21:00:00+05:45",
-    "end_time": "2026-12-12T23:00:00+05:45"
-  },
-  {
-    "id": "football::charlton-athletic-swansea-city::2026-12-12T15:00:00.000Z",
-    "league": "Championship",
-    "home_team": "Charlton Athletic",
-    "home_flag": "https://img.sofascore.com/api/v1/team/47/image",
-    "away_team": "Swansea City",
-    "away_flag": "https://img.sofascore.com/api/v1/team/74/image",
-    "start_time": "2026-12-12T21:00:00+05:45",
-    "end_time": "2026-12-12T23:00:00+05:45"
-  },
-  {
-    "id": "football::dundee-united-st-mirren::2026-12-12T15:00:00.000Z",
-    "league": "Scottish Premiership",
-    "home_team": "Dundee United",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2349/image",
-    "away_team": "St. Mirren",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2359/image",
-    "start_time": "2026-12-12T21:00:00+05:45",
-    "end_time": "2026-12-12T23:00:00+05:45"
-  },
-  {
-    "id": "football::millwall-wolverhampton::2026-12-12T15:00:00.000Z",
-    "league": "Championship",
-    "home_team": "Wolverhampton",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3/image",
-    "away_team": "Millwall",
-    "away_flag": "https://img.sofascore.com/api/v1/team/25/image",
-    "start_time": "2026-12-12T21:00:00+05:45",
-    "end_time": "2026-12-12T23:00:00+05:45"
   },
   {
     "id": "football::rayo-vallecano-villarreal::2026-12-12T15:00:00.000Z",
