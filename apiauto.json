@@ -230,6 +230,26 @@
     "end_time": "2026-12-12T21:00:00+05:45"
   },
   {
+    "id": "hockey::finland-sweden::2026-12-12T13:00:00.000Z",
+    "league": "Euro Hockey Tour",
+    "home_team": "Finland",
+    "home_flag": "https://img.sofascore.com/api/v1/team/5731/image",
+    "away_team": "Sweden",
+    "away_flag": "https://img.sofascore.com/api/v1/team/5735/image",
+    "start_time": "2026-12-12T19:00:00+05:45",
+    "end_time": "2026-12-12T21:30:00+05:45"
+  },
+  {
+    "id": "rugby::aviron-bayonnais-ulster-rugby::2026-12-12T13:00:00.000Z",
+    "league": "European Rugby Challenge Cup",
+    "home_team": "Ulster Rugby",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4211/image",
+    "away_team": "Aviron Bayonnais",
+    "away_flag": "https://img.sofascore.com/api/v1/team/5748/image",
+    "start_time": "2026-12-12T19:00:00+05:45",
+    "end_time": "2026-12-12T21:00:00+05:45"
+  },
+  {
     "id": "rugby::fidelity-adt-lions-stade-toulousain::2026-12-12T13:00:00.000Z",
     "league": "European Rugby Champions Cup",
     "home_team": "Fidelity ADT Lions",
@@ -238,6 +258,26 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/4217/image",
     "start_time": "2026-12-12T19:00:00+05:45",
     "end_time": "2026-12-12T21:00:00+05:45"
+  },
+  {
+    "id": "rugby::harlequin-fc-ospreys::2026-12-12T13:00:00.000Z",
+    "league": "European Rugby Challenge Cup",
+    "home_team": "Ospreys",
+    "home_flag": "https://img.sofascore.com/api/v1/team/8082/image",
+    "away_team": "Harlequin FC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4201/image",
+    "start_time": "2026-12-12T19:00:00+05:45",
+    "end_time": "2026-12-12T21:00:00+05:45"
+  },
+  {
+    "id": "unknown::snooker-snooker::2026-12-12T13:00:00.000Z",
+    "league": "Shoot Out 2026",
+    "home_team": "SNOOKER",
+    "home_flag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+    "away_team": "SNOOKER",
+    "away_flag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+    "start_time": "2026-12-12T19:00:00+05:45",
+    "end_time": "2026-12-12T22:00:00+05:45"
   },
   {
     "id": "football::cagliari-venezia::2026-12-12T14:00:00.000Z",
@@ -520,6 +560,26 @@
     "end_time": "2026-12-12T23:30:00+05:45"
   },
   {
+    "id": "rugby::asm-clermont-auvergne-leicester-tigers::2026-12-12T15:30:00.000Z",
+    "league": "European Rugby Champions Cup",
+    "home_team": "Leicester Tigers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4193/image",
+    "away_team": "ASM Clermont Auvergne",
+    "away_flag": "https://img.sofascore.com/api/v1/team/5753/image",
+    "start_time": "2026-12-12T21:15:00+05:45",
+    "end_time": "2026-12-12T23:15:00+05:45"
+  },
+  {
+    "id": "rugby::montpellier-herault-rugby-vodacom-bulls-xv::2026-12-12T15:30:00.000Z",
+    "league": "European Rugby Champions Cup",
+    "home_team": "Montpellier Hérault Rugby",
+    "home_flag": "https://img.sofascore.com/api/v1/team/5754/image",
+    "away_team": "Vodacom Bulls XV",
+    "away_flag": "https://img.sofascore.com/api/v1/team/245501/image",
+    "start_time": "2026-12-12T21:15:00+05:45",
+    "end_time": "2026-12-12T23:15:00+05:45"
+  },
+  {
     "id": "cricket::bangladesh-south-africa::2026-12-12T16:00:00.000Z",
     "league": "🏆ODI Series",
     "home_team": "South Africa",
@@ -656,6 +716,26 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/2851/image",
     "away_team": "Real Sociedad B",
     "away_flag": "https://img.sofascore.com/api/v1/team/24360/image",
+    "start_time": "2026-12-12T23:30:00+05:45",
+    "end_time": "2026-12-13T01:30:00+05:45"
+  },
+  {
+    "id": "rugby::benetton-treviso-lyon-olympique-universitaire::2026-12-12T17:30:00.000Z",
+    "league": "European Rugby Challenge Cup",
+    "home_team": "Benetton Treviso",
+    "home_flag": "https://img.sofascore.com/api/v1/team/21798/image",
+    "away_team": "Lyon Olympique Universitaire",
+    "away_flag": "https://img.sofascore.com/api/v1/team/52812/image",
+    "start_time": "2026-12-12T23:30:00+05:45",
+    "end_time": "2026-12-13T01:30:00+05:45"
+  },
+  {
+    "id": "rugby::scarlets-sharks::2026-12-12T17:30:00.000Z",
+    "league": "European Rugby Challenge Cup",
+    "home_team": "Sharks",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4187/image",
+    "away_team": "Scarlets",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4205/image",
     "start_time": "2026-12-12T23:30:00+05:45",
     "end_time": "2026-12-13T01:30:00+05:45"
   },
