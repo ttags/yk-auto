@@ -87,27 +87,7 @@
     "away_team": "Darmstadt 98",
     "away_flag": "https://assets.footylogos.com/logos/sv-darmstadt-98/sv-darmstadt-98-logo-footylogos.svg",
     "start_time": "2026-12-12T17:45:00+05:45",
-    "end_time": "2026-12-12T20:00:00+05:45"
-  },
-  {
-    "id": "football::eintracht-braunschweig-karlsruher-sc::2026-12-12T12:00:00.000Z",
-    "league": "2. Bundesliga",
-    "home_team": "Eintracht Braunschweig",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2557/image",
-    "away_team": "Karlsruher SC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2553/image",
-    "start_time": "2026-12-12T18:00:00+05:45",
-    "end_time": "2026-12-12T20:00:00+05:45"
-  },
-  {
-    "id": "football::hannover-96-holstein-kiel::2026-12-12T12:00:00.000Z",
-    "league": "2. Bundesliga",
-    "home_team": "Holstein Kiel",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2573/image",
-    "away_team": "Hannover 96",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2541/image",
-    "start_time": "2026-12-12T18:00:00+05:45",
-    "end_time": "2026-12-12T20:00:00+05:45"
+    "end_time": "2026-12-12T19:45:00+05:45"
   },
   {
     "id": "football::stoke-city-west-bromwich-albion::2026-12-12T12:30:00.000Z",
@@ -1170,13 +1150,13 @@
     "end_time": "2026-12-13T11:30:00+05:45"
   },
   {
-    "id": "cricket::england-under-19-pakistan-under-19::2026-12-13T04:30:00.000Z",
-    "league": "Only Youth Test",
+    "id": "cricket::england-under-19-pakistan-under-19::2026-12-13T04:00:00.000Z",
+    "league": "Youth Test International - m",
     "home_team": "Pakistan Under-19",
     "home_flag": "https://img.sofascore.com/api/v1/team/213104/image",
     "away_team": "England Under-19",
     "away_flag": "https://img.sofascore.com/api/v1/team/213107/image",
-    "start_time": "2026-12-13T10:30:00+05:45",
+    "start_time": "2026-12-13T10:00:00+05:45",
     "end_time": "2026-12-13T14:30:00+05:45"
   },
   {
@@ -1238,6 +1218,16 @@
     "away_flag": "https://aimages.willow.tv/teamLogos/srilanka.png",
     "start_time": "2026-12-13T14:15:00+05:45",
     "end_time": "2026-12-13T18:30:00+05:45"
+  },
+  {
+    "id": "cricket::india-women-pakistan-women::2026-12-13T09:00:00.000Z",
+    "league": "ACC Women's U19 Asia Cup 2026",
+    "home_team": "India Women",
+    "home_flag": "https://img.sofascore.com/api/v1/team/213119/image",
+    "away_team": "Pakistan Women",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187808/image",
+    "start_time": "2026-12-13T15:00:00+05:45",
+    "end_time": "2026-12-13T19:00:00+05:45"
   },
   {
     "id": "cricket::dubai-capitals-mi-emirates::2026-12-13T10:00:00.000Z",
