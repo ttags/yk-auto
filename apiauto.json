@@ -1,95 +1,5 @@
 [
   {
-    "id": "american-football::atlanta-falcons-cleveland-browns::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Cleveland Browns",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4417/image",
-    "away_team": "Atlanta Falcons",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4393/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::baltimore-ravens-tampa-bay-buccaneers::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Baltimore Ravens",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4413/image",
-    "away_team": "Tampa Bay Buccaneers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4388/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::carolina-panthers-new-orleans-saints::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Carolina Panthers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4415/image",
-    "away_team": "New Orleans Saints",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4425/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::chicago-bears-miami-dolphins::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Miami Dolphins",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4287/image",
-    "away_team": "Chicago Bears",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4391/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::cincinnati-bengals-kansas-city-chiefs::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Cincinnati Bengals",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4416/image",
-    "away_team": "Kansas City Chiefs",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4422/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::denver-broncos-new-york-jets::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "New York Jets",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4427/image",
-    "away_team": "Denver Broncos",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4418/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::detroit-lions-tennessee-titans::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Detroit Lions",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4419/image",
-    "away_team": "Tennessee Titans",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4431/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::houston-texans-washington-commanders::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Washington Commanders",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4432/image",
-    "away_team": "Houston Texans",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4324/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::indianapolis-colts-philadelphia-eagles::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Philadelphia Eagles",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4428/image",
-    "away_team": "Indianapolis Colts",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4421/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
     "id": "football::crystal-palace-manchester-united::2026-12-13T19:00:00.000Z",
     "league": "Premier League",
     "home_team": "Crystal Palace",
@@ -97,17 +7,7 @@
     "away_team": "Manchester United",
     "away_flag": "https://img.singhs.com.np/team/10260.png",
     "start_time": "2026-12-14T00:45:00+05:45",
-    "end_time": "2026-12-14T03:00:00+05:45"
-  },
-  {
-    "id": "football::afc-ajax-sc-cambuur::2026-12-13T19:00:00.000Z",
-    "league": "VriendenLoterij Eredivisie",
-    "home_team": "AFC Ajax",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2953/image",
-    "away_team": "SC Cambuur",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2970/image",
-    "start_time": "2026-12-14T01:00:00+05:45",
-    "end_time": "2026-12-14T03:00:00+05:45"
+    "end_time": "2026-12-14T02:45:00+05:45"
   },
   {
     "id": "football::milan-napoli::2026-12-13T19:30:00.000Z",
