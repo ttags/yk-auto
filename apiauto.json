@@ -270,6 +270,26 @@
     "end_time": "2026-12-15T00:30:41+05:45"
   },
   {
+    "id": "football::besiktas-jk-gaziantep-fk::2026-12-14T17:00:00.000Z",
+    "league": "Trendyol Süper Lig",
+    "home_team": "Gaziantep FK",
+    "home_flag": "https://img.sofascore.com/api/v1/team/5138/image",
+    "away_team": "Beşiktaş JK",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3050/image",
+    "start_time": "2026-12-14T23:00:00+05:45",
+    "end_time": "2026-12-15T01:00:00+05:45"
+  },
+  {
+    "id": "football::atalanta-genoa::2026-12-14T17:30:00.000Z",
+    "league": "Serie A",
+    "home_team": "Atalanta",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2686/image",
+    "away_team": "Genoa",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2713/image",
+    "start_time": "2026-12-14T23:30:00+05:45",
+    "end_time": "2026-12-15T01:30:00+05:45"
+  },
+  {
     "id": "cricket::pakistan-women-west-indies-women::2026-12-14T18:00:00.000Z",
     "league": "Twenty20 International Women",
     "home_team": "West Indies Women",
@@ -278,6 +298,56 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/187808/image",
     "start_time": "2026-12-15T00:00:09+05:45",
     "end_time": "2026-12-15T04:00:09+05:45"
+  },
+  {
+    "id": "football::cd-eldense-fc-andorra::2026-12-14T19:30:00.000Z",
+    "league": "LaLiga 2",
+    "home_team": "CD Eldense",
+    "home_flag": "https://img.sofascore.com/api/v1/team/47321/image",
+    "away_team": "FC Andorra",
+    "away_flag": "https://img.sofascore.com/api/v1/team/324871/image",
+    "start_time": "2026-12-15T01:30:00+05:45",
+    "end_time": "2026-12-15T03:30:00+05:45"
+  },
+  {
+    "id": "football::juventus-monza::2026-12-14T20:00:00.000Z",
+    "league": "Serie A",
+    "home_team": "Juventus",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2687/image",
+    "away_team": "Monza",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2729/image",
+    "start_time": "2026-12-15T01:45:00+05:45",
+    "end_time": "2026-12-15T03:45:00+05:45"
+  },
+  {
+    "id": "football::celta-vigo-espanyol::2026-12-14T20:00:00.000Z",
+    "league": "LaLiga",
+    "home_team": "Espanyol",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2814/image",
+    "away_team": "Celta Vigo",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2821/image",
+    "start_time": "2026-12-15T02:00:00+05:45",
+    "end_time": "2026-12-15T04:00:00+05:45"
+  },
+  {
+    "id": "football::hull-city-tottenham-hotspur::2026-12-14T20:00:00.000Z",
+    "league": "Premier League",
+    "home_team": "Hull City",
+    "home_flag": "https://img.sofascore.com/api/v1/team/96/image",
+    "away_team": "Tottenham Hotspur",
+    "away_flag": "https://img.sofascore.com/api/v1/team/33/image",
+    "start_time": "2026-12-15T02:00:00+05:45",
+    "end_time": "2026-12-15T04:00:00+05:45"
+  },
+  {
+    "id": "football::benfica-sporting-braga::2026-12-14T20:30:00.000Z",
+    "league": "Liga Portugal Betclic",
+    "home_team": "Benfica",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3006/image",
+    "away_team": "Sporting Braga",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2999/image",
+    "start_time": "2026-12-15T02:15:00+05:45",
+    "end_time": "2026-12-15T04:15:00+05:45"
   },
   {
     "id": "unknown::wwe-raw-wwe-raw::2026-12-15T00:00:00.000Z",
