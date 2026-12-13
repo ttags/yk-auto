@@ -227,57 +227,7 @@
     "away_team": "AS Roma",
     "away_flag": "https://img.singhs.com.np/team/8686.png",
     "start_time": "2026-12-13T17:15:00+05:45",
-    "end_time": "2026-12-13T19:30:00+05:45"
-  },
-  {
-    "id": "football::jagiellonia-bia-ystok-mks-korona-kielce::2026-12-13T11:30:00.000Z",
-    "league": "Ekstraklasa",
-    "home_team": "MKS Korona Kielce",
-    "home_flag": "https://img.sofascore.com/api/v1/team/5065/image",
-    "away_team": "Jagiellonia Białystok",
-    "away_flag": "https://img.sofascore.com/api/v1/team/7691/image",
-    "start_time": "2026-12-13T17:15:00+05:45",
     "end_time": "2026-12-13T19:15:00+05:45"
-  },
-  {
-    "id": "football::psv-eindhoven-sc-telstar::2026-12-13T11:30:00.000Z",
-    "league": "VriendenLoterij Eredivisie",
-    "home_team": "PSV Eindhoven",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2952/image",
-    "away_team": "SC Telstar",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2972/image",
-    "start_time": "2026-12-13T17:15:00+05:45",
-    "end_time": "2026-12-13T19:15:00+05:45"
-  },
-  {
-    "id": "football::east-bengal-fc-mumbai-city-fc::2026-12-13T11:30:00.000Z",
-    "league": "Indian Super League",
-    "home_team": "Mumbai City FC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/174600/image",
-    "away_team": "East Bengal FC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/40655/image",
-    "start_time": "2026-12-13T17:30:00+05:45",
-    "end_time": "2026-12-13T19:30:00+05:45"
-  },
-  {
-    "id": "football::brighton-manchester-united::2026-12-13T12:00:00.000Z",
-    "league": "Women's Super League",
-    "home_team": "Manchester United",
-    "home_flag": "https://img.sofascore.com/api/v1/team/301455/image",
-    "away_team": "Brighton",
-    "away_flag": "https://img.sofascore.com/api/v1/team/266376/image",
-    "start_time": "2026-12-13T18:00:00+05:45",
-    "end_time": "2026-12-13T20:00:00+05:45"
-  },
-  {
-    "id": "football::crystal-palace-manchester-city::2026-12-13T12:00:00.000Z",
-    "league": "Women's Super League",
-    "home_team": "Crystal Palace",
-    "home_flag": "https://img.sofascore.com/api/v1/team/234204/image",
-    "away_team": "Manchester City",
-    "away_flag": "https://img.sofascore.com/api/v1/team/142658/image",
-    "start_time": "2026-12-13T18:00:00+05:45",
-    "end_time": "2026-12-13T20:00:00+05:45"
   },
   {
     "id": "cricket::bangladesh-south-africa::2026-12-13T12:30:00.000Z",
