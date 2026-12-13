@@ -150,16 +150,6 @@
     "end_time": "2026-12-13T14:45:00+05:45"
   },
   {
-    "id": "cricket::asia-cup-asia-cup::2026-12-13T05:00:00.000Z",
-    "league": "Women's U19 Asia Cup",
-    "home_team": "Asia Cup",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-    "away_team": "Asia Cup",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-    "start_time": "2026-12-13T11:00:40+05:45",
-    "end_time": "2026-12-13T15:00:40+05:45"
-  },
-  {
     "id": "cricket::bahrain-nepal-a::2026-12-13T07:30:00.000Z",
     "league": "Gelephu Men's T20I Series",
     "home_team": "Bahrain",
@@ -188,6 +178,16 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340000/340047.png",
     "start_time": "2026-12-13T14:15:00+05:45",
     "end_time": "2026-12-13T18:30:00+05:45"
+  },
+  {
+    "id": "cricket::asia-cup-asia-cup::2026-12-13T09:00:00.000Z",
+    "league": "Women's U19 Asia Cup",
+    "home_team": "Asia Cup",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "away_team": "Asia Cup",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "start_time": "2026-12-13T15:00:19+05:45",
+    "end_time": "2026-12-13T19:00:19+05:45"
   },
   {
     "id": "cricket::dubai-capitals-mi-emirates::2026-12-13T10:00:00.000Z",
