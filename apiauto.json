@@ -590,6 +590,26 @@
     "end_time": "2026-12-13T23:15:00+05:45"
   },
   {
+    "id": "rugby::stormers-union-bordeaux-begles::2026-12-13T15:30:00.000Z",
+    "league": "European Rugby Champions Cup",
+    "home_team": "Union Bordeaux Bègles",
+    "home_flag": "https://img.sofascore.com/api/v1/team/52813/image",
+    "away_team": "Stormers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4188/image",
+    "start_time": "2026-12-13T21:15:00+05:45",
+    "end_time": "2026-12-13T23:15:00+05:45"
+  },
+  {
+    "id": "rugby::us-arlequins-perpignanais-zebre-rugby::2026-12-13T15:30:00.000Z",
+    "league": "European Rugby Challenge Cup",
+    "home_team": "US Arlequins Perpignanais",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4220/image",
+    "away_team": "Zebre Rugby",
+    "away_flag": "https://img.sofascore.com/api/v1/team/75331/image",
+    "start_time": "2026-12-13T21:15:00+05:45",
+    "end_time": "2026-12-13T23:15:00+05:45"
+  },
+  {
     "id": "football::az-alkmaar-nec-nijmegen::2026-12-13T16:00:00.000Z",
     "league": "VriendenLoterij Eredivisie",
     "home_team": "AZ Alkmaar",
