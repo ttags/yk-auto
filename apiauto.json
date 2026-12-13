@@ -110,6 +110,16 @@
     "end_time": "2026-12-13T08:30:00+05:45"
   },
   {
+    "id": "unknown::aew-saturday-night-collision-aew-saturday-night-collision::2026-12-13T00:00:00.000Z",
+    "league": "AEW Saturday Night Collision",
+    "home_team": "AEW Saturday Night Collision",
+    "home_flag": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+    "away_team": "AEW Saturday Night Collision",
+    "away_flag": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+    "start_time": "2026-12-13T06:00:00+05:45",
+    "end_time": "2026-12-13T09:00:00+05:45"
+  },
+  {
     "id": "cricket::australia-new-zealand::2026-12-13T02:00:00.000Z",
     "league": "New Zealand Tour of Australia",
     "home_team": "Australia",
@@ -140,6 +150,16 @@
     "end_time": "2026-12-13T18:00:00+05:45"
   },
   {
+    "id": "cricket::england-under-19-pakistan-under-19::2026-12-13T04:00:00.000Z",
+    "league": "Youth Test International - m",
+    "home_team": "Pakistan Under-19",
+    "home_flag": "https://img.sofascore.com/api/v1/team/213104/image",
+    "away_team": "England Under-19",
+    "away_flag": "https://img.sofascore.com/api/v1/team/213107/image",
+    "start_time": "2026-12-13T10:00:00+05:45",
+    "end_time": "2026-12-13T14:00:00+05:45"
+  },
+  {
     "id": "cricket::u19-asia-cup-u19-asia-cup::2026-12-13T05:00:00.000Z",
     "league": "🏆Women’s U19 Asia Cup 2026",
     "home_team": "U19 Asia Cup",
@@ -160,6 +180,16 @@
     "end_time": "2026-12-13T17:15:00+05:45"
   },
   {
+    "id": "football::wellington-phoenix-western-sydney-wanderers::2026-12-13T08:00:00.000Z",
+    "league": "A-League Men",
+    "home_team": "Western Sydney Wanderers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/72926/image",
+    "away_team": "Wellington Phoenix",
+    "away_flag": "https://img.sofascore.com/api/v1/team/7568/image",
+    "start_time": "2026-12-13T14:00:00+05:45",
+    "end_time": "2026-12-13T16:00:00+05:45"
+  },
+  {
     "id": "cricket::india-sri-lanka::2026-12-13T08:30:00.000Z",
     "league": "Sri Lanka Tour of India",
     "home_team": "India",
@@ -168,6 +198,16 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340000/340047.png",
     "start_time": "2026-12-13T14:15:00+05:45",
     "end_time": "2026-12-13T21:35:00+05:45"
+  },
+  {
+    "id": "cricket::asia-cup-asia-cup::2026-12-13T09:00:00.000Z",
+    "league": "Women's U19 Asia Cup",
+    "home_team": "Asia Cup",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "away_team": "Asia Cup",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "start_time": "2026-12-13T15:00:00+05:45",
+    "end_time": "2026-12-13T19:00:00+05:45"
   },
   {
     "id": "cricket::dubai-capitals-mi-emirates::2026-12-13T10:00:00.000Z",
@@ -180,14 +220,54 @@
     "end_time": "2026-12-13T19:45:00+05:45"
   },
   {
-    "id": "cricket::ilt-t20-ilt-t20::2026-12-13T10:00:00.000Z",
+    "id": "cricket::ilt20-ilt20::2026-12-13T10:00:00.000Z",
     "league": "International League T20",
-    "home_team": "ILT T20",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-    "away_team": "ILT T20",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-    "start_time": "2026-12-13T16:00:43+05:45",
-    "end_time": "2026-12-13T20:00:43+05:45"
+    "home_team": "ILT20",
+    "home_flag": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+    "away_team": "ILT20",
+    "away_flag": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+    "start_time": "2026-12-13T16:00:00+05:45",
+    "end_time": "2026-12-13T20:00:00+05:45"
+  },
+  {
+    "id": "football::genclerbirligi-kocaelispor::2026-12-13T10:30:00.000Z",
+    "league": "Trendyol Süper Lig",
+    "home_team": "Kocaelispor",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3065/image",
+    "away_team": "Gençlerbirliği",
+    "away_flag": "https://img.sofascore.com/api/v1/team/7802/image",
+    "start_time": "2026-12-13T16:30:00+05:45",
+    "end_time": "2026-12-13T18:30:00+05:45"
+  },
+  {
+    "id": "football::athletic-club-granada-club-de-futbol::2026-12-13T11:00:00.000Z",
+    "league": "Liga F Moeve",
+    "home_team": "Granada Club de Fútbol",
+    "home_flag": "https://img.sofascore.com/api/v1/team/114819/image",
+    "away_team": "Athletic Club",
+    "away_flag": "https://img.sofascore.com/api/v1/team/77877/image",
+    "start_time": "2026-12-13T17:00:00+05:45",
+    "end_time": "2026-12-13T19:00:00+05:45"
+  },
+  {
+    "id": "football::club-atletico-de-madrid-real-sociedad::2026-12-13T11:00:00.000Z",
+    "league": "Liga F Moeve",
+    "home_team": "Real Sociedad",
+    "home_flag": "https://img.sofascore.com/api/v1/team/77897/image",
+    "away_team": "Club Atlético de Madrid",
+    "away_flag": "https://img.sofascore.com/api/v1/team/77879/image",
+    "start_time": "2026-12-13T17:00:00+05:45",
+    "end_time": "2026-12-13T19:00:00+05:45"
+  },
+  {
+    "id": "american-football::nfl-network-nfl-network::2026-12-13T11:00:00.000Z",
+    "league": "NFL NETWORK",
+    "home_team": "NFL NETWORK",
+    "home_flag": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "away_team": "NFL NETWORK",
+    "away_flag": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "start_time": "2026-12-13T17:05:00+05:45",
+    "end_time": "2026-12-13T20:25:00+05:45"
   },
   {
     "id": "football::as-roma-lazio::2026-12-13T11:30:00.000Z",
@@ -200,6 +280,16 @@
     "end_time": "2026-12-13T19:30:00+05:45"
   },
   {
+    "id": "football::jagiellonia-bia-ystok-mks-korona-kielce::2026-12-13T11:30:00.000Z",
+    "league": "Ekstraklasa",
+    "home_team": "MKS Korona Kielce",
+    "home_flag": "https://img.sofascore.com/api/v1/team/5065/image",
+    "away_team": "Jagiellonia Białystok",
+    "away_flag": "https://img.sofascore.com/api/v1/team/7691/image",
+    "start_time": "2026-12-13T17:15:00+05:45",
+    "end_time": "2026-12-13T19:15:00+05:45"
+  },
+  {
     "id": "football::psv-eindhoven-sc-telstar::2026-12-13T11:30:00.000Z",
     "league": "VriendenLoterij Eredivisie",
     "home_team": "PSV Eindhoven",
@@ -208,6 +298,36 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/2972/image",
     "start_time": "2026-12-13T17:15:00+05:45",
     "end_time": "2026-12-13T19:15:00+05:45"
+  },
+  {
+    "id": "football::east-bengal-fc-mumbai-city-fc::2026-12-13T11:30:00.000Z",
+    "league": "Indian Super League",
+    "home_team": "Mumbai City FC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/174600/image",
+    "away_team": "East Bengal FC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/40655/image",
+    "start_time": "2026-12-13T17:30:00+05:45",
+    "end_time": "2026-12-13T19:30:00+05:45"
+  },
+  {
+    "id": "football::brighton-manchester-united::2026-12-13T12:00:00.000Z",
+    "league": "Women's Super League",
+    "home_team": "Manchester United",
+    "home_flag": "https://img.sofascore.com/api/v1/team/301455/image",
+    "away_team": "Brighton",
+    "away_flag": "https://img.sofascore.com/api/v1/team/266376/image",
+    "start_time": "2026-12-13T18:00:00+05:45",
+    "end_time": "2026-12-13T20:00:00+05:45"
+  },
+  {
+    "id": "football::crystal-palace-manchester-city::2026-12-13T12:00:00.000Z",
+    "league": "Women's Super League",
+    "home_team": "Crystal Palace",
+    "home_flag": "https://img.sofascore.com/api/v1/team/234204/image",
+    "away_team": "Manchester City",
+    "away_flag": "https://img.sofascore.com/api/v1/team/142658/image",
+    "start_time": "2026-12-13T18:00:00+05:45",
+    "end_time": "2026-12-13T20:00:00+05:45"
   },
   {
     "id": "cricket::bangladesh-south-africa::2026-12-13T12:30:00.000Z",
@@ -270,12 +390,62 @@
     "end_time": "2026-12-13T21:00:00+05:45"
   },
   {
+    "id": "football::basaksehir-fk-caykur-rizespor::2026-12-13T13:00:00.000Z",
+    "league": "Trendyol Süper Lig",
+    "home_team": "Çaykur Rizespor",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3064/image",
+    "away_team": "Başakşehir FK",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3086/image",
+    "start_time": "2026-12-13T19:00:00+05:45",
+    "end_time": "2026-12-13T21:00:00+05:45"
+  },
+  {
     "id": "football::eibar-sporting-gijon::2026-12-13T13:00:00.000Z",
     "league": "LaLiga 2",
     "home_team": "Eibar",
     "home_flag": "https://img.sofascore.com/api/v1/team/2839/image",
     "away_team": "Sporting Gijón",
     "away_flag": "https://img.sofascore.com/api/v1/team/2852/image",
+    "start_time": "2026-12-13T19:00:00+05:45",
+    "end_time": "2026-12-13T21:00:00+05:45"
+  },
+  {
+    "id": "football::goztepe-konyaspor::2026-12-13T13:00:00.000Z",
+    "league": "Trendyol Süper Lig",
+    "home_team": "Göztepe",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3054/image",
+    "away_team": "Konyaspor",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3085/image",
+    "start_time": "2026-12-13T19:00:00+05:45",
+    "end_time": "2026-12-13T21:00:00+05:45"
+  },
+  {
+    "id": "rugby::connacht-rugby-exeter-chiefs::2026-12-13T13:00:00.000Z",
+    "league": "European Rugby Champions Cup",
+    "home_team": "Exeter Chiefs",
+    "home_flag": "https://img.sofascore.com/api/v1/team/43335/image",
+    "away_team": "Connacht Rugby",
+    "away_flag": "https://img.sofascore.com/api/v1/team/8083/image",
+    "start_time": "2026-12-13T19:00:00+05:45",
+    "end_time": "2026-12-13T21:00:00+05:45"
+  },
+  {
+    "id": "rugby::dragons-toyota-cheetahs::2026-12-13T13:00:00.000Z",
+    "league": "European Rugby Challenge Cup",
+    "home_team": "Toyota Cheetahs",
+    "home_flag": "https://img.sofascore.com/api/v1/team/21993/image",
+    "away_team": "Dragons",
+    "away_flag": "https://img.sofascore.com/api/v1/team/8084/image",
+    "start_time": "2026-12-13T19:00:00+05:45",
+    "end_time": "2026-12-13T21:00:00+05:45"
+  },
+  {
+    "id": "rugby::edinburgh-rugby-rc-vannes::2026-12-13T13:00:00.000Z",
+    "league": "European Rugby Challenge Cup",
+    "home_team": "RC Vannes",
+    "home_flag": "https://img.sofascore.com/api/v1/team/228613/image",
+    "away_team": "Edinburgh Rugby",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4206/image",
     "start_time": "2026-12-13T19:00:00+05:45",
     "end_time": "2026-12-13T21:00:00+05:45"
   },
@@ -300,6 +470,16 @@
     "end_time": "2026-12-13T21:30:00+05:45"
   },
   {
+    "id": "football::ipswich-town-women-southampton-fc-women::2026-12-13T13:30:00.000Z",
+    "league": "Women's FA Cup",
+    "home_team": "Ipswich Town Women",
+    "home_flag": "https://img.sofascore.com/api/v1/team/334609/image",
+    "away_team": "Southampton FC Women",
+    "away_flag": "https://img.sofascore.com/api/v1/team/334606/image",
+    "start_time": "2026-12-13T19:30:00+05:45",
+    "end_time": "2026-12-13T21:30:00+05:45"
+  },
+  {
     "id": "football::arsenal-bournemouth::2026-12-13T14:00:00.000Z",
     "league": "Premier League",
     "home_team": "Arsenal",
@@ -320,6 +500,16 @@
     "end_time": "2026-12-13T22:00:00+05:45"
   },
   {
+    "id": "football::ks-cracovia-lech-poznan::2026-12-13T14:00:00.000Z",
+    "league": "Ekstraklasa",
+    "home_team": "KS Cracovia",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4901/image",
+    "away_team": "Lech Poznań",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3121/image",
+    "start_time": "2026-12-13T19:45:00+05:45",
+    "end_time": "2026-12-13T21:45:00+05:45"
+  },
+  {
     "id": "football::nottm-forest-sunderland::2026-12-13T14:00:00.000Z",
     "league": "Premier League",
     "home_team": "Sunderland",
@@ -327,6 +517,26 @@
     "away_team": "Nottm Forest",
     "away_flag": "https://img.singhs.com.np/team/10203.png",
     "start_time": "2026-12-13T19:45:00+05:45",
+    "end_time": "2026-12-13T22:00:00+05:45"
+  },
+  {
+    "id": "football::aston-villa-west-ham::2026-12-13T14:00:00.000Z",
+    "league": "Women's Super League",
+    "home_team": "West Ham",
+    "home_flag": "https://img.sofascore.com/api/v1/team/297802/image",
+    "away_team": "Aston Villa",
+    "away_flag": "https://img.sofascore.com/api/v1/team/266375/image",
+    "start_time": "2026-12-13T20:00:00+05:45",
+    "end_time": "2026-12-13T22:00:00+05:45"
+  },
+  {
+    "id": "football::birmingham-city-w-f-c-liverpool-fc::2026-12-13T14:00:00.000Z",
+    "league": "Women's Super League",
+    "home_team": "Birmingham City W.F.C.",
+    "home_flag": "https://img.sofascore.com/api/v1/team/66766/image",
+    "away_team": "Liverpool FC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/66774/image",
+    "start_time": "2026-12-13T20:00:00+05:45",
     "end_time": "2026-12-13T22:00:00+05:45"
   },
   {
@@ -340,12 +550,12 @@
     "end_time": "2026-12-13T22:00:00+05:45"
   },
   {
-    "id": "football::lincoln-city-norwich-city::2026-12-13T14:00:00.000Z",
-    "league": "Championship",
-    "home_team": "Lincoln City",
-    "home_flag": "https://img.sofascore.com/api/v1/team/92/image",
-    "away_team": "Norwich City",
-    "away_flag": "https://img.sofascore.com/api/v1/team/263/image",
+    "id": "football::churchill-brothers-sc-fc-goa::2026-12-13T14:00:00.000Z",
+    "league": "Indian Super League",
+    "home_team": "Churchill Brothers SC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/40078/image",
+    "away_team": "FC Goa",
+    "away_flag": "https://img.sofascore.com/api/v1/team/174594/image",
     "start_time": "2026-12-13T20:00:00+05:45",
     "end_time": "2026-12-13T22:00:00+05:45"
   },
@@ -380,6 +590,36 @@
     "end_time": "2026-12-13T22:30:00+05:45"
   },
   {
+    "id": "football::heart-of-midlothian-motherwell::2026-12-13T15:00:00.000Z",
+    "league": "Scottish Premiership",
+    "home_team": "Heart of Midlothian",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2353/image",
+    "away_team": "Motherwell",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2346/image",
+    "start_time": "2026-12-13T21:00:00+05:45",
+    "end_time": "2026-12-13T23:00:00+05:45"
+  },
+  {
+    "id": "football::hibernian-rangers::2026-12-13T15:00:00.000Z",
+    "league": "Scottish League CUP",
+    "home_team": "Hibernian",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2354/image",
+    "away_team": "Rangers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2351/image",
+    "start_time": "2026-12-13T21:00:00+05:45",
+    "end_time": "2026-12-13T23:00:00+05:45"
+  },
+  {
+    "id": "football::rcd-espanyol-de-barcelona-sevilla-fc::2026-12-13T15:00:00.000Z",
+    "league": "Liga F Moeve",
+    "home_team": "RCD Espanyol de Barcelona",
+    "home_flag": "https://img.sofascore.com/api/v1/team/38323/image",
+    "away_team": "Sevilla FC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/77903/image",
+    "start_time": "2026-12-13T21:00:00+05:45",
+    "end_time": "2026-12-13T23:00:00+05:45"
+  },
+  {
     "id": "football::athletic-club-deportivo-de-a-coruna::2026-12-13T15:30:00.000Z",
     "league": "LaLiga",
     "home_team": "Deportivo de A Coruña",
@@ -410,6 +650,16 @@
     "end_time": "2026-12-13T23:45:00+05:45"
   },
   {
+    "id": "cricket::bangladesh-south-africa::2026-12-13T16:00:00.000Z",
+    "league": "T20 International",
+    "home_team": "South Africa",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187747/image",
+    "away_team": "Bangladesh",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187744/image",
+    "start_time": "2026-12-13T22:00:00+05:45",
+    "end_time": "2026-12-14T02:00:00+05:45"
+  },
+  {
     "id": "football::fenerbahce-trabzonspor::2026-12-13T16:00:00.000Z",
     "league": "Trendyol Süper Lig",
     "home_team": "Fenerbahçe",
@@ -428,16 +678,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/22616/image",
     "start_time": "2026-12-13T22:00:00+05:45",
     "end_time": "2026-12-14T00:00:00+05:45"
-  },
-  {
-    "id": "cricket::bangladesh-south-africa::2026-12-13T16:00:00.000Z",
-    "league": "T20 International",
-    "home_team": "South Africa",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187747/image",
-    "away_team": "Bangladesh",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187744/image",
-    "start_time": "2026-12-13T22:00:52+05:45",
-    "end_time": "2026-12-14T02:00:52+05:45"
   },
   {
     "id": "football::as-monaco-stade-rennais::2026-12-13T16:30:00.000Z",
@@ -470,12 +710,32 @@
     "end_time": "2026-12-14T00:15:00+05:45"
   },
   {
+    "id": "football::costa-adeje-tenerife-sd-eibar::2026-12-13T16:30:00.000Z",
+    "league": "Liga F Moeve",
+    "home_team": "Costa Adeje Tenerife",
+    "home_flag": "https://img.sofascore.com/api/v1/team/202971/image",
+    "away_team": "SD Eibar",
+    "away_flag": "https://img.sofascore.com/api/v1/team/362904/image",
+    "start_time": "2026-12-13T22:30:00+05:45",
+    "end_time": "2026-12-14T00:30:00+05:45"
+  },
+  {
     "id": "football::fc-bayern-munchen-tsg-hoffenheim::2026-12-13T16:30:00.000Z",
     "league": "Bundesliga",
     "home_team": "TSG Hoffenheim",
     "home_flag": "https://img.sofascore.com/api/v1/team/2569/image",
     "away_team": "FC Bayern München",
     "away_flag": "https://img.sofascore.com/api/v1/team/2672/image",
+    "start_time": "2026-12-13T22:30:00+05:45",
+    "end_time": "2026-12-14T00:30:00+05:45"
+  },
+  {
+    "id": "football::gks-katowice-wis-a-krakow::2026-12-13T16:30:00.000Z",
+    "league": "Ekstraklasa",
+    "home_team": "GKS Katowice",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3112/image",
+    "away_team": "Wisła Kraków",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3111/image",
     "start_time": "2026-12-13T22:30:00+05:45",
     "end_time": "2026-12-14T00:30:00+05:45"
   },
@@ -520,94 +780,14 @@
     "end_time": "2026-12-14T01:30:00+05:45"
   },
   {
-    "id": "american-football::atlanta-falcons-cleveland-browns::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Cleveland Browns",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4417/image",
-    "away_team": "Atlanta Falcons",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4393/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::baltimore-ravens-tampa-bay-buccaneers::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Baltimore Ravens",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4413/image",
-    "away_team": "Tampa Bay Buccaneers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4388/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::carolina-panthers-new-orleans-saints::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Carolina Panthers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4415/image",
-    "away_team": "New Orleans Saints",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4425/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::chicago-bears-miami-dolphins::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Miami Dolphins",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4287/image",
-    "away_team": "Chicago Bears",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4391/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::cincinnati-bengals-kansas-city-chiefs::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Cincinnati Bengals",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4416/image",
-    "away_team": "Kansas City Chiefs",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4422/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::denver-broncos-new-york-jets::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "New York Jets",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4427/image",
-    "away_team": "Denver Broncos",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4418/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::detroit-lions-tennessee-titans::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Detroit Lions",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4419/image",
-    "away_team": "Tennessee Titans",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4431/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::houston-texans-washington-commanders::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Washington Commanders",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4432/image",
-    "away_team": "Houston Texans",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4324/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::indianapolis-colts-philadelphia-eagles::2026-12-13T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Philadelphia Eagles",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4428/image",
-    "away_team": "Indianapolis Colts",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4421/image",
-    "start_time": "2026-12-14T00:00:00+05:45",
-    "end_time": "2026-12-14T03:20:00+05:45"
+    "id": "football::logrono-united-real-club-deportivo-de-a-coruna::2026-12-13T17:30:00.000Z",
+    "league": "Liga F Moeve",
+    "home_team": "Logroño United",
+    "home_flag": "https://img.sofascore.com/api/v1/team/861598/image",
+    "away_team": "Real Club Deportivo de A Coruña",
+    "away_flag": "https://img.sofascore.com/api/v1/team/262253/image",
+    "start_time": "2026-12-13T23:30:00+05:45",
+    "end_time": "2026-12-14T01:30:00+05:45"
   },
   {
     "id": "football::bayer-04-leverkusen-sv-werder-bremen::2026-12-13T18:30:00.000Z",
@@ -636,6 +816,16 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/2953/image",
     "away_team": "SC Cambuur",
     "away_flag": "https://img.sofascore.com/api/v1/team/2970/image",
+    "start_time": "2026-12-14T01:00:00+05:45",
+    "end_time": "2026-12-14T03:00:00+05:45"
+  },
+  {
+    "id": "football::barcelona-sc-guayaquil-independiente-del-valle::2026-12-13T19:00:00.000Z",
+    "league": "LigaPro Serie A",
+    "home_team": "Independiente del Valle",
+    "home_flag": "https://img.sofascore.com/api/v1/team/39723/image",
+    "away_team": "Barcelona SC Guayaquil",
+    "away_flag": "https://img.sofascore.com/api/v1/team/5250/image",
     "start_time": "2026-12-14T01:00:00+05:45",
     "end_time": "2026-12-14T03:00:00+05:45"
   },
@@ -700,44 +890,44 @@
     "end_time": "2026-12-14T04:15:00+05:45"
   },
   {
-    "id": "american-football::las-vegas-raiders-los-angeles-chargers::2026-12-13T21:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Las Vegas Raiders",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4390/image",
-    "away_team": "Los Angeles Chargers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4429/image",
-    "start_time": "2026-12-14T03:05:00+05:45",
-    "end_time": "2026-12-14T06:25:00+05:45"
+    "id": "football::aucas-macara::2026-12-13T21:30:00.000Z",
+    "league": "LigaPro Serie A",
+    "home_team": "Macará",
+    "home_flag": "https://img.sofascore.com/api/v1/team/6001/image",
+    "away_team": "Aucas",
+    "away_flag": "https://img.sofascore.com/api/v1/team/5249/image",
+    "start_time": "2026-12-14T03:30:00+05:45",
+    "end_time": "2026-12-14T05:30:00+05:45"
   },
   {
-    "id": "american-football::los-angeles-rams-san-francisco-49ers::2026-12-13T21:30:00.000Z",
-    "league": "NFL",
-    "home_team": "San Francisco 49ers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4389/image",
-    "away_team": "Los Angeles Rams",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4387/image",
-    "start_time": "2026-12-14T03:25:00+05:45",
-    "end_time": "2026-12-14T06:45:00+05:45"
+    "id": "football::ldu-universidad-catolica-del-ecuador::2026-12-13T21:30:00.000Z",
+    "league": "LigaPro Serie A",
+    "home_team": "Universidad Católica del Ecuador",
+    "home_flag": "https://img.sofascore.com/api/v1/team/21942/image",
+    "away_team": "LDU",
+    "away_flag": "https://img.sofascore.com/api/v1/team/5257/image",
+    "start_time": "2026-12-14T03:30:00+05:45",
+    "end_time": "2026-12-14T05:30:00+05:45"
   },
   {
-    "id": "american-football::new-york-giants-seattle-seahawks::2026-12-13T21:30:00.000Z",
-    "league": "NFL",
-    "home_team": "Seattle Seahawks",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4430/image",
-    "away_team": "New York Giants",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4426/image",
-    "start_time": "2026-12-14T03:25:00+05:45",
-    "end_time": "2026-12-14T06:45:00+05:45"
+    "id": "football::cd-guadalajara-cruz-azul::2026-12-14T02:00:00.000Z",
+    "league": "Liga MX, Apertura",
+    "home_team": "CD Guadalajara",
+    "home_flag": "https://img.sofascore.com/api/v1/team/1938/image",
+    "away_team": "Cruz Azul",
+    "away_flag": "https://img.sofascore.com/api/v1/team/1947/image",
+    "start_time": "2026-12-14T08:05:00+05:45",
+    "end_time": "2026-12-14T10:05:00+05:45"
   },
   {
-    "id": "american-football::buffalo-bills-green-bay-packers::2026-12-14T01:30:00.000Z",
-    "league": "NFL",
-    "home_team": "Green Bay Packers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4420/image",
-    "away_team": "Buffalo Bills",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4414/image",
-    "start_time": "2026-12-14T07:20:00+05:45",
-    "end_time": "2026-12-14T10:40:00+05:45"
+    "id": "cricket::australia-new-zealand::2026-12-14T02:30:00.000Z",
+    "league": "Test Trans-Tasman Trophy",
+    "home_team": "Australia",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187746/image",
+    "away_team": "New Zealand",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
+    "start_time": "2026-12-14T08:20:00+05:45",
+    "end_time": "2026-12-14T12:20:00+05:45"
   },
   {
     "id": "cricket::canada-nepal::2026-12-14T03:00:00.000Z",
@@ -758,16 +948,6 @@
     "away_flag": "https://flagcdn.com/w160/na.png",
     "start_time": "2026-12-14T09:00:00+05:45",
     "end_time": "2026-12-14T18:00:00+05:45"
-  },
-  {
-    "id": "cricket::asia-cup-asia-cup::2026-12-14T05:00:00.000Z",
-    "league": "Women's U19 Asia Cup",
-    "home_team": "Asia Cup",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-    "away_team": "Asia Cup",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-    "start_time": "2026-12-14T11:00:45+05:45",
-    "end_time": "2026-12-14T15:00:45+05:45"
   },
   {
     "id": "cricket::abu-dhabi-knight-riders-dubai-capitals::2026-12-14T14:30:00.000Z",
