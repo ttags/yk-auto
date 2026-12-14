@@ -20,26 +20,6 @@
     "end_time": "2026-12-14T03:30:00+05:45"
   },
   {
-    "id": "football::ac-milan-ssc-napoli::2026-12-13T20:00:00.000Z",
-    "league": "Serie A",
-    "home_team": "SSC Napoli",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2714/image",
-    "away_team": "AC Milan",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2692/image",
-    "start_time": "2026-12-14T01:45:00+05:45",
-    "end_time": "2026-12-14T03:45:00+05:45"
-  },
-  {
-    "id": "football::olympique-de-marseille-olympique-lyonnais::2026-12-13T20:00:00.000Z",
-    "league": "Ligue 1",
-    "home_team": "Olympique Lyonnais",
-    "home_flag": "https://img.sofascore.com/api/v1/team/1649/image",
-    "away_team": "Olympique de Marseille",
-    "away_flag": "https://img.sofascore.com/api/v1/team/1641/image",
-    "start_time": "2026-12-14T01:45:00+05:45",
-    "end_time": "2026-12-14T03:45:00+05:45"
-  },
-  {
     "id": "football::osasuna-real-madrid::2026-12-13T20:00:00.000Z",
     "league": "LaLiga",
     "home_team": "Real Madrid",
@@ -47,17 +27,7 @@
     "away_team": "Osasuna",
     "away_flag": "https://img.singhs.com.np/team/8371.png",
     "start_time": "2026-12-14T01:45:00+05:45",
-    "end_time": "2026-12-14T04:00:00+05:45"
-  },
-  {
-    "id": "football::cd-tenerife-real-valladolid::2026-12-13T20:00:00.000Z",
-    "league": "LaLiga 2",
-    "home_team": "Real Valladolid",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2831/image",
-    "away_team": "CD Tenerife",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2822/image",
-    "start_time": "2026-12-14T02:00:00+05:45",
-    "end_time": "2026-12-14T04:00:00+05:45"
+    "end_time": "2026-12-14T03:45:00+05:45"
   },
   {
     "id": "football::estrela-da-amadora-fc-porto::2026-12-13T20:30:00.000Z",
@@ -68,36 +38,6 @@
     "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/1074320.png",
     "start_time": "2026-12-14T02:15:00+05:45",
     "end_time": "2026-12-14T04:15:00+05:45"
-  },
-  {
-    "id": "american-football::las-vegas-raiders-los-angeles-chargers::2026-12-13T21:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Las Vegas Raiders",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4390/image",
-    "away_team": "Los Angeles Chargers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4429/image",
-    "start_time": "2026-12-14T03:05:00+05:45",
-    "end_time": "2026-12-14T06:25:00+05:45"
-  },
-  {
-    "id": "american-football::los-angeles-rams-san-francisco-49ers::2026-12-13T21:30:00.000Z",
-    "league": "NFL",
-    "home_team": "San Francisco 49ers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4389/image",
-    "away_team": "Los Angeles Rams",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4387/image",
-    "start_time": "2026-12-14T03:25:00+05:45",
-    "end_time": "2026-12-14T06:45:00+05:45"
-  },
-  {
-    "id": "american-football::new-york-giants-seattle-seahawks::2026-12-13T21:30:00.000Z",
-    "league": "NFL",
-    "home_team": "Seattle Seahawks",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4430/image",
-    "away_team": "New York Giants",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4426/image",
-    "start_time": "2026-12-14T03:25:00+05:45",
-    "end_time": "2026-12-14T06:45:00+05:45"
   },
   {
     "id": "american-football::buffalo-bills-green-bay-packers::2026-12-14T01:30:00.000Z",
