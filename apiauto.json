@@ -130,24 +130,34 @@
     "end_time": "2026-12-15T00:30:41+05:45"
   },
   {
-    "id": "football::besiktas-jk-gaziantep-fk::2026-12-14T17:00:00.000Z",
-    "league": "Trendyol Süper Lig",
+    "id": "football::besiktas-gaziantep-fk::2026-12-14T17:00:00.000Z",
+    "league": "Süper Lig",
     "home_team": "Gaziantep FK",
-    "home_flag": "https://img.sofascore.com/api/v1/team/5138/image",
-    "away_team": "Beşiktaş JK",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3050/image",
-    "start_time": "2026-12-14T23:00:00+05:45",
+    "home_flag": "https://assets.footylogos.com/logos/gaziantep-fk/gaziantep-fk-logo-footylogos.svg",
+    "away_team": "Beşiktaş",
+    "away_flag": "https://assets.footylogos.com/logos/besiktas/besiktas-logo-footylogos.svg",
+    "start_time": "2026-12-14T22:45:00+05:45",
     "end_time": "2026-12-15T01:00:00+05:45"
   },
   {
     "id": "football::atalanta-genoa::2026-12-14T17:30:00.000Z",
     "league": "Serie A",
     "home_team": "Atalanta",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2686/image",
+    "home_flag": "https://assets.footylogos.com/logos/atalanta/atalanta-logo-footylogos.svg",
     "away_team": "Genoa",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2713/image",
-    "start_time": "2026-12-14T23:30:00+05:45",
+    "away_flag": "https://assets.footylogos.com/logos/genoa/genoa-logo-footylogos.svg",
+    "start_time": "2026-12-14T23:15:00+05:45",
     "end_time": "2026-12-15T01:30:00+05:45"
+  },
+  {
+    "id": "football::kifisia-ofi::2026-12-14T17:30:00.000Z",
+    "league": "Super League Greece",
+    "home_team": "Kifisia",
+    "home_flag": "https://assets.footylogos.com/logos/kifisia-fc/kifisia-fc-logo-footylogos.svg",
+    "away_team": "OFI",
+    "away_flag": "https://assets.footylogos.com/logos/ofi-crete/ofi-crete-logo-footylogos.svg",
+    "start_time": "2026-12-14T23:15:00+05:45",
+    "end_time": "2026-12-15T01:15:00+05:45"
   },
   {
     "id": "cricket::pakistan-women-west-indies-women::2026-12-14T18:00:00.000Z",
@@ -160,54 +170,104 @@
     "end_time": "2026-12-15T04:00:09+05:45"
   },
   {
+    "id": "football::benfica-b-vizela::2026-12-14T18:30:00.000Z",
+    "league": "Liga Portugal 2",
+    "home_team": "Benfica B",
+    "home_flag": "https://assets.footylogos.com/logos/sl-benfica/sl-benfica-logo-footylogos.svg",
+    "away_team": "Vizela",
+    "away_flag": "https://assets.footylogos.com/logos/fc-vizela/fc-vizela-logo-footylogos.svg",
+    "start_time": "2026-12-15T00:15:00+05:45",
+    "end_time": "2026-12-15T02:15:00+05:45"
+  },
+  {
+    "id": "football::piast-gliwice-zag-ebie-lubin::2026-12-14T18:30:00.000Z",
+    "league": "Ekstraklasa",
+    "home_team": "Piast Gliwice",
+    "home_flag": "https://assets.footylogos.com/logos/piast-gliwice/piast-gliwice-logo-footylogos.svg",
+    "away_team": "Zagłębie Lubin",
+    "away_flag": "https://assets.footylogos.com/logos/zaglebie-lubin/zaglebie-lubin-logo-footylogos.svg",
+    "start_time": "2026-12-15T00:15:00+05:45",
+    "end_time": "2026-12-15T02:15:00+05:45"
+  },
+  {
+    "id": "football::felgueiras-1932-torreense::2026-12-14T19:00:00.000Z",
+    "league": "Liga Portugal 2",
+    "home_team": "Felgueiras 1932",
+    "home_flag": "https://assets.footylogos.com/logos/fc-felgueiras-1932/fc-felgueiras-1932-logo-footylogos.svg",
+    "away_team": "Torreense",
+    "away_flag": "https://assets.footylogos.com/logos/scu-torreense/scu-torreense-logo-footylogos.svg",
+    "start_time": "2026-12-15T01:00:00+05:45",
+    "end_time": "2026-12-15T03:00:00+05:45"
+  },
+  {
     "id": "football::cd-eldense-fc-andorra::2026-12-14T19:30:00.000Z",
-    "league": "LaLiga 2",
-    "home_team": "CD Eldense",
-    "home_flag": "https://img.sofascore.com/api/v1/team/47321/image",
+    "league": "Primera Federación",
+    "home_team": "Eldense",
+    "home_flag": "https://assets.footylogos.com/logos/cd-eldense/cd-eldense-logo-footylogos.svg",
     "away_team": "FC Andorra",
-    "away_flag": "https://img.sofascore.com/api/v1/team/324871/image",
+    "away_flag": "https://assets.footylogos.com/logos/fc-andorra/fc-andorra-logo-footylogos.svg",
     "start_time": "2026-12-15T01:30:00+05:45",
-    "end_time": "2026-12-15T03:30:00+05:45"
+    "end_time": "2026-12-15T03:45:00+05:45"
   },
   {
     "id": "football::juventus-monza::2026-12-14T20:00:00.000Z",
     "league": "Serie A",
     "home_team": "Juventus",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2687/image",
+    "home_flag": "https://assets.footylogos.com/logos/juventus/juventus-logo-footylogos.svg",
     "away_team": "Monza",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2729/image",
+    "away_flag": "https://assets.footylogos.com/logos/ac-monza/ac-monza-logo-footylogos.svg",
     "start_time": "2026-12-15T01:45:00+05:45",
-    "end_time": "2026-12-15T03:45:00+05:45"
+    "end_time": "2026-12-15T04:00:00+05:45"
   },
   {
     "id": "football::celta-vigo-espanyol::2026-12-14T20:00:00.000Z",
     "league": "LaLiga",
     "home_team": "Espanyol",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2814/image",
-    "away_team": "Celta Vigo",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2821/image",
+    "home_flag": "https://assets.footylogos.com/logos/rcd-espanyol/rcd-espanyol-logo-footylogos.svg",
+    "away_team": "Celta de Vigo",
+    "away_flag": "https://assets.footylogos.com/logos/rc-celta/rc-celta-logo-footylogos.svg",
     "start_time": "2026-12-15T02:00:00+05:45",
-    "end_time": "2026-12-15T04:00:00+05:45"
+    "end_time": "2026-12-15T04:15:00+05:45"
   },
   {
     "id": "football::hull-city-tottenham-hotspur::2026-12-14T20:00:00.000Z",
-    "league": "Premier League",
+    "league": "Club Friendly",
     "home_team": "Hull City",
-    "home_flag": "https://img.sofascore.com/api/v1/team/96/image",
+    "home_flag": "https://assets.footylogos.com/logos/hull-city/hull-city-logo-footylogos.svg",
     "away_team": "Tottenham Hotspur",
-    "away_flag": "https://img.sofascore.com/api/v1/team/33/image",
+    "away_flag": "https://assets.footylogos.com/logos/tottenham-hotspur/tottenham-hotspur-logo-footylogos.svg",
+    "start_time": "2026-12-15T02:00:00+05:45",
+    "end_time": "2026-12-15T04:15:00+05:45"
+  },
+  {
+    "id": "football::montpellier-sochaux::2026-12-14T20:00:00.000Z",
+    "league": "Coupe de France",
+    "home_team": "Sochaux",
+    "home_flag": "https://assets.footylogos.com/logos/fc-sochaux-montbeliard/fc-sochaux-montbeliard-logo-footylogos.svg",
+    "away_team": "Montpellier",
+    "away_flag": "https://assets.footylogos.com/logos/montpellier-hsc/montpellier-hsc-logo-footylogos.svg",
     "start_time": "2026-12-15T02:00:00+05:45",
     "end_time": "2026-12-15T04:00:00+05:45"
   },
   {
     "id": "football::benfica-sporting-braga::2026-12-14T20:30:00.000Z",
-    "league": "Liga Portugal Betclic",
+    "league": "Primeira Liga",
     "home_team": "Benfica",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3006/image",
+    "home_flag": "https://assets.footylogos.com/logos/sl-benfica/sl-benfica-logo-footylogos.svg",
     "away_team": "Sporting Braga",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2999/image",
+    "away_flag": "https://assets.footylogos.com/logos/sc-braga/sc-braga-logo-footylogos.svg",
     "start_time": "2026-12-15T02:15:00+05:45",
-    "end_time": "2026-12-15T04:15:00+05:45"
+    "end_time": "2026-12-15T04:30:00+05:45"
+  },
+  {
+    "id": "football::chaves-porto-b::2026-12-14T21:00:00.000Z",
+    "league": "Liga Portugal 2",
+    "home_team": "Chaves",
+    "home_flag": "https://assets.footylogos.com/logos/gd-chaves/gd-chaves-logo-footylogos.svg",
+    "away_team": "Porto B",
+    "away_flag": "https://assets.footylogos.com/logos/fc-porto/fc-porto-logo-footylogos.svg",
+    "start_time": "2026-12-15T03:00:00+05:45",
+    "end_time": "2026-12-15T05:00:00+05:45"
   },
   {
     "id": "unknown::wwe-raw-wwe-raw::2026-12-15T00:00:00.000Z",
