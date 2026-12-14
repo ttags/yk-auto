@@ -130,6 +130,16 @@
     "end_time": "2026-12-15T01:00:00+05:45"
   },
   {
+    "id": "basketball::alabama-crimson-tide-west-georgia-wolves::2026-12-14T17:00:00.000Z",
+    "league": "NCAA Women's Division I",
+    "home_team": "Alabama Crimson Tide",
+    "home_flag": "https://img.sofascore.com/api/v1/team/271189/image",
+    "away_team": "West Georgia Wolves",
+    "away_flag": "https://img.sofascore.com/api/v1/team/401921/image",
+    "start_time": "2026-12-14T23:00:00+05:45",
+    "end_time": "2026-12-15T01:30:00+05:45"
+  },
+  {
     "id": "football::ae-kifisia-ofi-crete::2026-12-14T17:00:00.000Z",
     "league": "Stoiximan Super League",
     "home_team": "AE Kifisia",
@@ -548,6 +558,16 @@
     "away_flag": "https://upload.wikimedia.org/wikipedia/en/e/e2/Women%27s_Asia_Cup.png",
     "start_time": "2026-12-15T10:45:00+05:45",
     "end_time": "2026-12-15T14:45:00+05:45"
+  },
+  {
+    "id": "cricket::women-s-u19-asia-cup-women-s-u19-asia-cup::2026-12-15T05:00:00.000Z",
+    "league": "Women's U19 Asia Cup",
+    "home_team": "Women's U19 Asia Cup",
+    "home_flag": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "away_team": "Women's U19 Asia Cup",
+    "away_flag": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "start_time": "2026-12-15T11:00:00+05:45",
+    "end_time": "2026-12-15T15:00:00+05:45"
   },
   {
     "id": "cricket::bbl-2026-bbl-2026::2026-12-15T08:00:00.000Z",
