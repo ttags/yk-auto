@@ -57,7 +57,7 @@
     "away_team": "Canada",
     "away_flag": "https://flagcdn.com/w160/ca.png",
     "start_time": "2026-12-14T09:00:00+05:45",
-    "end_time": "2026-12-14T18:00:00+05:45"
+    "end_time": "2026-12-14T17:00:00+05:45"
   },
   {
     "id": "cricket::jersey-namibia::2026-12-14T03:00:00.000Z",
@@ -67,7 +67,7 @@
     "away_team": "Namibia",
     "away_flag": "https://flagcdn.com/w160/na.png",
     "start_time": "2026-12-14T09:00:00+05:45",
-    "end_time": "2026-12-14T18:00:00+05:45"
+    "end_time": "2026-12-14T17:00:00+05:45"
   },
   {
     "id": "cricket::asia-cup-asia-cup::2026-12-14T05:00:00.000Z",
@@ -190,6 +190,16 @@
     "end_time": "2026-12-15T09:00:05+05:45"
   },
   {
+    "id": "cricket::italy-uganda::2026-12-15T03:00:00.000Z",
+    "league": "ICC Cricket World Cup Qualifier Play-off",
+    "home_team": "Uganda",
+    "home_flag": "https://flagcdn.com/w160/ug.png",
+    "away_team": "Italy",
+    "away_flag": "https://flagcdn.com/w160/it.png",
+    "start_time": "2026-12-15T09:00:00+05:45",
+    "end_time": "2026-12-15T17:00:00+05:45"
+  },
+  {
     "id": "cricket::kuwait-united-arab-emirates::2026-12-15T03:00:00.000Z",
     "league": "ICC Cricket World Cup Qualifier Play-off",
     "home_team": "United Arab Emirates",
@@ -197,7 +207,7 @@
     "away_team": "Kuwait",
     "away_flag": "https://flagcdn.com/w160/kw.png",
     "start_time": "2026-12-15T09:00:00+05:45",
-    "end_time": "2026-12-15T18:00:00+05:45"
+    "end_time": "2026-12-15T17:00:00+05:45"
   },
   {
     "id": "cricket::bangladesh-women-new-zealand-women::2026-12-15T03:00:00.000Z",
@@ -208,16 +218,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/187809/image",
     "start_time": "2026-12-15T09:00:58+05:45",
     "end_time": "2026-12-15T13:00:58+05:45"
-  },
-  {
-    "id": "cricket::italy-uganda::2026-12-15T04:00:00.000Z",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "home_team": "Uganda",
-    "home_flag": "https://flagcdn.com/w160/ug.png",
-    "away_team": "Italy",
-    "away_flag": "https://flagcdn.com/w160/it.png",
-    "start_time": "2026-12-15T10:00:00+05:45",
-    "end_time": "2026-12-15T18:00:00+05:45"
   },
   {
     "id": "cricket::australia-women-sri-lanka-women::2026-12-15T04:30:00.000Z",
