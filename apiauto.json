@@ -130,6 +130,16 @@
     "end_time": "2026-12-15T01:00:00+05:45"
   },
   {
+    "id": "football::ae-kifisia-ofi-crete::2026-12-14T17:00:00.000Z",
+    "league": "Stoiximan Super League",
+    "home_team": "AE Kifisia",
+    "home_flag": "https://img.sofascore.com/api/v1/team/120224/image",
+    "away_team": "OFI Crete",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3241/image",
+    "start_time": "2026-12-14T23:00:00+05:45",
+    "end_time": "2026-12-15T01:00:00+05:45"
+  },
+  {
     "id": "football::atalanta-genoa::2026-12-14T17:30:00.000Z",
     "league": "Serie A",
     "home_team": "Atalanta",
@@ -148,6 +158,16 @@
     "away_flag": "https://assets.footylogos.com/logos/ofi-crete/ofi-crete-logo-footylogos.svg",
     "start_time": "2026-12-14T23:15:00+05:45",
     "end_time": "2026-12-15T01:15:00+05:45"
+  },
+  {
+    "id": "football::fc-petrolul-ploiesti-sc-otelul-galati::2026-12-14T17:30:00.000Z",
+    "league": "SuperLiga României",
+    "home_team": "SC Oțelul Galați",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3291/image",
+    "away_team": "FC Petrolul Ploiești",
+    "away_flag": "https://img.sofascore.com/api/v1/team/25856/image",
+    "start_time": "2026-12-14T23:30:00+05:45",
+    "end_time": "2026-12-15T01:30:00+05:45"
   },
   {
     "id": "football::piast-gliwice-zag-ebie-lubin::2026-12-14T18:00:00.000Z",
@@ -338,6 +358,16 @@
     "away_flag": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
     "start_time": "2026-12-15T06:00:00+05:45",
     "end_time": "2026-12-15T09:00:00+05:45"
+  },
+  {
+    "id": "unknown::wwe-raw-the-john-cena-classic-wwe-raw-the-john-cena-classic::2026-12-15T00:30:00.000Z",
+    "league": "WWE Monday Night RAW",
+    "home_team": "WWE RAW: The John Cena Classic",
+    "home_flag": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+    "away_team": "WWE RAW: The John Cena Classic",
+    "away_flag": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+    "start_time": "2026-12-15T06:25:00+05:45",
+    "end_time": "2026-12-15T09:25:00+05:45"
   },
   {
     "id": "basketball::boston-celtics-washington-wizards::2026-12-15T00:30:00.000Z",
