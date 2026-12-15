@@ -130,6 +130,16 @@
     "end_time": "2026-12-15T17:00:00+05:45"
   },
   {
+    "id": "cricket::australia-women-sri-lanka-women::2026-12-15T04:30:00.000Z",
+    "league": "One Day International Women",
+    "home_team": "Sri Lanka Women",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187806/image",
+    "away_team": "Australia Women",
+    "away_flag": "https://img.sofascore.com/api/v1/team/213117/image",
+    "start_time": "2026-12-15T10:30:00+05:45",
+    "end_time": "2026-12-15T14:30:00+05:45"
+  },
+  {
     "id": "cricket::u19-asia-cup-u19-asia-cup::2026-12-15T05:00:00.000Z",
     "league": "🏆Women’s U19 Asia Cup 2026",
     "home_team": "U19 Asia Cup",
@@ -138,6 +148,16 @@
     "away_flag": "https://upload.wikimedia.org/wikipedia/en/e/e2/Women%27s_Asia_Cup.png",
     "start_time": "2026-12-15T10:45:00+05:45",
     "end_time": "2026-12-15T14:45:00+05:45"
+  },
+  {
+    "id": "cricket::asia-cup-asia-cup::2026-12-15T05:00:00.000Z",
+    "league": "Women's U19 Asia Cup",
+    "home_team": "Asia Cup",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "away_team": "Asia Cup",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "start_time": "2026-12-15T11:00:17+05:45",
+    "end_time": "2026-12-15T15:00:17+05:45"
   },
   {
     "id": "cricket::bbl-2026-bbl-2026::2026-12-15T08:00:00.000Z",
@@ -157,7 +177,7 @@
     "away_team": "Sydney Sixers",
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313471.logo.png",
     "start_time": "2026-12-15T14:00:00+05:45",
-    "end_time": "2026-12-15T18:00:00+05:45"
+    "end_time": "2026-12-15T18:15:00+05:45"
   },
   {
     "id": "cricket::melbourne-renegades-perth-scorchers::2026-12-15T09:30:00.000Z",
@@ -170,6 +190,56 @@
     "end_time": "2026-12-15T19:35:00+05:45"
   },
   {
+    "id": "football::al-hazem-al-qadsiah::2026-12-15T15:00:00.000Z",
+    "league": "Saudi Pro League",
+    "home_team": "Al-Hazem",
+    "home_flag": "https://img.sofascore.com/api/v1/team/168086/image",
+    "away_team": "Al-Qadsiah",
+    "away_flag": "https://img.sofascore.com/api/v1/team/56027/image",
+    "start_time": "2026-12-15T20:50:00+05:45",
+    "end_time": "2026-12-15T22:50:00+05:45"
+  },
+  {
+    "id": "football::al-ahli-al-ettifaq::2026-12-15T17:30:00.000Z",
+    "league": "Saudi Pro League",
+    "home_team": "Al-Ahli",
+    "home_flag": "https://img.sofascore.com/api/v1/team/34469/image",
+    "away_team": "Al-Ettifaq",
+    "away_flag": "https://img.sofascore.com/api/v1/team/34318/image",
+    "start_time": "2026-12-15T23:30:00+05:45",
+    "end_time": "2026-12-16T01:30:00+05:45"
+  },
+  {
+    "id": "football::ce-europa-malaga-cf::2026-12-15T18:00:00.000Z",
+    "league": "Copa del Rey",
+    "home_team": "CE Europa",
+    "home_flag": "https://img.sofascore.com/api/v1/team/135672/image",
+    "away_team": "Málaga CF",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2830/image",
+    "start_time": "2026-12-16T00:00:00+05:45",
+    "end_time": "2026-12-16T02:00:00+05:45"
+  },
+  {
+    "id": "football::real-betis-zamora-cf::2026-12-15T18:00:00.000Z",
+    "league": "Copa del Rey",
+    "home_team": "Zamora CF",
+    "home_flag": "https://img.sofascore.com/api/v1/team/24379/image",
+    "away_team": "Real Betis",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2816/image",
+    "start_time": "2026-12-16T00:00:00+05:45",
+    "end_time": "2026-12-16T02:00:00+05:45"
+  },
+  {
+    "id": "cricket::pakistan-women-west-indies-women::2026-12-15T18:00:00.000Z",
+    "league": "Twenty20 International Women",
+    "home_team": "West Indies Women",
+    "home_flag": "https://img.sofascore.com/api/v1/team/213120/image",
+    "away_team": "Pakistan Women",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187808/image",
+    "start_time": "2026-12-16T00:00:36+05:45",
+    "end_time": "2026-12-16T04:00:36+05:45"
+  },
+  {
     "id": "football::barcelona-real-zaragoza::2026-12-15T20:00:00.000Z",
     "league": "Copa del Rey",
     "home_team": "Real Zaragoza",
@@ -177,7 +247,7 @@
     "away_team": "Barcelona",
     "away_flag": "https://img.singhs.com.np/team/8634.png",
     "start_time": "2026-12-16T01:45:00+05:45",
-    "end_time": "2026-12-16T03:45:00+05:45"
+    "end_time": "2026-12-16T04:00:00+05:45"
   },
   {
     "id": "football::bradford-manchester-city::2026-12-15T20:00:00.000Z",
@@ -187,7 +257,37 @@
     "away_team": "Bradford",
     "away_flag": "https://img.singhs.com.np/team/8484.png",
     "start_time": "2026-12-16T01:45:00+05:45",
-    "end_time": "2026-12-16T03:45:00+05:45"
+    "end_time": "2026-12-16T04:00:00+05:45"
+  },
+  {
+    "id": "football::antequera-villarreal::2026-12-15T20:00:00.000Z",
+    "league": "Copa del Rey",
+    "home_team": "Antequera",
+    "home_flag": "https://img.sofascore.com/api/v1/team/24323/image",
+    "away_team": "Villarreal",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2819/image",
+    "start_time": "2026-12-16T02:00:00+05:45",
+    "end_time": "2026-12-16T04:00:00+05:45"
+  },
+  {
+    "id": "football::bologna-palermo::2026-12-15T20:00:00.000Z",
+    "league": "Coppa Italia",
+    "home_team": "Bologna",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2685/image",
+    "away_team": "Palermo",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2715/image",
+    "start_time": "2026-12-16T02:00:00+05:45",
+    "end_time": "2026-12-16T04:00:00+05:45"
+  },
+  {
+    "id": "football::fc-cartagena-sevilla::2026-12-15T20:00:00.000Z",
+    "league": "Copa del Rey",
+    "home_team": "FC Cartagena",
+    "home_flag": "https://img.sofascore.com/api/v1/team/24329/image",
+    "away_team": "Sevilla",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2833/image",
+    "start_time": "2026-12-16T02:00:00+05:45",
+    "end_time": "2026-12-16T04:00:00+05:45"
   },
   {
     "id": "cricket::adelaide-strikers-sydney-thunder::2026-12-16T08:00:00.000Z",
@@ -197,7 +297,17 @@
     "away_team": "Adelaide Strikers",
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313465.logo.png",
     "start_time": "2026-12-16T14:00:00+05:45",
-    "end_time": "2026-12-16T18:00:00+05:45"
+    "end_time": "2026-12-16T18:15:00+05:45"
+  },
+  {
+    "id": "cricket::india-women-south-africa-women::2026-12-16T08:00:00.000Z",
+    "league": "One Day International, Women",
+    "home_team": "South Africa Women",
+    "home_flag": "https://img.sofascore.com/api/v1/team/213118/image",
+    "away_team": "India Women",
+    "away_flag": "https://img.sofascore.com/api/v1/team/213119/image",
+    "start_time": "2026-12-16T14:00:31+05:45",
+    "end_time": "2026-12-16T18:00:31+05:45"
   },
   {
     "id": "cricket::india-sri-lanka::2026-12-16T08:30:00.000Z",
@@ -207,6 +317,26 @@
     "away_team": "Sri Lanka",
     "away_flag": "https://aimages.willow.tv/teamLogos/srilanka.png",
     "start_time": "2026-12-16T14:15:00+05:45",
-    "end_time": "2026-12-16T18:15:00+05:45"
+    "end_time": "2026-12-16T18:30:18+05:45"
+  },
+  {
+    "id": "cricket::ilt-t20-ilt-t20::2026-12-16T14:30:00.000Z",
+    "league": "International League T20",
+    "home_team": "ILT T20",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+    "away_team": "ILT T20",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+    "start_time": "2026-12-16T20:30:41+05:45",
+    "end_time": "2026-12-17T00:30:41+05:45"
+  },
+  {
+    "id": "football::mamelodi-sundowns-paris-saint-germain::2026-12-16T16:00:00.000Z",
+    "league": "FIFA Intercontinental Cup",
+    "home_team": "Paris Saint-Germain",
+    "home_flag": "https://img.sofascore.com/api/v1/team/1644/image",
+    "away_team": "Mamelodi Sundowns",
+    "away_flag": "https://img.sofascore.com/api/v1/team/7665/image",
+    "start_time": "2026-12-16T22:00:00+05:45",
+    "end_time": "2026-12-17T00:00:00+05:45"
   }
 ]
