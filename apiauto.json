@@ -170,16 +170,6 @@
     "end_time": "2026-12-15T19:35:00+05:45"
   },
   {
-    "id": "football::al-hazem-al-qadsiah::2026-12-15T15:00:00.000Z",
-    "league": "Saudi Pro League",
-    "home_team": "Al-Hazem",
-    "home_flag": "https://img.sofascore.com/api/v1/team/168086/image",
-    "away_team": "Al-Qadsiah",
-    "away_flag": "https://img.sofascore.com/api/v1/team/56027/image",
-    "start_time": "2026-12-15T20:50:00+05:45",
-    "end_time": "2026-12-15T22:50:00+05:45"
-  },
-  {
     "id": "football::al-ahli-al-ettifaq::2026-12-15T17:30:00.000Z",
     "league": "Saudi Pro League",
     "home_team": "Al-Ahli",
