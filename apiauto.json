@@ -30,6 +30,16 @@
     "end_time": "2026-12-16T02:00:00+05:45"
   },
   {
+    "id": "basketball::bayern-real-madrid::2026-12-15T20:00:00.000Z",
+    "league": "Euroleague",
+    "home_team": "Real Madrid",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3540/image",
+    "away_team": "Bayern",
+    "away_flag": "https://img.sofascore.com/api/v1/team/26071/image",
+    "start_time": "2026-12-16T01:45:00+05:45",
+    "end_time": "2026-12-16T04:15:00+05:45"
+  },
+  {
     "id": "football::barcelona-real-zaragoza::2026-12-15T20:00:00.000Z",
     "league": "Copa del Rey",
     "home_team": "Real Zaragoza",
@@ -58,16 +68,6 @@
     "away_flag": "https://img.singhs.com.np/team/8484.png",
     "start_time": "2026-12-16T01:45:00+05:45",
     "end_time": "2026-12-16T04:00:00+05:45"
-  },
-  {
-    "id": "football::colchester-port-vale::2026-12-15T20:00:00.000Z",
-    "league": "League Two",
-    "home_team": "Colchester",
-    "home_flag": "https://img.sofascore.com/api/v1/team/66/image",
-    "away_team": "Port Vale",
-    "away_flag": "https://img.sofascore.com/api/v1/team/55/image",
-    "start_time": "2026-12-16T01:45:00+05:45",
-    "end_time": "2026-12-16T03:45:00+05:45"
   },
   {
     "id": "football::doncaster-oxford-utd::2026-12-15T20:00:00.000Z",
