@@ -1,33 +1,33 @@
 [
   {
-    "id": "football::ce-europa-malaga-cf::2026-12-15T18:00:00.000Z",
+    "id": "cricket::pak-w-wi-w::2026-12-15T18:00:00.000Z",
+    "league": "Twenty20 International Women",
+    "home_team": "WI-W",
+    "home_flag": "https://img.sofascore.com/api/v1/team/213120/image",
+    "away_team": "PAK-W",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187808/image",
+    "start_time": "2026-12-16T00:00:00+05:45",
+    "end_time": "2026-12-16T04:00:00+05:45"
+  },
+  {
+    "id": "football::europa-malaga::2026-12-15T18:00:00.000Z",
     "league": "Copa del Rey",
-    "home_team": "CE Europa",
+    "home_team": "Europa",
     "home_flag": "https://img.sofascore.com/api/v1/team/135672/image",
-    "away_team": "Málaga CF",
+    "away_team": "Málaga",
     "away_flag": "https://img.sofascore.com/api/v1/team/2830/image",
     "start_time": "2026-12-16T00:00:00+05:45",
     "end_time": "2026-12-16T02:00:00+05:45"
   },
   {
-    "id": "football::real-betis-zamora-cf::2026-12-15T18:00:00.000Z",
+    "id": "football::real-betis-zamora::2026-12-15T18:00:00.000Z",
     "league": "Copa del Rey",
-    "home_team": "Zamora CF",
+    "home_team": "Zamora",
     "home_flag": "https://img.sofascore.com/api/v1/team/24379/image",
     "away_team": "Real Betis",
     "away_flag": "https://img.sofascore.com/api/v1/team/2816/image",
     "start_time": "2026-12-16T00:00:00+05:45",
     "end_time": "2026-12-16T02:00:00+05:45"
-  },
-  {
-    "id": "cricket::pakistan-women-west-indies-women::2026-12-15T18:00:00.000Z",
-    "league": "Twenty20 International Women",
-    "home_team": "West Indies Women",
-    "home_flag": "https://img.sofascore.com/api/v1/team/213120/image",
-    "away_team": "Pakistan Women",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187808/image",
-    "start_time": "2026-12-16T00:00:36+05:45",
-    "end_time": "2026-12-16T04:00:36+05:45"
   },
   {
     "id": "football::barcelona-real-zaragoza::2026-12-15T20:00:00.000Z",
@@ -40,6 +40,16 @@
     "end_time": "2026-12-16T04:00:00+05:45"
   },
   {
+    "id": "football::barnsley-mk-dons::2026-12-15T20:00:00.000Z",
+    "league": "League One",
+    "home_team": "Barnsley",
+    "home_flag": "https://img.sofascore.com/api/v1/team/23/image",
+    "away_team": "MK Dons",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4/image",
+    "start_time": "2026-12-16T01:45:00+05:45",
+    "end_time": "2026-12-16T03:45:00+05:45"
+  },
+  {
     "id": "football::bradford-manchester-city::2026-12-15T20:00:00.000Z",
     "league": "EFL Cup",
     "home_team": "Manchester City",
@@ -48,6 +58,36 @@
     "away_flag": "https://img.singhs.com.np/team/8484.png",
     "start_time": "2026-12-16T01:45:00+05:45",
     "end_time": "2026-12-16T04:00:00+05:45"
+  },
+  {
+    "id": "football::colchester-port-vale::2026-12-15T20:00:00.000Z",
+    "league": "League Two",
+    "home_team": "Colchester",
+    "home_flag": "https://img.sofascore.com/api/v1/team/66/image",
+    "away_team": "Port Vale",
+    "away_flag": "https://img.sofascore.com/api/v1/team/55/image",
+    "start_time": "2026-12-16T01:45:00+05:45",
+    "end_time": "2026-12-16T03:45:00+05:45"
+  },
+  {
+    "id": "football::doncaster-oxford-utd::2026-12-15T20:00:00.000Z",
+    "league": "League One",
+    "home_team": "Doncaster",
+    "home_flag": "https://img.sofascore.com/api/v1/team/84/image",
+    "away_team": "Oxford Utd",
+    "away_flag": "https://img.sofascore.com/api/v1/team/95/image",
+    "start_time": "2026-12-16T01:45:00+05:45",
+    "end_time": "2026-12-16T03:45:00+05:45"
+  },
+  {
+    "id": "football::notts-county-peterborough-utd::2026-12-15T20:00:00.000Z",
+    "league": "League One",
+    "home_team": "Peterborough Utd",
+    "home_flag": "https://img.sofascore.com/api/v1/team/54/image",
+    "away_team": "Notts County",
+    "away_flag": "https://img.sofascore.com/api/v1/team/56/image",
+    "start_time": "2026-12-16T01:45:00+05:45",
+    "end_time": "2026-12-16T03:45:00+05:45"
   },
   {
     "id": "football::antequera-villarreal::2026-12-15T20:00:00.000Z",
@@ -70,14 +110,74 @@
     "end_time": "2026-12-16T04:00:00+05:45"
   },
   {
-    "id": "football::fc-cartagena-sevilla::2026-12-15T20:00:00.000Z",
+    "id": "football::bradford-man-city::2026-12-15T20:00:00.000Z",
+    "league": "EFL Cup",
+    "home_team": "Man City",
+    "home_flag": "https://img.sofascore.com/api/v1/team/17/image",
+    "away_team": "Bradford",
+    "away_flag": "https://img.sofascore.com/api/v1/team/22/image",
+    "start_time": "2026-12-16T02:00:00+05:45",
+    "end_time": "2026-12-16T04:00:00+05:45"
+  },
+  {
+    "id": "football::cartagena-sevilla::2026-12-15T20:00:00.000Z",
     "league": "Copa del Rey",
-    "home_team": "FC Cartagena",
+    "home_team": "Cartagena",
     "home_flag": "https://img.sofascore.com/api/v1/team/24329/image",
     "away_team": "Sevilla",
     "away_flag": "https://img.sofascore.com/api/v1/team/2833/image",
     "start_time": "2026-12-16T02:00:00+05:45",
     "end_time": "2026-12-16T04:00:00+05:45"
+  },
+  {
+    "id": "unknown::wwe-nxt-wwe-nxt::2026-12-16T00:00:00.000Z",
+    "league": "WWE NXT",
+    "home_team": "WWE NXT",
+    "home_flag": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
+    "away_team": "WWE NXT",
+    "away_flag": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
+    "start_time": "2026-12-16T06:00:00+05:45",
+    "end_time": "2026-12-16T09:00:00+05:45"
+  },
+  {
+    "id": "basketball::cavaliers-spurs::2026-12-16T01:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Cavaliers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3432/image",
+    "away_team": "Spurs",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3429/image",
+    "start_time": "2026-12-16T07:00:00+05:45",
+    "end_time": "2026-12-16T09:30:00+05:45"
+  },
+  {
+    "id": "basketball::nuggets-trail-blazers::2026-12-16T04:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Trail Blazers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3414/image",
+    "away_team": "Nuggets",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3417/image",
+    "start_time": "2026-12-16T10:00:00+05:45",
+    "end_time": "2026-12-16T12:30:00+05:45"
+  },
+  {
+    "id": "cricket::u19-asia-cup-u19-asia-cup::2026-12-16T05:00:00.000Z",
+    "league": "Women's U19 Asia Cup",
+    "home_team": "U19 Asia Cup",
+    "home_flag": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
+    "away_team": "U19 Asia Cup",
+    "away_flag": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
+    "start_time": "2026-12-16T11:00:00+05:45",
+    "end_time": "2026-12-16T15:00:00+05:45"
+  },
+  {
+    "id": "cricket::ipl-auction-ipl-auction::2026-12-16T05:00:00.000Z",
+    "league": "IPL Auction 2027",
+    "home_team": "IPL Auction",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
+    "away_team": "IPL Auction",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
+    "start_time": "2026-12-16T11:00:12+05:45",
+    "end_time": "2026-12-16T15:00:12+05:45"
   },
   {
     "id": "cricket::asia-cup-asia-cup::2026-12-16T05:00:00.000Z",
@@ -100,6 +200,16 @@
     "end_time": "2026-12-16T18:15:00+05:45"
   },
   {
+    "id": "cricket::ind-w-sa-w::2026-12-16T08:00:00.000Z",
+    "league": "One Day International",
+    "home_team": "SA-W",
+    "home_flag": "https://img.sofascore.com/api/v1/team/213118/image",
+    "away_team": "IND-W",
+    "away_flag": "https://img.sofascore.com/api/v1/team/213119/image",
+    "start_time": "2026-12-16T14:00:00+05:45",
+    "end_time": "2026-12-16T18:00:00+05:45"
+  },
+  {
     "id": "cricket::india-women-south-africa-women::2026-12-16T08:00:00.000Z",
     "league": "One Day International, Women",
     "home_team": "South Africa Women",
@@ -120,13 +230,43 @@
     "end_time": "2026-12-16T18:30:18+05:45"
   },
   {
-    "id": "cricket::ilt-t20-ilt-t20::2026-12-16T14:30:00.000Z",
-    "league": "International League T20",
-    "home_team": "ILT T20",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-    "away_team": "ILT T20",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-    "start_time": "2026-12-16T20:30:41+05:45",
+    "id": "cricket::str-thu::2026-12-16T08:30:00.000Z",
+    "league": "Big Bash League",
+    "home_team": "THU",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187758/image",
+    "away_team": "STR",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187763/image",
+    "start_time": "2026-12-16T14:15:00+05:45",
+    "end_time": "2026-12-16T18:15:00+05:45"
+  },
+  {
+    "id": "cricket::ind-sl::2026-12-16T08:30:00.000Z",
+    "league": "One Day International",
+    "home_team": "IND",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187765/image",
+    "away_team": "SL",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187756/image",
+    "start_time": "2026-12-16T14:30:00+05:45",
+    "end_time": "2026-12-16T18:30:00+05:45"
+  },
+  {
+    "id": "football::isl-isl::2026-12-16T11:30:00.000Z",
+    "league": "Indian Super League",
+    "home_team": "ISL",
+    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+    "away_team": "ISL",
+    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+    "start_time": "2026-12-16T17:30:00+05:45",
+    "end_time": "2026-12-16T19:30:00+05:45"
+  },
+  {
+    "id": "cricket::ilt20-ilt20::2026-12-16T14:30:00.000Z",
+    "league": "International League T20 2026",
+    "home_team": "ILT20",
+    "home_flag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
+    "away_team": "ILT20",
+    "away_flag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
+    "start_time": "2026-12-16T20:30:00+05:45",
     "end_time": "2026-12-17T00:30:41+05:45"
   },
   {
@@ -138,6 +278,36 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/7665/image",
     "start_time": "2026-12-16T22:00:00+05:45",
     "end_time": "2026-12-17T00:00:00+05:45"
+  },
+  {
+    "id": "unknown::s-garcia-y-rodriguez::2026-12-16T21:00:00.000Z",
+    "league": "UFC",
+    "home_team": "Y. Rodriguez",
+    "home_flag": "https://img.sofascore.com/api/v1/team/461458/image",
+    "away_team": "S. Garcia",
+    "away_flag": "https://img.sofascore.com/api/v1/team/470057/image",
+    "start_time": "2026-12-17T03:00:00+05:45",
+    "end_time": "2026-12-17T06:00:00+05:45"
+  },
+  {
+    "id": "unknown::aew-aew::2026-12-17T00:00:00.000Z",
+    "league": "AEW Dynamite",
+    "home_team": "AEW",
+    "home_flag": "https://i.ibb.co/sdQb8WBx/20260310-203106.png",
+    "away_team": "AEW",
+    "away_flag": "https://i.ibb.co/sdQb8WBx/20260310-203106.png",
+    "start_time": "2026-12-17T06:00:00+05:45",
+    "end_time": "2026-12-17T09:00:00+05:45"
+  },
+  {
+    "id": "cricket::aus-nz::2026-12-17T00:30:00.000Z",
+    "league": "Trans-Tasman Trophy",
+    "home_team": "AUS",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187746/image",
+    "away_team": "NZ",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
+    "start_time": "2026-12-17T06:30:00+05:45",
+    "end_time": "2026-12-17T10:30:00+05:45"
   },
   {
     "id": "cricket::australia-new-zealand::2026-12-17T00:30:00.000Z",
@@ -186,6 +356,16 @@
     "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313467.logo.png",
     "away_team": "Brisbane Heat",
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313466.logo.png",
+    "start_time": "2026-12-17T14:00:00+05:45",
+    "end_time": "2026-12-17T18:00:00+05:45"
+  },
+  {
+    "id": "cricket::eng-sa::2026-12-17T08:00:00.000Z",
+    "league": "Basil D'Oliveira Trophy",
+    "home_team": "SA",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187747/image",
+    "away_team": "ENG",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187757/image",
     "start_time": "2026-12-17T14:00:00+05:45",
     "end_time": "2026-12-17T18:00:00+05:45"
   },
