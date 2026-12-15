@@ -130,6 +130,16 @@
     "end_time": "2026-12-15T05:00:00+05:45"
   },
   {
+    "id": "football::everton-de-vina-del-mar-universidad-catolica::2026-12-14T23:00:00.000Z",
+    "league": "Liga de Primera",
+    "home_team": "Universidad Católica",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3151/image",
+    "away_team": "Everton de Viña del Mar",
+    "away_flag": "https://img.sofascore.com/api/v1/team/5032/image",
+    "start_time": "2026-12-15T05:00:00+05:45",
+    "end_time": "2026-12-15T07:00:00+05:45"
+  },
+  {
     "id": "basketball::brooklyn-nets-detroit-pistons::2026-12-15T00:00:00.000Z",
     "league": "NBA",
     "home_team": "Detroit Pistons",
@@ -196,16 +206,6 @@
     "home_flag": "https://i.ibb.co/jPv7P49q/Sktenn.png",
     "away_team": "TENNIS | EVENTO",
     "away_flag": "https://i.ibb.co/jPv7P49q/Sktenn.png",
-    "start_time": "2026-12-15T06:00:00+05:45",
-    "end_time": "2026-12-15T09:00:00+05:45"
-  },
-  {
-    "id": "unknown::wwe-raw-wwe-raw::2026-12-15T00:00:00.000Z",
-    "league": "Monday Night RAW",
-    "home_team": "WWE RAW",
-    "home_flag": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
-    "away_team": "WWE RAW",
-    "away_flag": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
     "start_time": "2026-12-15T06:00:00+05:45",
     "end_time": "2026-12-15T09:00:00+05:45"
   },
@@ -278,16 +278,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/1933/image",
     "start_time": "2026-12-15T07:00:00+05:45",
     "end_time": "2026-12-15T09:00:00+05:45"
-  },
-  {
-    "id": "american-football::jacksonville-jaguars-pittsburgh-steelers::2026-12-15T01:30:00.000Z",
-    "league": "NFL",
-    "home_team": "Jacksonville Jaguars",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4386/image",
-    "away_team": "Pittsburgh Steelers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4345/image",
-    "start_time": "2026-12-15T07:15:00+05:45",
-    "end_time": "2026-12-15T10:35:00+05:45"
   },
   {
     "id": "basketball::houston-rockets-new-york-knicks::2026-12-15T01:30:00.000Z",
