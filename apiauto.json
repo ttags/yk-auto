@@ -150,16 +150,6 @@
     "end_time": "2026-12-15T14:45:00+05:45"
   },
   {
-    "id": "cricket::asia-cup-asia-cup::2026-12-15T05:00:00.000Z",
-    "league": "Women's U19 Asia Cup",
-    "home_team": "Asia Cup",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-    "away_team": "Asia Cup",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-    "start_time": "2026-12-15T11:00:17+05:45",
-    "end_time": "2026-12-15T15:00:17+05:45"
-  },
-  {
     "id": "cricket::bbl-2026-bbl-2026::2026-12-15T08:00:00.000Z",
     "league": "🏆Big Bash League 2026",
     "home_team": "BBL 2026",
@@ -178,6 +168,16 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313471.logo.png",
     "start_time": "2026-12-15T14:00:00+05:45",
     "end_time": "2026-12-15T18:15:00+05:45"
+  },
+  {
+    "id": "cricket::asia-cup-asia-cup::2026-12-15T09:00:00.000Z",
+    "league": "Women's U19 Asia Cup",
+    "home_team": "Asia Cup",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "away_team": "Asia Cup",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "start_time": "2026-12-15T15:00:00+05:45",
+    "end_time": "2026-12-15T19:00:00+05:45"
   },
   {
     "id": "cricket::melbourne-renegades-perth-scorchers::2026-12-15T09:30:00.000Z",
