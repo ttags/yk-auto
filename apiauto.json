@@ -10,26 +10,6 @@
     "end_time": "2026-12-16T04:00:00+05:45"
   },
   {
-    "id": "football::barcelona-real-zaragoza::2026-12-15T20:00:00.000Z",
-    "league": "Copa del Rey",
-    "home_team": "Real Zaragoza",
-    "home_flag": "https://img.singhs.com.np/team/8394.png",
-    "away_team": "Barcelona",
-    "away_flag": "https://img.singhs.com.np/team/8634.png",
-    "start_time": "2026-12-16T01:45:00+05:45",
-    "end_time": "2026-12-16T03:45:00+05:45"
-  },
-  {
-    "id": "football::bradford-manchester-city::2026-12-15T20:00:00.000Z",
-    "league": "EFL Cup",
-    "home_team": "Manchester City",
-    "home_flag": "https://img.singhs.com.np/team/8456.png",
-    "away_team": "Bradford",
-    "away_flag": "https://img.singhs.com.np/team/8484.png",
-    "start_time": "2026-12-16T01:45:00+05:45",
-    "end_time": "2026-12-16T03:45:00+05:45"
-  },
-  {
     "id": "cricket::ipl-auction-ipl-auction::2026-12-16T04:30:00.000Z",
     "league": "🏆IPL Auction 2026",
     "home_team": "IPL Auction",
@@ -213,20 +193,20 @@
     "id": "football::al-fayha-al-nassr::2026-12-16T16:00:00.000Z",
     "league": "Saudi Pro League",
     "home_team": "Al-Fayha",
-    "home_flag": "https://img.sofascore.com/api/v1/team/168094/image",
+    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/582749.png",
     "away_team": "Al-Nassr",
-    "away_flag": "https://img.sofascore.com/api/v1/team/23400/image",
-    "start_time": "2026-12-16T22:00:00+05:45",
+    "away_flag": "https://img.singhs.com.np/team/101918.png",
+    "start_time": "2026-12-16T21:45:00+05:45",
     "end_time": "2026-12-17T00:00:00+05:45"
   },
   {
-    "id": "football::mamelodi-sundowns-paris-saint-germain::2026-12-16T16:00:00.000Z",
+    "id": "football::mamelodi-sundowns-fc-paris-saint-germain::2026-12-16T16:00:00.000Z",
     "league": "FIFA Intercontinental Cup",
     "home_team": "Paris Saint-Germain",
-    "home_flag": "https://img.sofascore.com/api/v1/team/1644/image",
-    "away_team": "Mamelodi Sundowns",
-    "away_flag": "https://img.sofascore.com/api/v1/team/7665/image",
-    "start_time": "2026-12-16T22:00:00+05:45",
+    "home_flag": "https://img.singhs.com.np/team/9847.png",
+    "away_team": "Mamelodi Sundowns FC",
+    "away_flag": "https://img.singhs.com.np/team/4530.png",
+    "start_time": "2026-12-16T21:45:00+05:45",
     "end_time": "2026-12-17T00:00:00+05:45"
   },
   {
@@ -310,13 +290,33 @@
     "end_time": "2026-12-17T03:30:00+05:45"
   },
   {
-    "id": "football::arosa-atletico-madrid::2026-12-16T20:00:00.000Z",
+    "id": "football::afc-bournemouth-liverpool::2026-12-16T20:00:00.000Z",
+    "league": "EFL Cup",
+    "home_team": "Liverpool",
+    "home_flag": "https://img.singhs.com.np/team/8650.png",
+    "away_team": "AFC Bournemouth",
+    "away_flag": "https://img.singhs.com.np/team/8678.png",
+    "start_time": "2026-12-17T01:45:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::arosa-sc-atletico-madrid::2026-12-16T20:00:00.000Z",
     "league": "Copa del Rey",
-    "home_team": "Arosa",
-    "home_flag": "https://img.sofascore.com/api/v1/team/263549/image",
+    "home_team": "Arosa SC",
+    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/474525.png",
     "away_team": "Atlético Madrid",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2836/image",
-    "start_time": "2026-12-17T02:00:00+05:45",
+    "away_flag": "https://img.singhs.com.np/team/9906.png",
+    "start_time": "2026-12-17T01:45:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::fiorentina-napoli::2026-12-16T20:00:00.000Z",
+    "league": "Coppa Italia",
+    "home_team": "Napoli",
+    "home_flag": "https://img.singhs.com.np/team/9875.png",
+    "away_team": "Fiorentina",
+    "away_flag": "https://img.singhs.com.np/team/8535.png",
+    "start_time": "2026-12-17T01:45:00+05:45",
     "end_time": "2026-12-17T04:00:00+05:45"
   },
   {
@@ -380,16 +380,6 @@
     "end_time": "2026-12-17T04:00:00+05:45"
   },
   {
-    "id": "football::bournemouth-liverpool::2026-12-16T20:00:00.000Z",
-    "league": "EFL Cup",
-    "home_team": "Liverpool",
-    "home_flag": "https://img.sofascore.com/api/v1/team/44/image",
-    "away_team": "Bournemouth",
-    "away_flag": "https://img.sofascore.com/api/v1/team/60/image",
-    "start_time": "2026-12-17T02:00:00+05:45",
-    "end_time": "2026-12-17T04:00:00+05:45"
-  },
-  {
     "id": "football::chelsea-fc-oud-heverlee-leuven::2026-12-16T20:00:00.000Z",
     "league": "UEFA Women's Champions League",
     "home_team": "Oud-Heverlee Leuven",
@@ -436,16 +426,6 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/5543/image",
     "away_team": "Fútbol Club Barcelona",
     "away_flag": "https://img.sofascore.com/api/v1/team/77889/image",
-    "start_time": "2026-12-17T02:00:00+05:45",
-    "end_time": "2026-12-17T04:00:00+05:45"
-  },
-  {
-    "id": "football::fiorentina-napoli::2026-12-16T20:00:00.000Z",
-    "league": "Coppa Italia",
-    "home_team": "Napoli",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2714/image",
-    "away_team": "Fiorentina",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2693/image",
     "start_time": "2026-12-17T02:00:00+05:45",
     "end_time": "2026-12-17T04:00:00+05:45"
   },
