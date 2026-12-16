@@ -1,205 +1,5 @@
 [
   {
-    "id": "cricket::pak-w-wi-w::2026-12-15T18:00:00.000Z",
-    "league": "Twenty20 International Women",
-    "home_team": "WI-W",
-    "home_flag": "https://img.sofascore.com/api/v1/team/213120/image",
-    "away_team": "PAK-W",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187808/image",
-    "start_time": "2026-12-16T00:00:00+05:45",
-    "end_time": "2026-12-16T04:00:00+05:45"
-  },
-  {
-    "id": "cricket::australia-new-zealand::2026-12-16T00:30:00.000Z",
-    "league": "New Zealand tour of Australia, 2026-27",
-    "home_team": "Australia",
-    "home_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776202/australia.jpg",
-    "away_team": "New Zealand",
-    "away_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776333/new-zealand.jpg",
-    "start_time": "2026-12-16T06:15:00+05:45",
-    "end_time": "2026-12-16T10:15:00+05:45"
-  },
-  {
-    "id": "cricket::ipl-auction-ipl-auction::2026-12-16T04:30:00.000Z",
-    "league": "🏆IPL Auction 2026",
-    "home_team": "IPL Auction",
-    "home_flag": "https://dns-tv.pages.dev/logo/ipl.png",
-    "away_team": "IPL Auction",
-    "away_flag": "https://dns-tv.pages.dev/logo/ipl.png",
-    "start_time": "2026-12-16T10:15:00+05:45",
-    "end_time": "2026-12-16T15:00:00+05:45"
-  },
-  {
-    "id": "cricket::u19-asia-cup-u19-asia-cup::2026-12-16T05:00:00.000Z",
-    "league": "🏆Women’s U19 Asia Cup 2026",
-    "home_team": "U19 Asia Cup",
-    "home_flag": "https://upload.wikimedia.org/wikipedia/en/e/e2/Women%27s_Asia_Cup.png",
-    "away_team": "U19 Asia Cup",
-    "away_flag": "https://upload.wikimedia.org/wikipedia/en/e/e2/Women%27s_Asia_Cup.png",
-    "start_time": "2026-12-16T10:45:00+05:45",
-    "end_time": "2026-12-16T14:45:00+05:45"
-  },
-  {
-    "id": "cricket::adelaide-strikers-sydney-thunder::2026-12-16T08:00:00.000Z",
-    "league": "Big Bash League",
-    "home_team": "Sydney Thunder",
-    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313472.logo.png",
-    "away_team": "Adelaide Strikers",
-    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313465.logo.png",
-    "start_time": "2026-12-16T14:00:00+05:45",
-    "end_time": "2026-12-16T18:00:00+05:45"
-  },
-  {
-    "id": "cricket::ind-w-sa-w::2026-12-16T08:00:00.000Z",
-    "league": "One Day International",
-    "home_team": "SA-W",
-    "home_flag": "https://img.sofascore.com/api/v1/team/213118/image",
-    "away_team": "IND-W",
-    "away_flag": "https://img.sofascore.com/api/v1/team/213119/image",
-    "start_time": "2026-12-16T14:00:00+05:45",
-    "end_time": "2026-12-16T18:00:00+05:45"
-  },
-  {
-    "id": "cricket::india-sri-lanka::2026-12-16T08:30:00.000Z",
-    "league": "Sri Lanka tour of India, 2026",
-    "home_team": "India",
-    "home_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776162/india.jpg",
-    "away_team": "Sri Lanka",
-    "away_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776254/sri-lanka.jpg",
-    "start_time": "2026-12-16T14:15:00+05:45",
-    "end_time": "2026-12-16T18:30:18+05:45"
-  },
-  {
-    "id": "football::buriram-manila-digger::2026-12-16T11:00:00.000Z",
-    "league": "ASEAN Club Championship",
-    "home_team": "Manila Digger",
-    "home_flag": "https://img.sofascore.com/api/v1/team/512469/image",
-    "away_team": "Buriram",
-    "away_flag": "https://img.sofascore.com/api/v1/team/34218/image",
-    "start_time": "2026-12-16T17:00:00+05:45",
-    "end_time": "2026-12-16T19:00:00+05:45"
-  },
-  {
-    "id": "football::cong-an-hcmc-kuching::2026-12-16T11:00:00.000Z",
-    "league": "ASEAN Club Championship",
-    "home_team": "Công An HCMC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/33120/image",
-    "away_team": "Kuching",
-    "away_flag": "https://img.sofascore.com/api/v1/team/338334/image",
-    "start_time": "2026-12-16T17:00:00+05:45",
-    "end_time": "2026-12-16T19:00:00+05:45"
-  },
-  {
-    "id": "football::isl-isl::2026-12-16T11:30:00.000Z",
-    "league": "Indian Super League",
-    "home_team": "ISL",
-    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-    "away_team": "ISL",
-    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-    "start_time": "2026-12-16T17:30:00+05:45",
-    "end_time": "2026-12-16T19:30:00+05:45"
-  },
-  {
-    "id": "football::borneo-ratchaburi::2026-12-16T12:00:00.000Z",
-    "league": "ASEAN Club Championship",
-    "home_team": "Borneo",
-    "home_flag": "https://img.sofascore.com/api/v1/team/189945/image",
-    "away_team": "Ratchaburi",
-    "away_flag": "https://img.sofascore.com/api/v1/team/85743/image",
-    "start_time": "2026-12-16T18:00:00+05:45",
-    "end_time": "2026-12-16T20:00:00+05:45"
-  },
-  {
-    "id": "cricket::abu-dhabi-knight-riders-gulf-giants::2026-12-16T14:30:00.000Z",
-    "league": "ILT20",
-    "home_team": "Gulf Giants",
-    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/411100/411154.png",
-    "away_team": "Abu Dhabi Knight Riders",
-    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/349600/349617.png",
-    "start_time": "2026-12-16T20:15:00+05:45",
-    "end_time": "2026-12-17T00:15:00+05:45"
-  },
-  {
-    "id": "cricket::ilt20-ilt20::2026-12-16T14:30:00.000Z",
-    "league": "International League T20 2026",
-    "home_team": "ILT20",
-    "home_flag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
-    "away_team": "ILT20",
-    "away_flag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
-    "start_time": "2026-12-16T20:30:00+05:45",
-    "end_time": "2026-12-17T00:30:41+05:45"
-  },
-  {
-    "id": "football::al-fateh-al-kholood::2026-12-16T14:30:00.000Z",
-    "league": "Saudi Pro League",
-    "home_team": "Al-Fateh",
-    "home_flag": "https://img.sofascore.com/api/v1/team/56023/image",
-    "away_team": "Al-Kholood",
-    "away_flag": "https://img.sofascore.com/api/v1/team/269199/image",
-    "start_time": "2026-12-16T20:30:00+05:45",
-    "end_time": "2026-12-16T22:30:00+05:45"
-  },
-  {
-    "id": "football::al-shabab-neom::2026-12-16T15:00:00.000Z",
-    "league": "Saudi Pro League",
-    "home_team": "Al-Shabab",
-    "home_flag": "https://img.sofascore.com/api/v1/team/34313/image",
-    "away_team": "Neom",
-    "away_flag": "https://img.sofascore.com/api/v1/team/530631/image",
-    "start_time": "2026-12-16T20:45:00+05:45",
-    "end_time": "2026-12-16T22:45:00+05:45"
-  },
-  {
-    "id": "football::braga-gil-vicente::2026-12-16T15:00:00.000Z",
-    "league": "Taça de Portugal",
-    "home_team": "Gil Vicente",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3010/image",
-    "away_team": "Braga",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2999/image",
-    "start_time": "2026-12-16T21:00:00+05:45",
-    "end_time": "2026-12-16T23:00:00+05:45"
-  },
-  {
-    "id": "football::al-fayha-al-nassr::2026-12-16T16:00:00.000Z",
-    "league": "Saudi Pro League",
-    "home_team": "Al-Fayha",
-    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/582749.png",
-    "away_team": "Al-Nassr",
-    "away_flag": "https://img.singhs.com.np/team/101918.png",
-    "start_time": "2026-12-16T21:45:00+05:45",
-    "end_time": "2026-12-17T00:00:00+05:45"
-  },
-  {
-    "id": "football::mamelodi-paris-saint-germain::2026-12-16T16:00:00.000Z",
-    "league": "FIFA Intercontinental Cup",
-    "home_team": "Paris Saint-Germain",
-    "home_flag": "https://img.singhs.com.np/team/9847.png",
-    "away_team": "Mamelodi",
-    "away_flag": "https://img.singhs.com.np/team/4530.png",
-    "start_time": "2026-12-16T21:45:00+05:45",
-    "end_time": "2026-12-16T23:45:00+05:45"
-  },
-  {
-    "id": "football::mamelodi-sundowns-paris-saint-germain::2026-12-16T16:00:00.000Z",
-    "league": "FIFA Intercontinental Cup",
-    "home_team": "Paris Saint-Germain",
-    "home_flag": "https://img.sofascore.com/api/v1/team/1644/image",
-    "away_team": "Mamelodi Sundowns",
-    "away_flag": "https://img.sofascore.com/api/v1/team/7665/image",
-    "start_time": "2026-12-16T22:00:00+05:45",
-    "end_time": "2026-12-17T00:00:00+05:45"
-  },
-  {
-    "id": "football::psg-sundowns::2026-12-16T16:00:00.000Z",
-    "league": "FIFA Intercontinental Cup",
-    "home_team": "PSG",
-    "home_flag": "https://img.sofascore.com/api/v1/team/1644/image",
-    "away_team": "Sundowns",
-    "away_flag": "https://img.sofascore.com/api/v1/team/7665/image",
-    "start_time": "2026-12-16T22:00:00+05:45",
-    "end_time": "2026-12-17T00:00:00+05:45"
-  },
-  {
     "id": "football::alaves-girona::2026-12-16T18:00:00.000Z",
     "league": "Copa del Rey",
     "home_team": "Girona",
@@ -258,6 +58,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/2824/image",
     "start_time": "2026-12-17T00:00:00+05:45",
     "end_time": "2026-12-17T02:00:00+05:45"
+  },
+  {
+    "id": "football::az-hoek::2026-12-16T19:00:00.000Z",
+    "league": "Eurojackpot KNVB Beker",
+    "home_team": "Hoek",
+    "home_flag": "https://img.sofascore.com/api/v1/team/35040/image",
+    "away_team": "AZ",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2950/image",
+    "start_time": "2026-12-17T01:00:00+05:45",
+    "end_time": "2026-12-17T03:00:00+05:45"
   },
   {
     "id": "football::crystal-palace-sunderland::2026-12-16T19:30:00.000Z",
@@ -620,6 +430,16 @@
     "end_time": "2026-12-17T18:15:00+05:45"
   },
   {
+    "id": "football::isl-isl::2026-12-17T11:30:00.000Z",
+    "league": "Indian Super League",
+    "home_team": "ISL",
+    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+    "away_team": "ISL",
+    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+    "start_time": "2026-12-17T17:30:00+05:45",
+    "end_time": "2026-12-17T19:30:00+05:45"
+  },
+  {
     "id": "cricket::dubai-capitals-mi-emirates::2026-12-17T14:30:00.000Z",
     "league": "International League T20 2026",
     "home_team": "MI Emirates",
@@ -628,5 +448,145 @@
     "away_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c831136/dubai-capitals.jpg",
     "start_time": "2026-12-17T20:15:00+05:45",
     "end_time": "2026-12-18T00:15:00+05:45"
+  },
+  {
+    "id": "cricket::pak-w-wi-w::2026-12-17T18:00:00.000Z",
+    "league": "One Day International Women",
+    "home_team": "WI-W",
+    "home_flag": "https://img.sofascore.com/api/v1/team/213120/image",
+    "away_team": "PAK-W",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187808/image",
+    "start_time": "2026-12-18T00:00:00+05:45",
+    "end_time": "2026-12-18T04:00:00+05:45"
+  },
+  {
+    "id": "cricket::pakistan-women-west-indies-women::2026-12-17T18:00:00.000Z",
+    "league": "Twenty20 International Women",
+    "home_team": "West Indies Women",
+    "home_flag": "https://img.sofascore.com/api/v1/team/213120/image",
+    "away_team": "Pakistan Women",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187808/image",
+    "start_time": "2026-12-18T00:00:23+05:45",
+    "end_time": "2026-12-18T04:00:23+05:45"
+  },
+  {
+    "id": "cricket::ban-w-nz-w::2026-12-17T22:00:00.000Z",
+    "league": "One Day International Women",
+    "home_team": "NZ-W",
+    "home_flag": "https://img.sofascore.com/api/v1/team/213115/image",
+    "away_team": "BAN-W",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187809/image",
+    "start_time": "2026-12-18T04:00:00+05:45",
+    "end_time": "2026-12-18T08:00:00+05:45"
+  },
+  {
+    "id": "cricket::bangladesh-women-new-zealand-women::2026-12-17T22:00:00.000Z",
+    "league": "Twenty20 International Women",
+    "home_team": "New Zealand Women",
+    "home_flag": "https://img.sofascore.com/api/v1/team/213115/image",
+    "away_team": "Bangladesh Women",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187809/image",
+    "start_time": "2026-12-18T04:00:23+05:45",
+    "end_time": "2026-12-18T08:00:23+05:45"
+  },
+  {
+    "id": "american-football::los-angeles-chargers-san-francisco-49ers::2026-12-18T01:30:00.000Z",
+    "league": "NFL",
+    "home_team": "Los Angeles Chargers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4429/image",
+    "away_team": "San Francisco 49ers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4389/image",
+    "start_time": "2026-12-18T07:15:00+05:45",
+    "end_time": "2026-12-18T10:35:00+05:45"
+  },
+  {
+    "id": "cricket::namibia-nepal::2026-12-18T03:00:00.000Z",
+    "league": "ICC Cricket World Cup Qualifier Play-off",
+    "home_team": "Nepal",
+    "home_flag": "https://flagcdn.com/w160/np.png",
+    "away_team": "Namibia",
+    "away_flag": "https://flagcdn.com/w160/na.png",
+    "start_time": "2026-12-18T09:00:00+05:45",
+    "end_time": "2026-12-18T18:00:00+05:45"
+  },
+  {
+    "id": "cricket::uganda-united-arab-emirates::2026-12-18T04:00:00.000Z",
+    "league": "ICC Cricket World Cup Qualifier Play-off",
+    "home_team": "Uganda",
+    "home_flag": "https://flagcdn.com/w160/ug.png",
+    "away_team": "United Arab Emirates",
+    "away_flag": "https://flagcdn.com/w160/ae.png",
+    "start_time": "2026-12-18T10:00:00+05:45",
+    "end_time": "2026-12-18T18:00:00+05:45"
+  },
+  {
+    "id": "cricket::aus-w-sl-w::2026-12-18T04:30:00.000Z",
+    "league": "One Day International Women",
+    "home_team": "SL-W",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187806/image",
+    "away_team": "AUS-W",
+    "away_flag": "https://img.sofascore.com/api/v1/team/213117/image",
+    "start_time": "2026-12-18T10:30:00+05:45",
+    "end_time": "2026-12-18T14:30:00+05:45"
+  },
+  {
+    "id": "cricket::australia-women-sri-lanka-women::2026-12-18T04:30:00.000Z",
+    "league": "One Day International Women",
+    "home_team": "Sri Lanka Women",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187806/image",
+    "away_team": "Australia Women",
+    "away_flag": "https://img.sofascore.com/api/v1/team/213117/image",
+    "start_time": "2026-12-18T10:30:58+05:45",
+    "end_time": "2026-12-18T14:30:58+05:45"
+  },
+  {
+    "id": "cricket::u19-asia-cup-u19-asia-cup::2026-12-18T05:00:00.000Z",
+    "league": "Women's U19 Asia Cup",
+    "home_team": "U19 Asia Cup",
+    "home_flag": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
+    "away_team": "U19 Asia Cup",
+    "away_flag": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
+    "start_time": "2026-12-18T11:00:00+05:45",
+    "end_time": "2026-12-18T15:00:00+05:45"
+  },
+  {
+    "id": "cricket::asia-cup-asia-cup::2026-12-18T05:00:00.000Z",
+    "league": "Women's U19 Asia Cup",
+    "home_team": "Asia Cup",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "away_team": "Asia Cup",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+    "start_time": "2026-12-18T11:00:01+05:45",
+    "end_time": "2026-12-18T15:00:01+05:45"
+  },
+  {
+    "id": "cricket::adelaide-strikers-melbourne-stars::2026-12-18T08:00:00.000Z",
+    "league": "Big Bash League",
+    "home_team": "Melbourne Stars",
+    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313470.logo.png",
+    "away_team": "Adelaide Strikers",
+    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313465.logo.png",
+    "start_time": "2026-12-18T14:00:00+05:45",
+    "end_time": "2026-12-18T18:00:00+05:45"
+  },
+  {
+    "id": "cricket::sta-str::2026-12-18T08:30:00.000Z",
+    "league": "Big Bash League",
+    "home_team": "STA",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187762/image",
+    "away_team": "STR",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187763/image",
+    "start_time": "2026-12-18T14:15:00+05:45",
+    "end_time": "2026-12-18T18:15:00+05:45"
+  },
+  {
+    "id": "unknown::one-friday-fights-one-friday-fights::2026-12-18T12:00:00.000Z",
+    "league": "One Friday Fights",
+    "home_team": "One Friday Fights",
+    "home_flag": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
+    "away_team": "One Friday Fights",
+    "away_flag": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
+    "start_time": "2026-12-18T18:00:00+05:45",
+    "end_time": "2026-12-18T21:00:00+05:45"
   }
 ]
