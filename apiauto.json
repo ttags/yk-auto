@@ -190,33 +190,23 @@
     "end_time": "2026-12-16T23:00:00+05:45"
   },
   {
-    "id": "football::al-fayha-al-nassr::2026-12-16T16:00:00.000Z",
+    "id": "football::al-fayha-al-nassr-fc::2026-12-16T16:00:00.000Z",
     "league": "Saudi Pro League",
     "home_team": "Al-Fayha",
     "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/582749.png",
-    "away_team": "Al-Nassr",
+    "away_team": "Al Nassr FC",
     "away_flag": "https://img.singhs.com.np/team/101918.png",
     "start_time": "2026-12-16T21:45:00+05:45",
     "end_time": "2026-12-17T00:00:00+05:45"
   },
   {
-    "id": "football::mamelodi-paris-saint-germain::2026-12-16T16:00:00.000Z",
+    "id": "football::mamelodi-sundowns-fc-paris-saint-germain::2026-12-16T16:00:00.000Z",
     "league": "FIFA Intercontinental Cup",
     "home_team": "Paris Saint-Germain",
     "home_flag": "https://img.singhs.com.np/team/9847.png",
-    "away_team": "Mamelodi",
+    "away_team": "Mamelodi Sundowns FC",
     "away_flag": "https://img.singhs.com.np/team/4530.png",
     "start_time": "2026-12-16T21:45:00+05:45",
-    "end_time": "2026-12-16T23:45:00+05:45"
-  },
-  {
-    "id": "football::mamelodi-sundowns-paris-saint-germain::2026-12-16T16:00:00.000Z",
-    "league": "FIFA Intercontinental Cup",
-    "home_team": "Paris Saint-Germain",
-    "home_flag": "https://img.sofascore.com/api/v1/team/1644/image",
-    "away_team": "Mamelodi Sundowns",
-    "away_flag": "https://img.sofascore.com/api/v1/team/7665/image",
-    "start_time": "2026-12-16T22:00:00+05:45",
     "end_time": "2026-12-17T00:00:00+05:45"
   },
   {
@@ -293,10 +283,10 @@
     "id": "football::crystal-palace-sunderland::2026-12-16T19:30:00.000Z",
     "league": "EFL Cup",
     "home_team": "Crystal Palace",
-    "home_flag": "https://img.sofascore.com/api/v1/team/7/image",
+    "home_flag": "https://img.singhs.com.np/team/9826.png",
     "away_team": "Sunderland",
-    "away_flag": "https://img.sofascore.com/api/v1/team/41/image",
-    "start_time": "2026-12-17T01:30:00+05:45",
+    "away_flag": "https://img.singhs.com.np/team/8472.png",
+    "start_time": "2026-12-17T01:15:00+05:45",
     "end_time": "2026-12-17T03:30:00+05:45"
   },
   {
