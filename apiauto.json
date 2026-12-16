@@ -110,16 +110,6 @@
     "end_time": "2026-12-16T18:45:00+05:45"
   },
   {
-    "id": "cricket::u19-asia-cup-u19-asia-cup::2026-12-16T09:00:00.000Z",
-    "league": "Women's U19 Asia Cup",
-    "home_team": "U19 Asia Cup",
-    "home_flag": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
-    "away_team": "U19 Asia Cup",
-    "away_flag": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
-    "start_time": "2026-12-16T15:00:00+05:45",
-    "end_time": "2026-12-16T19:00:00+05:45"
-  },
-  {
     "id": "football::buriram-manila-digger::2026-12-16T11:00:00.000Z",
     "league": "ASEAN Club Championship",
     "home_team": "Manila Digger",
