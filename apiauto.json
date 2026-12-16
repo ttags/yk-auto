@@ -60,16 +60,6 @@
     "end_time": "2026-12-16T18:00:00+05:45"
   },
   {
-    "id": "cricket::india-women-south-africa-women::2026-12-16T08:00:00.000Z",
-    "league": "One Day International, Women",
-    "home_team": "South Africa Women",
-    "home_flag": "https://img.sofascore.com/api/v1/team/213118/image",
-    "away_team": "India Women",
-    "away_flag": "https://img.sofascore.com/api/v1/team/213119/image",
-    "start_time": "2026-12-16T14:00:31+05:45",
-    "end_time": "2026-12-16T18:00:31+05:45"
-  },
-  {
     "id": "cricket::india-sri-lanka::2026-12-16T08:30:00.000Z",
     "league": "Sri Lanka tour of India, 2026",
     "home_team": "India",
