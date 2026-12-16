@@ -300,6 +300,36 @@
     "end_time": "2026-12-17T00:30:41+05:45"
   },
   {
+    "id": "football::al-fateh-al-kholood::2026-12-16T14:30:00.000Z",
+    "league": "Saudi Pro League",
+    "home_team": "Al-Fateh",
+    "home_flag": "https://img.sofascore.com/api/v1/team/56023/image",
+    "away_team": "Al-Kholood",
+    "away_flag": "https://img.sofascore.com/api/v1/team/269199/image",
+    "start_time": "2026-12-16T20:30:00+05:45",
+    "end_time": "2026-12-16T22:30:00+05:45"
+  },
+  {
+    "id": "football::al-shabab-neom-sc::2026-12-16T15:00:00.000Z",
+    "league": "Saudi Pro League",
+    "home_team": "Al-Shabab",
+    "home_flag": "https://img.sofascore.com/api/v1/team/34313/image",
+    "away_team": "Neom SC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/530631/image",
+    "start_time": "2026-12-16T20:45:00+05:45",
+    "end_time": "2026-12-16T22:45:00+05:45"
+  },
+  {
+    "id": "football::al-fayha-al-nassr::2026-12-16T16:00:00.000Z",
+    "league": "Saudi Pro League",
+    "home_team": "Al-Fayha",
+    "home_flag": "https://img.sofascore.com/api/v1/team/168094/image",
+    "away_team": "Al-Nassr",
+    "away_flag": "https://img.sofascore.com/api/v1/team/23400/image",
+    "start_time": "2026-12-16T22:00:00+05:45",
+    "end_time": "2026-12-17T00:00:00+05:45"
+  },
+  {
     "id": "football::mamelodi-sundowns-paris-saint-germain::2026-12-16T16:00:00.000Z",
     "league": "FIFA Intercontinental Cup",
     "home_team": "Paris Saint-Germain",
@@ -308,6 +338,196 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/7665/image",
     "start_time": "2026-12-16T22:00:00+05:45",
     "end_time": "2026-12-17T00:00:00+05:45"
+  },
+  {
+    "id": "football::albacete-balompie-cd-castellon::2026-12-16T18:00:00.000Z",
+    "league": "Copa del Rey",
+    "home_team": "CD Castellón",
+    "home_flag": "https://img.sofascore.com/api/v1/team/5067/image",
+    "away_team": "Albacete Balompié",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2848/image",
+    "start_time": "2026-12-17T00:00:00+05:45",
+    "end_time": "2026-12-17T02:00:00+05:45"
+  },
+  {
+    "id": "football::deportivo-alaves-girona-fc::2026-12-16T18:00:00.000Z",
+    "league": "Copa del Rey",
+    "home_team": "Girona FC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/24264/image",
+    "away_team": "Deportivo Alavés",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2885/image",
+    "start_time": "2026-12-17T00:00:00+05:45",
+    "end_time": "2026-12-17T02:00:00+05:45"
+  },
+  {
+    "id": "football::real-sociedad-reus-fc-reddis::2026-12-16T18:00:00.000Z",
+    "league": "Copa del Rey",
+    "home_team": "Reus FC Reddis",
+    "home_flag": "https://img.sofascore.com/api/v1/team/486292/image",
+    "away_team": "Real Sociedad",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2824/image",
+    "start_time": "2026-12-17T00:00:00+05:45",
+    "end_time": "2026-12-17T02:00:00+05:45"
+  },
+  {
+    "id": "football::crystal-palace-sunderland::2026-12-16T19:30:00.000Z",
+    "league": "EFL Cup",
+    "home_team": "Crystal Palace",
+    "home_flag": "https://img.sofascore.com/api/v1/team/7/image",
+    "away_team": "Sunderland",
+    "away_flag": "https://img.sofascore.com/api/v1/team/41/image",
+    "start_time": "2026-12-17T01:30:00+05:45",
+    "end_time": "2026-12-17T03:30:00+05:45"
+  },
+  {
+    "id": "football::arosa-sc-atletico-madrid::2026-12-16T20:00:00.000Z",
+    "league": "Copa del Rey",
+    "home_team": "Arosa SC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/263549/image",
+    "away_team": "Atlético Madrid",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2836/image",
+    "start_time": "2026-12-17T02:00:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::arsenal-inter::2026-12-16T20:00:00.000Z",
+    "league": "UEFA Women's Champions League",
+    "home_team": "Inter",
+    "home_flag": "https://img.sofascore.com/api/v1/team/325685/image",
+    "away_team": "Arsenal",
+    "away_flag": "https://img.sofascore.com/api/v1/team/26243/image",
+    "start_time": "2026-12-17T02:00:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::as-roma-real-madrid::2026-12-16T20:00:00.000Z",
+    "league": "UEFA Women's Champions League",
+    "home_team": "AS Roma",
+    "home_flag": "https://img.sofascore.com/api/v1/team/301414/image",
+    "away_team": "Real Madrid",
+    "away_flag": "https://img.sofascore.com/api/v1/team/305051/image",
+    "start_time": "2026-12-17T02:00:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::benfica-hb-k-ge::2026-12-16T20:00:00.000Z",
+    "league": "UEFA Women's Champions League",
+    "home_team": "HB Køge",
+    "home_flag": "https://img.sofascore.com/api/v1/team/333128/image",
+    "away_team": "Benfica",
+    "away_flag": "https://img.sofascore.com/api/v1/team/297853/image",
+    "start_time": "2026-12-17T02:00:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::bk-hacken-ff-ol-lyonnes::2026-12-16T20:00:00.000Z",
+    "league": "UEFA Women's Champions League",
+    "home_team": "OL Lyonnes",
+    "home_flag": "https://img.sofascore.com/api/v1/team/26245/image",
+    "away_team": "BK Häcken FF",
+    "away_flag": "https://img.sofascore.com/api/v1/team/1889/image",
+    "start_time": "2026-12-17T02:00:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::bournemouth-liverpool-fc::2026-12-16T20:00:00.000Z",
+    "league": "EFL Cup",
+    "home_team": "Liverpool FC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/44/image",
+    "away_team": "Bournemouth",
+    "away_flag": "https://img.sofascore.com/api/v1/team/60/image",
+    "start_time": "2026-12-17T02:00:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::chelsea-fc-oud-heverlee-leuven::2026-12-16T20:00:00.000Z",
+    "league": "UEFA Women's Champions League",
+    "home_team": "Oud-Heverlee Leuven",
+    "home_flag": "https://img.sofascore.com/api/v1/team/178246/image",
+    "away_team": "Chelsea FC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/66768/image",
+    "start_time": "2026-12-17T02:00:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::deportivo-de-a-coruna-mirandes::2026-12-16T20:00:00.000Z",
+    "league": "Copa del Rey",
+    "home_team": "Mirandés",
+    "home_flag": "https://img.sofascore.com/api/v1/team/35092/image",
+    "away_team": "Deportivo de A Coruña",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2832/image",
+    "start_time": "2026-12-17T02:00:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::fc-bayern-munchen-futbol-club-barcelona::2026-12-16T20:00:00.000Z",
+    "league": "UEFA Women's Champions League",
+    "home_team": "FC Bayern München",
+    "home_flag": "https://img.sofascore.com/api/v1/team/5543/image",
+    "away_team": "Fútbol Club Barcelona",
+    "away_flag": "https://img.sofascore.com/api/v1/team/77889/image",
+    "start_time": "2026-12-17T02:00:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::fiorentina-ssc-napoli::2026-12-16T20:00:00.000Z",
+    "league": "Coppa Italia",
+    "home_team": "SSC Napoli",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2714/image",
+    "away_team": "Fiorentina",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2693/image",
+    "start_time": "2026-12-17T02:00:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::fk-austria-wien-manchester-city::2026-12-16T20:00:00.000Z",
+    "league": "UEFA Women's Champions League",
+    "home_team": "Manchester City",
+    "home_flag": "https://img.sofascore.com/api/v1/team/142658/image",
+    "away_team": "FK Austria Wien",
+    "away_flag": "https://img.sofascore.com/api/v1/team/229911/image",
+    "start_time": "2026-12-17T02:00:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::juventus-paris-saint-germain::2026-12-16T20:00:00.000Z",
+    "league": "UEFA Women's Champions League",
+    "home_team": "Paris Saint-Germain",
+    "home_flag": "https://img.sofascore.com/api/v1/team/55505/image",
+    "away_team": "Juventus",
+    "away_flag": "https://img.sofascore.com/api/v1/team/269824/image",
+    "start_time": "2026-12-17T02:00:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::osasuna-rayo-majadahonda::2026-12-16T20:00:00.000Z",
+    "league": "Copa del Rey",
+    "home_team": "Rayo Majadahonda",
+    "home_flag": "https://img.sofascore.com/api/v1/team/202074/image",
+    "away_team": "Osasuna",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2820/image",
+    "start_time": "2026-12-17T02:00:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::paris-fc-servette-fc-chenois-feminin::2026-12-16T20:00:00.000Z",
+    "league": "UEFA Women's Champions League",
+    "home_team": "Servette FC Chênois Féminin",
+    "home_flag": "https://img.sofascore.com/api/v1/team/305811/image",
+    "away_team": "Paris FC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/264964/image",
+    "start_time": "2026-12-17T02:00:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
+  },
+  {
+    "id": "football::ue-sant-andreu-valencia::2026-12-16T20:00:00.000Z",
+    "league": "Copa del Rey",
+    "home_team": "UE Sant Andreu",
+    "home_flag": "https://img.sofascore.com/api/v1/team/24363/image",
+    "away_team": "Valencia",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2828/image",
+    "start_time": "2026-12-17T02:00:00+05:45",
+    "end_time": "2026-12-17T04:00:00+05:45"
   },
   {
     "id": "unknown::s-garcia-y-rodriguez::2026-12-16T21:00:00.000Z",
