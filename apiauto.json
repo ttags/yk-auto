@@ -60,6 +60,16 @@
     "end_time": "2026-12-16T12:30:00+05:45"
   },
   {
+    "id": "cricket::ipl-auction-2027-ipl-auction-2027::2026-12-16T05:00:00.000Z",
+    "league": "IPL Auction 2027",
+    "home_team": "IPL Auction 2027",
+    "home_flag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
+    "away_team": "IPL Auction 2027",
+    "away_flag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
+    "start_time": "2026-12-16T11:00:00+05:45",
+    "end_time": "2026-12-16T15:00:12+05:45"
+  },
+  {
     "id": "cricket::u19-asia-cup-u19-asia-cup::2026-12-16T05:00:00.000Z",
     "league": "Women's U19 Asia Cup",
     "home_team": "U19 Asia Cup",
@@ -70,16 +80,6 @@
     "end_time": "2026-12-16T15:00:00+05:45"
   },
   {
-    "id": "cricket::ipl-auction-ipl-auction::2026-12-16T05:00:00.000Z",
-    "league": "IPL Auction 2027",
-    "home_team": "IPL Auction",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
-    "away_team": "IPL Auction",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
-    "start_time": "2026-12-16T11:00:12+05:45",
-    "end_time": "2026-12-16T15:00:12+05:45"
-  },
-  {
     "id": "cricket::asia-cup-asia-cup::2026-12-16T05:00:00.000Z",
     "league": "Women's U19 Asia Cup",
     "home_team": "Asia Cup",
@@ -88,16 +88,6 @@
     "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
     "start_time": "2026-12-16T11:00:39+05:45",
     "end_time": "2026-12-16T15:00:39+05:45"
-  },
-  {
-    "id": "cricket::ipl-auction-2027-ipl-auction-2027::2026-12-16T07:00:00.000Z",
-    "league": "IPL Auction 2027",
-    "home_team": "IPL Auction 2027",
-    "home_flag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
-    "away_team": "IPL Auction 2027",
-    "away_flag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
-    "start_time": "2026-12-16T13:00:00+05:45",
-    "end_time": "2026-12-16T17:00:00+05:45"
   },
   {
     "id": "cricket::adelaide-strikers-sydney-thunder::2026-12-16T08:00:00.000Z",
