@@ -70,26 +70,6 @@
     "end_time": "2026-12-16T18:30:18+05:45"
   },
   {
-    "id": "cricket::str-thu::2026-12-16T08:30:00.000Z",
-    "league": "Big Bash League",
-    "home_team": "THU",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187758/image",
-    "away_team": "STR",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187763/image",
-    "start_time": "2026-12-16T14:15:00+05:45",
-    "end_time": "2026-12-16T18:15:00+05:45"
-  },
-  {
-    "id": "cricket::ind-sl::2026-12-16T08:30:00.000Z",
-    "league": "One Day International",
-    "home_team": "IND",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187765/image",
-    "away_team": "SL",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187756/image",
-    "start_time": "2026-12-16T14:30:00+05:45",
-    "end_time": "2026-12-16T18:30:00+05:45"
-  },
-  {
     "id": "football::buriram-manila-digger::2026-12-16T11:00:00.000Z",
     "league": "ASEAN Club Championship",
     "home_team": "Manila Digger",
@@ -560,6 +540,16 @@
     "end_time": "2026-12-17T09:00:00+05:45"
   },
   {
+    "id": "cricket::australia-new-zealand::2026-12-17T00:30:00.000Z",
+    "league": "🏆Test Series",
+    "home_team": "Australia",
+    "home_flag": "https://aimages.willow.tv/teamLogos/australia.png",
+    "away_team": "New Zealand",
+    "away_flag": "https://aimages.willow.tv/teamLogos/newzealand.png",
+    "start_time": "2026-12-17T06:15:00+05:45",
+    "end_time": "2026-12-17T10:30:53+05:45"
+  },
+  {
     "id": "cricket::aus-nz::2026-12-17T00:30:00.000Z",
     "league": "Trans-Tasman Trophy",
     "home_team": "AUS",
@@ -570,43 +560,23 @@
     "end_time": "2026-12-17T10:30:00+05:45"
   },
   {
-    "id": "cricket::australia-new-zealand::2026-12-17T00:30:00.000Z",
-    "league": "Trans-Tasman Trophy",
-    "home_team": "Australia",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187746/image",
-    "away_team": "New Zealand",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
-    "start_time": "2026-12-17T06:30:53+05:45",
-    "end_time": "2026-12-17T10:30:53+05:45"
-  },
-  {
-    "id": "cricket::australia-new-zealand::2026-12-17T02:00:00.000Z",
-    "league": "🏆Test Series",
-    "home_team": "Australia",
-    "home_flag": "https://aimages.willow.tv/teamLogos/australia.png",
-    "away_team": "New Zealand",
-    "away_flag": "https://aimages.willow.tv/teamLogos/newzealand.png",
-    "start_time": "2026-12-17T08:05:00+05:45",
-    "end_time": "2026-12-17T12:05:00+05:45"
-  },
-  {
-    "id": "cricket::canada-jersey::2026-12-17T04:00:00.000Z",
+    "id": "cricket::canada-jersey::2026-12-17T03:00:00.000Z",
     "league": "ICC Cricket World Cup Qualifier Play-off",
     "home_team": "Jersey",
     "home_flag": "https://flagcdn.com/w160/je.png",
     "away_team": "Canada",
     "away_flag": "https://flagcdn.com/w160/ca.png",
-    "start_time": "2026-12-17T10:00:00+05:45",
+    "start_time": "2026-12-17T09:00:00+05:45",
     "end_time": "2026-12-17T18:00:00+05:45"
   },
   {
-    "id": "cricket::italy-kuwait::2026-12-17T04:00:00.000Z",
+    "id": "cricket::italy-kuwait::2026-12-17T03:00:00.000Z",
     "league": "ICC Cricket World Cup Qualifier Play-off",
     "home_team": "Italy",
     "home_flag": "https://flagcdn.com/w160/it.png",
     "away_team": "Kuwait",
     "away_flag": "https://flagcdn.com/w160/kw.png",
-    "start_time": "2026-12-17T10:00:00+05:45",
+    "start_time": "2026-12-17T09:00:00+05:45",
     "end_time": "2026-12-17T18:00:00+05:45"
   },
   {
@@ -638,6 +608,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/187757/image",
     "start_time": "2026-12-17T14:00:00+05:45",
     "end_time": "2026-12-17T18:00:00+05:45"
+  },
+  {
+    "id": "cricket::hea-hur::2026-12-17T08:30:00.000Z",
+    "league": "Big Bash League",
+    "home_team": "HUR",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187759/image",
+    "away_team": "HEA",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187736/image",
+    "start_time": "2026-12-17T14:15:00+05:45",
+    "end_time": "2026-12-17T18:15:00+05:45"
   },
   {
     "id": "cricket::dubai-capitals-mi-emirates::2026-12-17T14:30:00.000Z",
