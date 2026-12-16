@@ -30,36 +30,6 @@
     "end_time": "2026-12-16T03:45:00+05:45"
   },
   {
-    "id": "unknown::wwe-nxt-wwe-nxt::2026-12-16T00:00:00.000Z",
-    "league": "WWE NXT",
-    "home_team": "WWE NXT",
-    "home_flag": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
-    "away_team": "WWE NXT",
-    "away_flag": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
-    "start_time": "2026-12-16T06:00:00+05:45",
-    "end_time": "2026-12-16T09:00:00+05:45"
-  },
-  {
-    "id": "american-football::buffalo-north-texas::2026-12-16T02:00:00.000Z",
-    "league": "NCAA Division FBS",
-    "home_team": "North Texas",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4302/image",
-    "away_team": "Buffalo",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4376/image",
-    "start_time": "2026-12-16T08:00:00+05:45",
-    "end_time": "2026-12-16T11:20:00+05:45"
-  },
-  {
-    "id": "basketball::nuggets-trail-blazers::2026-12-16T04:00:00.000Z",
-    "league": "NBA",
-    "home_team": "Trail Blazers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3414/image",
-    "away_team": "Nuggets",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3417/image",
-    "start_time": "2026-12-16T10:00:00+05:45",
-    "end_time": "2026-12-16T12:30:00+05:45"
-  },
-  {
     "id": "cricket::ipl-auction-ipl-auction::2026-12-16T04:30:00.000Z",
     "league": "🏆IPL Auction 2026",
     "home_team": "IPL Auction",
