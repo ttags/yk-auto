@@ -1,145 +1,5 @@
 [
   {
-    "id": "football::the-golazo-show-the-golazo-show::2026-12-16T20:00:00.000Z",
-    "league": "UCL Golazo Show",
-    "home_team": "The Golazo Show",
-    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-    "away_team": "The Golazo Show",
-    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-    "start_time": "2026-12-17T02:00:00+05:45",
-    "end_time": "2026-12-17T04:00:00+05:45"
-  },
-  {
-    "id": "cricket::australia-new-zealand::2026-12-17T00:30:00.000Z",
-    "league": "New Zealand tour of Australia, 2026-27",
-    "home_team": "Australia",
-    "home_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776202/australia.jpg",
-    "away_team": "New Zealand",
-    "away_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776333/new-zealand.jpg",
-    "start_time": "2026-12-17T06:15:00+05:45",
-    "end_time": "2026-12-17T10:15:00+05:45"
-  },
-  {
-    "id": "cricket::aus-nz::2026-12-17T00:30:00.000Z",
-    "league": "Trans-Tasman Trophy",
-    "home_team": "AUS",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187746/image",
-    "away_team": "NZ",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
-    "start_time": "2026-12-17T06:30:00+05:45",
-    "end_time": "2026-12-17T10:30:00+05:45"
-  },
-  {
-    "id": "basketball::lakers-timberwolves::2026-12-17T02:30:00.000Z",
-    "league": "NBA",
-    "home_team": "Timberwolves",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3426/image",
-    "away_team": "Lakers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3427/image",
-    "start_time": "2026-12-17T08:30:00+05:45",
-    "end_time": "2026-12-17T11:00:00+05:45"
-  },
-  {
-    "id": "cricket::canada-jersey::2026-12-17T03:00:00.000Z",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "home_team": "Jersey",
-    "home_flag": "https://flagcdn.com/w160/je.png",
-    "away_team": "Canada",
-    "away_flag": "https://flagcdn.com/w160/ca.png",
-    "start_time": "2026-12-17T09:00:00+05:45",
-    "end_time": "2026-12-17T18:00:00+05:45"
-  },
-  {
-    "id": "cricket::italy-kuwait::2026-12-17T03:00:00.000Z",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "home_team": "Italy",
-    "home_flag": "https://flagcdn.com/w160/it.png",
-    "away_team": "Kuwait",
-    "away_flag": "https://flagcdn.com/w160/kw.png",
-    "start_time": "2026-12-17T09:00:00+05:45",
-    "end_time": "2026-12-17T18:00:00+05:45"
-  },
-  {
-    "id": "cricket::england-south-africa::2026-12-17T08:00:00.000Z",
-    "league": "England tour of South Africa, 2026-27",
-    "home_team": "South Africa",
-    "home_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776287/south-africa.jpg",
-    "away_team": "England",
-    "away_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776237/england.jpg",
-    "start_time": "2026-12-17T13:45:00+05:45",
-    "end_time": "2026-12-17T17:45:00+05:45"
-  },
-  {
-    "id": "cricket::brisbane-heat-hobart-hurricanes::2026-12-17T08:00:00.000Z",
-    "league": "Big Bash League",
-    "home_team": "Hobart Hurricanes",
-    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313467.logo.png",
-    "away_team": "Brisbane Heat",
-    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313466.logo.png",
-    "start_time": "2026-12-17T14:00:00+05:45",
-    "end_time": "2026-12-17T18:00:00+05:45"
-  },
-  {
-    "id": "cricket::eng-sa::2026-12-17T08:00:00.000Z",
-    "league": "Basil D'Oliveira Trophy",
-    "home_team": "SA",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187747/image",
-    "away_team": "ENG",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187757/image",
-    "start_time": "2026-12-17T14:00:00+05:45",
-    "end_time": "2026-12-17T18:00:00+05:45"
-  },
-  {
-    "id": "cricket::hea-hur::2026-12-17T08:30:00.000Z",
-    "league": "Big Bash League",
-    "home_team": "HUR",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187759/image",
-    "away_team": "HEA",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187736/image",
-    "start_time": "2026-12-17T14:15:00+05:45",
-    "end_time": "2026-12-17T18:15:00+05:45"
-  },
-  {
-    "id": "football::isl-isl::2026-12-17T11:30:00.000Z",
-    "league": "Indian Super League",
-    "home_team": "ISL",
-    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-    "away_team": "ISL",
-    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-    "start_time": "2026-12-17T17:30:00+05:45",
-    "end_time": "2026-12-17T19:30:00+05:45"
-  },
-  {
-    "id": "cricket::ilt20-ilt20::2026-12-17T14:30:00.000Z",
-    "league": "International League T20 2026",
-    "home_team": "ILT20",
-    "home_flag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
-    "away_team": "ILT20",
-    "away_flag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
-    "start_time": "2026-12-17T20:30:00+05:45",
-    "end_time": "2026-12-18T00:30:45+05:45"
-  },
-  {
-    "id": "football::al-ittihad-al-riyadh::2026-12-17T15:00:00.000Z",
-    "league": "Saudi Pro League",
-    "home_team": "Al-Riyadh",
-    "home_flag": "https://img.sofascore.com/api/v1/team/168088/image",
-    "away_team": "Al-Ittihad",
-    "away_flag": "https://img.sofascore.com/api/v1/team/34315/image",
-    "start_time": "2026-12-17T20:45:00+05:45",
-    "end_time": "2026-12-17T22:45:00+05:45"
-  },
-  {
-    "id": "football::abha-al-hilal::2026-12-17T16:00:00.000Z",
-    "league": "Saudi Pro League",
-    "home_team": "Al-Hilal",
-    "home_flag": "https://img.sofascore.com/api/v1/team/21895/image",
-    "away_team": "Abha",
-    "away_flag": "https://img.sofascore.com/api/v1/team/168090/image",
-    "start_time": "2026-12-17T22:00:00+05:45",
-    "end_time": "2026-12-18T00:00:00+05:45"
-  },
-  {
     "id": "cricket::pak-w-wi-w::2026-12-17T18:00:00.000Z",
     "league": "One Day International Women",
     "home_team": "WI-W",
@@ -768,5 +628,75 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/853574/image",
     "start_time": "2026-12-18T19:00:00+05:45",
     "end_time": "2026-12-18T21:00:00+05:45"
+  },
+  {
+    "id": "unknown::smackdown-smackdown::2026-12-19T00:00:00.000Z",
+    "league": "Friday Night SmackDown",
+    "home_team": "SmackDown",
+    "home_flag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+    "away_team": "SmackDown",
+    "away_flag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+    "start_time": "2026-12-19T06:00:00+05:45",
+    "end_time": "2026-12-19T09:00:00+05:45"
+  },
+  {
+    "id": "cricket::sydney-sixers-sydney-thunder::2026-12-19T08:00:00.000Z",
+    "league": "Big Bash League",
+    "home_team": "Sydney Thunder",
+    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313472.logo.png",
+    "away_team": "Sydney Sixers",
+    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313471.logo.png",
+    "start_time": "2026-12-19T14:00:00+05:45",
+    "end_time": "2026-12-19T18:00:00+05:45"
+  },
+  {
+    "id": "cricket::india-sri-lanka::2026-12-19T08:30:00.000Z",
+    "league": "🏆ODI Series",
+    "home_team": "India",
+    "home_flag": "https://aimages.willow.tv/teamLogos/india.png",
+    "away_team": "Sri Lanka",
+    "away_flag": "https://aimages.willow.tv/teamLogos/srilanka.png",
+    "start_time": "2026-12-19T14:15:00+05:45",
+    "end_time": "2026-12-19T18:30:30+05:45"
+  },
+  {
+    "id": "cricket::six-thu::2026-12-19T08:30:00.000Z",
+    "league": "Big Bash League",
+    "home_team": "THU",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187758/image",
+    "away_team": "SIX",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187764/image",
+    "start_time": "2026-12-19T14:15:00+05:45",
+    "end_time": "2026-12-19T18:15:00+05:45"
+  },
+  {
+    "id": "cricket::ind-sl::2026-12-19T08:30:00.000Z",
+    "league": "One Day International",
+    "home_team": "IND",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187765/image",
+    "away_team": "SL",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187756/image",
+    "start_time": "2026-12-19T14:30:00+05:45",
+    "end_time": "2026-12-19T18:30:00+05:45"
+  },
+  {
+    "id": "cricket::ind-w-sa-w::2026-12-19T12:00:00.000Z",
+    "league": "One Day International",
+    "home_team": "SA-W",
+    "home_flag": "https://img.sofascore.com/api/v1/team/213118/image",
+    "away_team": "IND-W",
+    "away_flag": "https://img.sofascore.com/api/v1/team/213119/image",
+    "start_time": "2026-12-19T18:00:00+05:45",
+    "end_time": "2026-12-19T22:00:00+05:45"
+  },
+  {
+    "id": "cricket::india-women-south-africa-women::2026-12-19T12:00:00.000Z",
+    "league": "One Day International, Women",
+    "home_team": "South Africa Women",
+    "home_flag": "https://img.sofascore.com/api/v1/team/213118/image",
+    "away_team": "India Women",
+    "away_flag": "https://img.sofascore.com/api/v1/team/213119/image",
+    "start_time": "2026-12-19T18:00:29+05:45",
+    "end_time": "2026-12-19T22:00:29+05:45"
   }
 ]
