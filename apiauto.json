@@ -50,42 +50,12 @@
     "end_time": "2026-12-18T04:00:00+05:45"
   },
   {
-    "id": "football::afc-ajax-getafe::2026-12-17T20:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "AFC Ajax",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2953/image",
-    "away_team": "Getafe",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2859/image",
-    "start_time": "2026-12-18T02:00:00+05:45",
-    "end_time": "2026-12-18T04:00:00+05:45"
-  },
-  {
-    "id": "football::agf-inter-club-d-escaldes::2026-12-17T20:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "Inter Club d'Escaldes",
-    "home_flag": "https://img.sofascore.com/api/v1/team/37946/image",
-    "away_team": "AGF",
-    "away_flag": "https://img.sofascore.com/api/v1/team/1291/image",
-    "start_time": "2026-12-18T02:00:00+05:45",
-    "end_time": "2026-12-18T04:00:00+05:45"
-  },
-  {
     "id": "football::agf-inter::2026-12-17T20:00:00.000Z",
     "league": "UEFA Conference League",
     "home_team": "Inter",
     "home_flag": "https://img.sofascore.com/api/v1/team/37946/image",
     "away_team": "AGF",
     "away_flag": "https://img.sofascore.com/api/v1/team/1291/image",
-    "start_time": "2026-12-18T02:00:00+05:45",
-    "end_time": "2026-12-18T04:00:00+05:45"
-  },
-  {
-    "id": "football::as-monaco-lincoln-red-imps::2026-12-17T20:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "AS Monaco",
-    "home_flag": "https://img.sofascore.com/api/v1/team/1653/image",
-    "away_team": "Lincoln Red Imps",
-    "away_flag": "https://img.sofascore.com/api/v1/team/126304/image",
     "start_time": "2026-12-18T02:00:00+05:45",
     "end_time": "2026-12-18T04:00:00+05:45"
   },
@@ -140,16 +110,6 @@
     "end_time": "2026-12-18T04:00:00+05:45"
   },
   {
-    "id": "football::brighton-hove-albion-panathinaikos-fc::2026-12-17T20:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "Panathinaikos FC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3248/image",
-    "away_team": "Brighton & Hove Albion",
-    "away_flag": "https://img.sofascore.com/api/v1/team/30/image",
-    "start_time": "2026-12-18T02:00:00+05:45",
-    "end_time": "2026-12-18T04:00:00+05:45"
-  },
-  {
     "id": "football::brighton-panathinaikos::2026-12-17T20:00:00.000Z",
     "league": "UEFA Conference League",
     "home_team": "Panathinaikos",
@@ -180,92 +140,12 @@
     "end_time": "2026-12-18T04:00:00+05:45"
   },
   {
-    "id": "football::cska-sofia-fc-thun::2026-12-17T20:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "CSKA Sofia",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3275/image",
-    "away_team": "FC Thun",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2454/image",
-    "start_time": "2026-12-18T02:00:00+05:45",
-    "end_time": "2026-12-18T04:00:00+05:45"
-  },
-  {
     "id": "football::cska-sofia-thun::2026-12-17T20:00:00.000Z",
     "league": "UEFA Conference League",
     "home_team": "CSKA Sofia",
     "home_flag": "https://img.sofascore.com/api/v1/team/3275/image",
     "away_team": "Thun",
     "away_flag": "https://img.sofascore.com/api/v1/team/2454/image",
-    "start_time": "2026-12-18T02:00:00+05:45",
-    "end_time": "2026-12-18T04:00:00+05:45"
-  },
-  {
-    "id": "football::fc-iberia-1999-fk-jablonec::2026-12-17T20:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "FK Jablonec",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2205/image",
-    "away_team": "FC Iberia 1999",
-    "away_flag": "https://img.sofascore.com/api/v1/team/116312/image",
-    "start_time": "2026-12-18T02:00:00+05:45",
-    "end_time": "2026-12-18T04:00:00+05:45"
-  },
-  {
-    "id": "football::fc-k-benhavn-universitatea-craiova::2026-12-17T20:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "Universitatea Craiova",
-    "home_flag": "https://img.sofascore.com/api/v1/team/116223/image",
-    "away_team": "FC København",
-    "away_flag": "https://img.sofascore.com/api/v1/team/1284/image",
-    "start_time": "2026-12-18T02:00:00+05:45",
-    "end_time": "2026-12-18T04:00:00+05:45"
-  },
-  {
-    "id": "football::fc-kairat-almaty-fc-twente::2026-12-17T20:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "FC Twente",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2955/image",
-    "away_team": "FC Kairat Almaty",
-    "away_flag": "https://img.sofascore.com/api/v1/team/5172/image",
-    "start_time": "2026-12-18T02:00:00+05:45",
-    "end_time": "2026-12-18T04:00:00+05:45"
-  },
-  {
-    "id": "football::fc-midtjylland-hnk-hajduk-split::2026-12-17T20:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "FC Midtjylland",
-    "home_flag": "https://img.sofascore.com/api/v1/team/1289/image",
-    "away_team": "HNK Hajduk Split",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2036/image",
-    "start_time": "2026-12-18T02:00:00+05:45",
-    "end_time": "2026-12-18T04:00:00+05:45"
-  },
-  {
-    "id": "football::fc-nordsj-lland-kuopion-palloseura::2026-12-17T20:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "FC Nordsjælland",
-    "home_flag": "https://img.sofascore.com/api/v1/team/1292/image",
-    "away_team": "Kuopion Palloseura",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2244/image",
-    "start_time": "2026-12-18T02:00:00+05:45",
-    "end_time": "2026-12-18T04:00:00+05:45"
-  },
-  {
-    "id": "football::fk-borac-banja-luka-riga-fc::2026-12-17T20:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "FK Borac Banja Luka",
-    "home_flag": "https://img.sofascore.com/api/v1/team/5235/image",
-    "away_team": "Riga FC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/162368/image",
-    "start_time": "2026-12-18T02:00:00+05:45",
-    "end_time": "2026-12-18T04:00:00+05:45"
-  },
-  {
-    "id": "football::fk-kauno-zalgiris-sc-freiburg::2026-12-17T20:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "FK Kauno Žalgiris",
-    "home_flag": "https://img.sofascore.com/api/v1/team/80741/image",
-    "away_team": "SC Freiburg",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2538/image",
     "start_time": "2026-12-18T02:00:00+05:45",
     "end_time": "2026-12-18T04:00:00+05:45"
   },
@@ -286,16 +166,6 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/1289/image",
     "away_team": "Hajduk",
     "away_flag": "https://img.sofascore.com/api/v1/team/2036/image",
-    "start_time": "2026-12-18T02:00:00+05:45",
-    "end_time": "2026-12-18T04:00:00+05:45"
-  },
-  {
-    "id": "football::heart-of-midlothian-pafos-fc::2026-12-17T20:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "Pafos FC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/171626/image",
-    "away_team": "Heart of Midlothian",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2353/image",
     "start_time": "2026-12-18T02:00:00+05:45",
     "end_time": "2026-12-18T04:00:00+05:45"
   },
@@ -330,32 +200,12 @@
     "end_time": "2026-12-18T04:00:00+05:45"
   },
   {
-    "id": "football::kaa-gent-sk-brann::2026-12-17T20:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "KAA Gent",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2903/image",
-    "away_team": "SK Brann",
-    "away_flag": "https://img.sofascore.com/api/v1/team/1159/image",
-    "start_time": "2026-12-18T02:00:00+05:45",
-    "end_time": "2026-12-18T04:00:00+05:45"
-  },
-  {
     "id": "football::kairat-twente::2026-12-17T20:00:00.000Z",
     "league": "UEFA Conference League",
     "home_team": "Twente",
     "home_flag": "https://img.sofascore.com/api/v1/team/2955/image",
     "away_team": "Kairat",
     "away_flag": "https://img.sofascore.com/api/v1/team/5172/image",
-    "start_time": "2026-12-18T02:00:00+05:45",
-    "end_time": "2026-12-18T04:00:00+05:45"
-  },
-  {
-    "id": "football::kf-egnatia-sporting-braga::2026-12-17T20:00:00.000Z",
-    "league": "UEFA Conference League",
-    "home_team": "Sporting Braga",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2999/image",
-    "away_team": "KF Egnatia",
-    "away_flag": "https://img.sofascore.com/api/v1/team/264619/image",
     "start_time": "2026-12-18T02:00:00+05:45",
     "end_time": "2026-12-18T04:00:00+05:45"
   },
