@@ -10,46 +10,6 @@
     "end_time": "2026-12-18T04:00:00+05:45"
   },
   {
-    "id": "football::ajax-getafe::2026-12-17T20:00:00.000Z",
-    "league": "Conference League",
-    "home_team": "Ajax",
-    "home_flag": "https://img.singhs.com.np/team/8593.png",
-    "away_team": "Getafe",
-    "away_flag": "https://img.singhs.com.np/team/8305.png",
-    "start_time": "2026-12-18T01:45:00+05:45",
-    "end_time": "2026-12-18T03:45:00+05:45"
-  },
-  {
-    "id": "football::everton-fleetwood-town::2026-12-17T20:00:00.000Z",
-    "league": "EFL Cup",
-    "home_team": "Fleetwood Town",
-    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/45723.png",
-    "away_team": "Everton",
-    "away_flag": "https://img.singhs.com.np/team/8668.png",
-    "start_time": "2026-12-18T01:45:00+05:45",
-    "end_time": "2026-12-18T03:45:00+05:45"
-  },
-  {
-    "id": "football::real-avila-real-madrid::2026-12-17T20:00:00.000Z",
-    "league": "Copa del Rey",
-    "home_team": "Real Ávila",
-    "home_flag": "https://img.singhs.com.np/team/189689.png",
-    "away_team": "Real Madrid",
-    "away_flag": "https://img.singhs.com.np/team/8633.png",
-    "start_time": "2026-12-18T01:45:00+05:45",
-    "end_time": "2026-12-18T03:45:00+05:45"
-  },
-  {
-    "id": "football::benfica-tondela::2026-12-17T20:30:00.000Z",
-    "league": "Taca de Portugal",
-    "home_team": "Benfica",
-    "home_flag": "https://img.singhs.com.np/team/9772.png",
-    "away_team": "Tondela",
-    "away_flag": "https://img.singhs.com.np/team/188163.png",
-    "start_time": "2026-12-18T02:30:00+05:45",
-    "end_time": "2026-12-18T04:30:00+05:45"
-  },
-  {
     "id": "cricket::ban-w-nz-w::2026-12-17T22:00:00.000Z",
     "league": "One Day International Women",
     "home_team": "NZ-W",
@@ -290,6 +250,16 @@
     "end_time": "2026-12-19T03:00:00+05:45"
   },
   {
+    "id": "football::bayern-munchen-werder-bremen::2026-12-18T19:30:00.000Z",
+    "league": "Bundesliga",
+    "home_team": "Bayern München",
+    "home_flag": "https://img.singhs.com.np/team/9823.png",
+    "away_team": "Werder Bremen",
+    "away_flag": "https://img.singhs.com.np/team/8697.png",
+    "start_time": "2026-12-19T01:15:00+05:45",
+    "end_time": "2026-12-19T03:15:00+05:45"
+  },
+  {
     "id": "football::fc-bayern-munchen-sv-werder-bremen::2026-12-18T19:30:00.000Z",
     "league": "Bundesliga",
     "home_team": "FC Bayern München",
@@ -300,22 +270,22 @@
     "end_time": "2026-12-19T03:30:00+05:45"
   },
   {
+    "id": "football::inter-milan-lecce::2026-12-18T19:30:00.000Z",
+    "league": "Serie A",
+    "home_team": "Lecce",
+    "home_flag": "https://img.singhs.com.np/team/9888.png",
+    "away_team": "Inter Milan",
+    "away_flag": "https://img.singhs.com.np/team/8636.png",
+    "start_time": "2026-12-19T01:30:00+05:45",
+    "end_time": "2026-12-19T03:45:00+05:45"
+  },
+  {
     "id": "football::fc-versailles-78-nantes::2026-12-18T20:00:00.000Z",
     "league": "Coupe de France",
     "home_team": "FC Versailles 78",
     "home_flag": "https://img.sofascore.com/api/v1/team/39126/image",
     "away_team": "Nantes",
     "away_flag": "https://img.sofascore.com/api/v1/team/1647/image",
-    "start_time": "2026-12-19T01:45:00+05:45",
-    "end_time": "2026-12-19T03:45:00+05:45"
-  },
-  {
-    "id": "football::inter-lecce::2026-12-18T20:00:00.000Z",
-    "league": "Serie A",
-    "home_team": "Lecce",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2689/image",
-    "away_team": "Inter",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2697/image",
     "start_time": "2026-12-19T01:45:00+05:45",
     "end_time": "2026-12-19T03:45:00+05:45"
   },
@@ -438,5 +408,15 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/213119/image",
     "start_time": "2026-12-19T18:00:29+05:45",
     "end_time": "2026-12-19T22:00:29+05:45"
+  },
+  {
+    "id": "football::brentford-newcastle-united::2026-12-19T12:30:00.000Z",
+    "league": "Premier League",
+    "home_team": "Brentford",
+    "home_flag": "https://img.singhs.com.np/team/9937.png",
+    "away_team": "Newcastle United",
+    "away_flag": "https://img.singhs.com.np/team/10261.png",
+    "start_time": "2026-12-19T18:15:00+05:45",
+    "end_time": "2026-12-19T20:15:00+05:45"
   }
 ]
