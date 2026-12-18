@@ -120,16 +120,6 @@
     "end_time": "2026-12-18T19:00:00+05:45"
   },
   {
-    "id": "cricket::asia-cup-asia-cup::2026-12-18T09:00:00.000Z",
-    "league": "Women's U19 Asia Cup",
-    "home_team": "Asia Cup",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-    "away_team": "Asia Cup",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-    "start_time": "2026-12-18T15:00:07+05:45",
-    "end_time": "2026-12-18T19:00:07+05:45"
-  },
-  {
     "id": "unknown::one-friday-fights-one-friday-fights::2026-12-18T12:00:00.000Z",
     "league": "One Friday Fights",
     "home_team": "One Friday Fights",
