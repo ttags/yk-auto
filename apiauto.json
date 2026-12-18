@@ -120,16 +120,6 @@
     "end_time": "2026-12-19T01:00:00+05:45"
   },
   {
-    "id": "football::cannes-nimes::2026-12-18T17:00:00.000Z",
-    "league": "Coupe de France",
-    "home_team": "Nîmes",
-    "home_flag": "https://img.sofascore.com/api/v1/team/1663/image",
-    "away_team": "Cannes",
-    "away_flag": "https://img.sofascore.com/api/v1/team/1755/image",
-    "start_time": "2026-12-18T23:00:00+05:45",
-    "end_time": "2026-12-19T01:00:00+05:45"
-  },
-  {
     "id": "football::fenerbahce-kas-mpasa::2026-12-18T17:00:00.000Z",
     "league": "Trendyol Süper Lig",
     "home_team": "Kasımpaşa",
