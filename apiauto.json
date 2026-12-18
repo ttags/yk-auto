@@ -480,6 +480,146 @@
     "end_time": "2026-12-19T00:30:26+05:45"
   },
   {
+    "id": "football::al-faisaly-al-taawoun::2026-12-18T15:00:00.000Z",
+    "league": "Saudi Pro League",
+    "home_team": "Al-Taawoun",
+    "home_flag": "https://img.sofascore.com/api/v1/team/56021/image",
+    "away_team": "Al Faisaly",
+    "away_flag": "https://img.sofascore.com/api/v1/team/56035/image",
+    "start_time": "2026-12-18T20:45:00+05:45",
+    "end_time": "2026-12-18T22:45:00+05:45"
+  },
+  {
+    "id": "football::amedspor-goztepe::2026-12-18T17:00:00.000Z",
+    "league": "Trendyol Süper Lig",
+    "home_team": "Amedspor",
+    "home_flag": "https://img.sofascore.com/api/v1/team/207011/image",
+    "away_team": "Göztepe",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3054/image",
+    "start_time": "2026-12-18T23:00:00+05:45",
+    "end_time": "2026-12-19T01:00:00+05:45"
+  },
+  {
+    "id": "football::fenerbahce-kas-mpasa::2026-12-18T17:00:00.000Z",
+    "league": "Trendyol Süper Lig",
+    "home_team": "Kasımpaşa",
+    "home_flag": "https://img.sofascore.com/api/v1/team/6063/image",
+    "away_team": "Fenerbahçe",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3052/image",
+    "start_time": "2026-12-18T23:00:00+05:45",
+    "end_time": "2026-12-19T01:00:00+05:45"
+  },
+  {
+    "id": "football::ogc-nice-toulouse::2026-12-18T17:00:00.000Z",
+    "league": "Coupe de France",
+    "home_team": "OGC Nice",
+    "home_flag": "https://img.sofascore.com/api/v1/team/1661/image",
+    "away_team": "Toulouse",
+    "away_flag": "https://img.sofascore.com/api/v1/team/1681/image",
+    "start_time": "2026-12-18T23:00:00+05:45",
+    "end_time": "2026-12-19T01:00:00+05:45"
+  },
+  {
+    "id": "football::1-fc-nurnberg-vfl-osnabruck::2026-12-18T17:30:00.000Z",
+    "league": "2. Bundesliga",
+    "home_team": "1. FC Nürnberg",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2523/image",
+    "away_team": "VfL Osnabrück",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2581/image",
+    "start_time": "2026-12-18T23:30:00+05:45",
+    "end_time": "2026-12-19T01:30:00+05:45"
+  },
+  {
+    "id": "football::energie-cottbus-holstein-kiel::2026-12-18T17:30:00.000Z",
+    "league": "2. Bundesliga",
+    "home_team": "Energie Cottbus",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2532/image",
+    "away_team": "Holstein Kiel",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2573/image",
+    "start_time": "2026-12-18T23:30:00+05:45",
+    "end_time": "2026-12-19T01:30:00+05:45"
+  },
+  {
+    "id": "football::frosinone-lazio::2026-12-18T17:30:00.000Z",
+    "league": "Serie A",
+    "home_team": "Frosinone",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2801/image",
+    "away_team": "Lazio",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2699/image",
+    "start_time": "2026-12-18T23:30:00+05:45",
+    "end_time": "2026-12-19T01:30:00+05:45"
+  },
+  {
+    "id": "football::sc-telstar-willem-ii-tilburg::2026-12-18T19:00:00.000Z",
+    "league": "VriendenLoterij Eredivisie",
+    "home_team": "SC Telstar",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2972/image",
+    "away_team": "Willem II Tilburg",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2961/image",
+    "start_time": "2026-12-19T01:00:00+05:45",
+    "end_time": "2026-12-19T03:00:00+05:45"
+  },
+  {
+    "id": "football::fc-bayern-munchen-sv-werder-bremen::2026-12-18T19:30:00.000Z",
+    "league": "Bundesliga",
+    "home_team": "FC Bayern München",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2672/image",
+    "away_team": "SV Werder Bremen",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2534/image",
+    "start_time": "2026-12-19T01:30:00+05:45",
+    "end_time": "2026-12-19T03:30:00+05:45"
+  },
+  {
+    "id": "football::fc-versailles-78-nantes::2026-12-18T20:00:00.000Z",
+    "league": "Coupe de France",
+    "home_team": "FC Versailles 78",
+    "home_flag": "https://img.sofascore.com/api/v1/team/39126/image",
+    "away_team": "Nantes",
+    "away_flag": "https://img.sofascore.com/api/v1/team/1647/image",
+    "start_time": "2026-12-19T01:45:00+05:45",
+    "end_time": "2026-12-19T03:45:00+05:45"
+  },
+  {
+    "id": "football::inter-lecce::2026-12-18T20:00:00.000Z",
+    "league": "Serie A",
+    "home_team": "Lecce",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2689/image",
+    "away_team": "Inter",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2697/image",
+    "start_time": "2026-12-19T01:45:00+05:45",
+    "end_time": "2026-12-19T03:45:00+05:45"
+  },
+  {
+    "id": "football::lorient-stade-bordelais::2026-12-18T20:00:00.000Z",
+    "league": "Coupe de France",
+    "home_team": "Stade Bordelais",
+    "home_flag": "https://img.sofascore.com/api/v1/team/59247/image",
+    "away_team": "Lorient",
+    "away_flag": "https://img.sofascore.com/api/v1/team/1656/image",
+    "start_time": "2026-12-19T01:45:00+05:45",
+    "end_time": "2026-12-19T03:45:00+05:45"
+  },
+  {
+    "id": "football::rc-strasbourg-us-oberlauterbach-eberbach::2026-12-18T20:00:00.000Z",
+    "league": "Coupe de France",
+    "home_team": "US Oberlauterbach Eberbach",
+    "home_flag": "https://img.sofascore.com/api/v1/team/237364/image",
+    "away_team": "RC Strasbourg",
+    "away_flag": "https://img.sofascore.com/api/v1/team/1659/image",
+    "start_time": "2026-12-19T01:45:00+05:45",
+    "end_time": "2026-12-19T03:45:00+05:45"
+  },
+  {
+    "id": "football::sheffield-united-west-bromwich-albion::2026-12-18T20:00:00.000Z",
+    "league": "Championship",
+    "home_team": "West Bromwich Albion",
+    "home_flag": "https://img.sofascore.com/api/v1/team/8/image",
+    "away_team": "Sheffield United",
+    "away_flag": "https://img.sofascore.com/api/v1/team/15/image",
+    "start_time": "2026-12-19T02:00:00+05:45",
+    "end_time": "2026-12-19T04:00:00+05:45"
+  },
+  {
     "id": "unknown::smackdown-smackdown::2026-12-19T00:00:00.000Z",
     "league": "Friday Night SmackDown",
     "home_team": "SmackDown",
