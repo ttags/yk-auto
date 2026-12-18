@@ -60,16 +60,6 @@
     "end_time": "2026-12-18T18:00:00+05:45"
   },
   {
-    "id": "cricket::england-south-africa::2026-12-18T08:00:00.000Z",
-    "league": "Basil D'Oliveira Trophy",
-    "home_team": "South Africa",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187747/image",
-    "away_team": "England",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187757/image",
-    "start_time": "2026-12-18T14:00:33+05:45",
-    "end_time": "2026-12-18T18:00:33+05:45"
-  },
-  {
     "id": "unknown::one-friday-fights-one-friday-fights::2026-12-18T12:00:00.000Z",
     "league": "One Friday Fights",
     "home_team": "One Friday Fights",
@@ -598,6 +588,16 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313471.logo.png",
     "start_time": "2026-12-19T14:00:00+05:45",
     "end_time": "2026-12-19T18:15:00+05:45"
+  },
+  {
+    "id": "cricket::england-south-africa::2026-12-19T08:00:00.000Z",
+    "league": "Basil D'Oliveira Trophy",
+    "home_team": "South Africa",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187747/image",
+    "away_team": "England",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187757/image",
+    "start_time": "2026-12-19T14:00:23+05:45",
+    "end_time": "2026-12-19T18:00:23+05:45"
   },
   {
     "id": "cricket::india-sri-lanka::2026-12-19T08:30:00.000Z",
