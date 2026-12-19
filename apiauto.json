@@ -71,11 +71,11 @@
   },
   {
     "id": "cricket::india-sri-lanka::2026-12-19T08:30:00.000Z",
-    "league": "Sri Lanka in India, 3 ODI Series, 2026",
+    "league": "Sri Lanka tour of India, 2026",
     "home_team": "India",
-    "home_flag": "https://aimages.willow.tv/teamLogos/india.png",
+    "home_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776162/india.jpg",
     "away_team": "Sri Lanka",
-    "away_flag": "https://aimages.willow.tv/teamLogos/srilanka.png",
+    "away_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776254/sri-lanka.jpg",
     "start_time": "2026-12-19T14:15:00+05:45",
     "end_time": "2026-12-19T18:30:30+05:45"
   },
@@ -1270,6 +1270,16 @@
     "end_time": "2026-12-20T08:30:00+05:45"
   },
   {
+    "id": "cricket::australia-new-zealand::2026-12-20T00:30:00.000Z",
+    "league": "New Zealand tour of Australia, 2026-27",
+    "home_team": "Australia",
+    "home_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776202/australia.jpg",
+    "away_team": "New Zealand",
+    "away_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776333/new-zealand.jpg",
+    "start_time": "2026-12-20T06:15:00+05:45",
+    "end_time": "2026-12-20T10:30:56+05:45"
+  },
+  {
     "id": "football::arouca-casa-pia::2026-12-20T00:30:00.000Z",
     "league": "Liga Portugal",
     "home_team": "Arouca",
@@ -1298,16 +1308,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
     "start_time": "2026-12-20T06:30:00+05:45",
     "end_time": "2026-12-20T10:30:00+05:45"
-  },
-  {
-    "id": "cricket::australia-new-zealand::2026-12-20T00:30:00.000Z",
-    "league": "Trans-Tasman Trophy",
-    "home_team": "Australia",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187746/image",
-    "away_team": "New Zealand",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
-    "start_time": "2026-12-20T06:30:56+05:45",
-    "end_time": "2026-12-20T10:30:56+05:45"
   },
   {
     "id": "american-football::montana-state-stephen-f-austin::2026-12-20T01:00:00.000Z",
@@ -1428,6 +1428,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/213117/image",
     "start_time": "2026-12-20T10:30:37+05:45",
     "end_time": "2026-12-20T14:30:37+05:45"
+  },
+  {
+    "id": "cricket::england-south-africa::2026-12-20T08:00:00.000Z",
+    "league": "England tour of South Africa, 2026-27",
+    "home_team": "South Africa",
+    "home_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776287/south-africa.jpg",
+    "away_team": "England",
+    "away_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776237/england.jpg",
+    "start_time": "2026-12-20T13:45:00+05:45",
+    "end_time": "2026-12-20T17:45:00+05:45"
   },
   {
     "id": "cricket::hobart-hurricanes-perth-scorchers::2026-12-20T08:00:00.000Z",
