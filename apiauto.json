@@ -1,15 +1,5 @@
 [
   {
-    "id": "football::sc-telstar-willem-ii-tilburg::2026-12-18T19:00:00.000Z",
-    "league": "VriendenLoterij Eredivisie",
-    "home_team": "SC Telstar",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2972/image",
-    "away_team": "Willem II Tilburg",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2961/image",
-    "start_time": "2026-12-19T01:00:00+05:45",
-    "end_time": "2026-12-19T03:00:00+05:45"
-  },
-  {
     "id": "football::telstar-willem-ii::2026-12-18T19:00:00.000Z",
     "league": "VriendenLoterij Eredivisie",
     "home_team": "Telstar",
@@ -45,16 +35,6 @@
     "home_team": "Bayern",
     "home_flag": "https://img.sofascore.com/api/v1/team/2672/image",
     "away_team": "Bremen",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2534/image",
-    "start_time": "2026-12-19T01:30:00+05:45",
-    "end_time": "2026-12-19T03:30:00+05:45"
-  },
-  {
-    "id": "football::fc-bayern-munchen-sv-werder-bremen::2026-12-18T19:30:00.000Z",
-    "league": "Bundesliga",
-    "home_team": "FC Bayern München",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2672/image",
-    "away_team": "SV Werder Bremen",
     "away_flag": "https://img.sofascore.com/api/v1/team/2534/image",
     "start_time": "2026-12-19T01:30:00+05:45",
     "end_time": "2026-12-19T03:30:00+05:45"
@@ -130,32 +110,12 @@
     "end_time": "2026-12-19T03:45:00+05:45"
   },
   {
-    "id": "football::rc-strasbourg-us-oberlauterbach-eberbach::2026-12-18T20:00:00.000Z",
-    "league": "Coupe de France",
-    "home_team": "US Oberlauterbach Eberbach",
-    "home_flag": "https://img.sofascore.com/api/v1/team/237364/image",
-    "away_team": "RC Strasbourg",
-    "away_flag": "https://img.sofascore.com/api/v1/team/1659/image",
-    "start_time": "2026-12-19T01:45:00+05:45",
-    "end_time": "2026-12-19T03:45:00+05:45"
-  },
-  {
     "id": "football::pontarlier-saint-etienne::2026-12-18T20:00:00.000Z",
     "league": "Coupe de France",
     "home_team": "Pontarlier",
     "home_flag": "https://img.sofascore.com/api/v1/team/59241/image",
     "away_team": "Saint-Étienne",
     "away_flag": "https://img.sofascore.com/api/v1/team/1678/image",
-    "start_time": "2026-12-19T02:00:00+05:45",
-    "end_time": "2026-12-19T04:00:00+05:45"
-  },
-  {
-    "id": "football::sheffield-united-west-bromwich-albion::2026-12-18T20:00:00.000Z",
-    "league": "Championship",
-    "home_team": "West Bromwich Albion",
-    "home_flag": "https://img.sofascore.com/api/v1/team/8/image",
-    "away_team": "Sheffield United",
-    "away_flag": "https://img.sofascore.com/api/v1/team/15/image",
     "start_time": "2026-12-19T02:00:00+05:45",
     "end_time": "2026-12-19T04:00:00+05:45"
   },
