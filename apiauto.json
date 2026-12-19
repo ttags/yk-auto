@@ -270,16 +270,6 @@
     "end_time": "2026-12-19T21:00:00+05:45"
   },
   {
-    "id": "football::ce-sabadell-ud-las-palmas::2026-12-19T13:00:00.000Z",
-    "league": "LaLiga 2",
-    "home_team": "CE Sabadell",
-    "home_flag": "https://img.sofascore.com/api/v1/team/24335/image",
-    "away_team": "UD Las Palmas",
-    "away_flag": "https://img.sofascore.com/api/v1/team/6577/image",
-    "start_time": "2026-12-19T19:00:00+05:45",
-    "end_time": "2026-12-19T21:00:00+05:45"
-  },
-  {
     "id": "football::las-palmas-sabadell::2026-12-19T13:00:00.000Z",
     "league": "LaLiga 2",
     "home_team": "Sabadell",
