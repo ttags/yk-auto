@@ -80,16 +80,6 @@
     "end_time": "2026-12-20T03:15:00+05:45"
   },
   {
-    "id": "football::1-fc-magdeburg-vfl-bochum-1848::2026-12-19T19:30:00.000Z",
-    "league": "2. Bundesliga",
-    "home_team": "VfL Bochum 1848",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2542/image",
-    "away_team": "1. FC Magdeburg",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2591/image",
-    "start_time": "2026-12-20T01:30:00+05:45",
-    "end_time": "2026-12-20T03:30:00+05:45"
-  },
-  {
     "id": "football::as-roma-juventus::2026-12-19T19:30:00.000Z",
     "league": "Serie A",
     "home_team": "AS Roma",
@@ -558,6 +548,16 @@
     "away_flag": "https://flagcdn.com/w160/je.png",
     "start_time": "2026-12-20T09:00:00+05:45",
     "end_time": "2026-12-20T18:00:00+05:45"
+  },
+  {
+    "id": "cricket::namibia-uae::2026-12-20T03:00:00.000Z",
+    "league": "CWC Qualifiers Playoff",
+    "home_team": "UAE",
+    "home_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/v_vORXEGt13cTEb-zw7yWA_96x96.png",
+    "away_team": "Namibia",
+    "away_flag": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/8zTp1yeTn2hlV2y0TYHS9A_96x96.png",
+    "start_time": "2026-12-20T09:00:00+05:45",
+    "end_time": "2026-12-20T17:30:00+05:45"
   },
   {
     "id": "cricket::namibia-united-arab-emirates::2026-12-20T03:00:00.000Z",
