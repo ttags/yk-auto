@@ -87,7 +87,7 @@
     "away_team": "Juventus",
     "away_flag": "https://img.singhs.com.np/team/9885.png",
     "start_time": "2026-12-20T01:30:00+05:45",
-    "end_time": "2026-12-20T03:45:00+05:45"
+    "end_time": "2026-12-20T03:30:00+05:45"
   },
   {
     "id": "football::bochum-magdeburg::2026-12-19T19:30:00.000Z",
@@ -127,7 +127,7 @@
     "away_team": "Paris Saint-Germain",
     "away_flag": "https://img.singhs.com.np/team/9847.png",
     "start_time": "2026-12-20T01:45:00+05:45",
-    "end_time": "2026-12-20T04:00:00+05:45"
+    "end_time": "2026-12-20T03:45:00+05:45"
   },
   {
     "id": "american-football::uw-whitewater-warhawks-wheaton-thunder::2026-12-19T20:00:00.000Z",
@@ -138,16 +138,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/454056/image",
     "start_time": "2026-12-20T02:00:00+05:45",
     "end_time": "2026-12-20T05:20:00+05:45"
-  },
-  {
-    "id": "football::almeria-real-valladolid::2026-12-19T20:00:00.000Z",
-    "league": "LaLiga 2",
-    "home_team": "Almería",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2858/image",
-    "away_team": "Real Valladolid",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2831/image",
-    "start_time": "2026-12-20T02:00:00+05:45",
-    "end_time": "2026-12-20T04:00:00+05:45"
   },
   {
     "id": "football::almeria-valladolid::2026-12-19T20:00:00.000Z",
