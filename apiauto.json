@@ -220,16 +220,6 @@
     "end_time": "2026-12-19T21:15:00+05:45"
   },
   {
-    "id": "football::bolton-wanderers-watford::2026-12-19T12:30:00.000Z",
-    "league": "Championship",
-    "home_team": "Watford",
-    "home_flag": "https://img.sofascore.com/api/v1/team/24/image",
-    "away_team": "Bolton Wanderers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/5/image",
-    "start_time": "2026-12-19T18:30:00+05:45",
-    "end_time": "2026-12-19T20:30:00+05:45"
-  },
-  {
     "id": "football::bolton-watford::2026-12-19T12:30:00.000Z",
     "league": "Championship",
     "home_team": "Watford",
@@ -246,16 +236,6 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/58/image",
     "away_team": "Cardiff",
     "away_flag": "https://img.sofascore.com/api/v1/team/61/image",
-    "start_time": "2026-12-19T18:30:00+05:45",
-    "end_time": "2026-12-19T20:30:00+05:45"
-  },
-  {
-    "id": "football::charlton-athletic-millwall::2026-12-19T12:30:00.000Z",
-    "league": "Championship",
-    "home_team": "Millwall",
-    "home_flag": "https://img.sofascore.com/api/v1/team/25/image",
-    "away_team": "Charlton Athletic",
-    "away_flag": "https://img.sofascore.com/api/v1/team/47/image",
     "start_time": "2026-12-19T18:30:00+05:45",
     "end_time": "2026-12-19T20:30:00+05:45"
   },
