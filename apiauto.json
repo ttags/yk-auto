@@ -100,13 +100,13 @@
     "end_time": "2026-12-19T18:20:00+05:45"
   },
   {
-    "id": "football::melbourne-city-melbourne-victory::2026-12-19T08:30:00.000Z",
+    "id": "football::melbourne-city-melbourne-victory::2026-12-19T09:30:00.000Z",
     "league": "A-League",
     "home_team": "Melbourne City",
     "home_flag": "https://assets.footylogos.com/logos/melbourne-city-fc/melbourne-city-fc-logo-footylogos.svg",
     "away_team": "Melbourne Victory",
     "away_flag": "https://assets.footylogos.com/logos/melbourne-victory/melbourne-victory-logo-footylogos.svg",
-    "start_time": "2026-12-19T14:40:00+05:45",
+    "start_time": "2026-12-19T15:25:00+05:45",
     "end_time": "2026-12-19T17:25:00+05:45"
   },
   {
@@ -130,16 +130,6 @@
     "end_time": "2026-12-19T22:00:00+05:45"
   },
   {
-    "id": "football::arminia-bielefeld-vfl-wolfsburg::2026-12-19T12:00:00.000Z",
-    "league": "Bundesliga",
-    "home_team": "Wolfsburg",
-    "home_flag": "https://assets.footylogos.com/logos/vfl-wolfsburg/vfl-wolfsburg-logo-footylogos.svg",
-    "away_team": "Arminia Bielefeld",
-    "away_flag": "https://assets.footylogos.com/logos/arminia-bielefeld/arminia-bielefeld-logo-footylogos.svg",
-    "start_time": "2026-12-19T18:00:00+05:45",
-    "end_time": "2026-12-19T20:45:00+05:45"
-  },
-  {
     "id": "football::bielefeld-wolfsburg::2026-12-19T12:00:00.000Z",
     "league": "2. Bundesliga",
     "home_team": "Wolfsburg",
@@ -160,16 +150,6 @@
     "end_time": "2026-12-19T20:00:00+05:45"
   },
   {
-    "id": "football::fc-st-pauli-hertha-bsc::2026-12-19T12:00:00.000Z",
-    "league": "2. Bundesliga",
-    "home_team": "FC St. Pauli",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2526/image",
-    "away_team": "Hertha BSC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2528/image",
-    "start_time": "2026-12-19T18:00:00+05:45",
-    "end_time": "2026-12-19T20:00:00+05:45"
-  },
-  {
     "id": "football::hertha-st-pauli::2026-12-19T12:00:00.000Z",
     "league": "2. Bundesliga",
     "home_team": "St. Pauli",
@@ -178,16 +158,6 @@
     "away_flag": "https://assets.footylogos.com/logos/hertha-bsc/hertha-bsc-logo-footylogos.svg",
     "start_time": "2026-12-19T18:00:00+05:45",
     "end_time": "2026-12-19T20:45:00+05:45"
-  },
-  {
-    "id": "football::karlsruher-sc-sg-dynamo-dresden::2026-12-19T12:00:00.000Z",
-    "league": "2. Bundesliga",
-    "home_team": "Karlsruher SC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2553/image",
-    "away_team": "SG Dynamo Dresden",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2595/image",
-    "start_time": "2026-12-19T18:00:00+05:45",
-    "end_time": "2026-12-19T20:00:00+05:45"
   },
   {
     "id": "cricket::india-women-south-africa-women::2026-12-19T12:00:00.000Z",
@@ -268,6 +238,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/21/image",
     "start_time": "2026-12-19T18:30:00+05:45",
     "end_time": "2026-12-19T20:30:00+05:45"
+  },
+  {
+    "id": "football::arminia-bielefeld-wolfsburg::2026-12-19T13:00:00.000Z",
+    "league": "Bundesliga",
+    "home_team": "Wolfsburg",
+    "home_flag": "https://assets.footylogos.com/logos/vfl-wolfsburg/vfl-wolfsburg-logo-footylogos.svg",
+    "away_team": "Arminia Bielefeld",
+    "away_flag": "https://assets.footylogos.com/logos/arminia-bielefeld/arminia-bielefeld-logo-footylogos.svg",
+    "start_time": "2026-12-19T18:45:00+05:45",
+    "end_time": "2026-12-19T20:45:00+05:45"
   },
   {
     "id": "football::aston-villa-london-city::2026-12-19T13:00:00.000Z",
