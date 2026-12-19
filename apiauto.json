@@ -290,6 +290,16 @@
     "end_time": "2026-12-19T09:30:00+05:45"
   },
   {
+    "id": "cricket::australia-new-zealand::2026-12-19T02:00:00.000Z",
+    "league": "New Zealand Tour of Australia",
+    "home_team": "Australia",
+    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340400/340493.png",
+    "away_team": "New Zealand",
+    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
+    "start_time": "2026-12-19T08:00:00+05:45",
+    "end_time": "2026-12-19T15:20:00+05:45"
+  },
+  {
     "id": "football::new-england-vancouver::2026-12-19T02:00:00.000Z",
     "league": "MLS",
     "home_team": "Vancouver",
@@ -381,13 +391,23 @@
   },
   {
     "id": "football::melbourne-city-melbourne-victory::2026-12-19T08:30:00.000Z",
-    "league": "A-League Men",
+    "league": "A-League",
     "home_team": "Melbourne City",
-    "home_flag": "https://img.sofascore.com/api/v1/team/42210/image",
+    "home_flag": "https://assets.footylogos.com/logos/melbourne-city-fc/melbourne-city-fc-logo-footylogos.svg",
     "away_team": "Melbourne Victory",
-    "away_flag": "https://img.sofascore.com/api/v1/team/5970/image",
+    "away_flag": "https://assets.footylogos.com/logos/melbourne-victory/melbourne-victory-logo-footylogos.svg",
     "start_time": "2026-12-19T14:40:00+05:45",
-    "end_time": "2026-12-19T16:40:00+05:45"
+    "end_time": "2026-12-19T17:25:00+05:45"
+  },
+  {
+    "id": "football::eyupspor-konyaspor::2026-12-19T11:30:00.000Z",
+    "league": "Süper Lig",
+    "home_team": "Konyaspor",
+    "home_flag": "https://assets.footylogos.com/logos/konyaspor/konyaspor-logo-footylogos.svg",
+    "away_team": "Eyüpspor",
+    "away_flag": "https://assets.footylogos.com/logos/eyupspor/eyupspor-logo-footylogos.svg",
+    "start_time": "2026-12-19T17:15:00+05:45",
+    "end_time": "2026-12-19T19:15:00+05:45"
   },
   {
     "id": "cricket::ind-w-sa-w::2026-12-19T12:00:00.000Z",
@@ -401,23 +421,23 @@
   },
   {
     "id": "football::arminia-bielefeld-vfl-wolfsburg::2026-12-19T12:00:00.000Z",
-    "league": "2. Bundesliga",
-    "home_team": "VfL Wolfsburg",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2524/image",
+    "league": "Bundesliga",
+    "home_team": "Wolfsburg",
+    "home_flag": "https://assets.footylogos.com/logos/vfl-wolfsburg/vfl-wolfsburg-logo-footylogos.svg",
     "away_team": "Arminia Bielefeld",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2540/image",
+    "away_flag": "https://assets.footylogos.com/logos/arminia-bielefeld/arminia-bielefeld-logo-footylogos.svg",
     "start_time": "2026-12-19T18:00:00+05:45",
-    "end_time": "2026-12-19T20:00:00+05:45"
+    "end_time": "2026-12-19T20:45:00+05:45"
   },
   {
     "id": "football::fc-st-pauli-hertha-bsc::2026-12-19T12:00:00.000Z",
     "league": "2. Bundesliga",
-    "home_team": "FC St. Pauli",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2526/image",
+    "home_team": "St. Pauli",
+    "home_flag": "https://assets.footylogos.com/logos/fc-st-pauli/fc-st-pauli-logo-footylogos.svg",
     "away_team": "Hertha BSC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2528/image",
+    "away_flag": "https://assets.footylogos.com/logos/hertha-bsc/hertha-bsc-logo-footylogos.svg",
     "start_time": "2026-12-19T18:00:00+05:45",
-    "end_time": "2026-12-19T20:00:00+05:45"
+    "end_time": "2026-12-19T20:45:00+05:45"
   },
   {
     "id": "football::karlsruher-sc-sg-dynamo-dresden::2026-12-19T12:00:00.000Z",
@@ -443,21 +463,21 @@
     "id": "football::brentford-newcastle-united::2026-12-19T12:30:00.000Z",
     "league": "Premier League",
     "home_team": "Brentford",
-    "home_flag": "https://img.singhs.com.np/team/9937.png",
+    "home_flag": "https://assets.footylogos.com/logos/brentford-fc/brentford-fc-logo-footylogos.svg",
     "away_team": "Newcastle United",
-    "away_flag": "https://img.singhs.com.np/team/10261.png",
+    "away_flag": "https://assets.footylogos.com/logos/newcastle-united/newcastle-united-logo-footylogos.svg",
     "start_time": "2026-12-19T18:15:00+05:45",
-    "end_time": "2026-12-19T20:30:00+05:45"
+    "end_time": "2026-12-19T21:15:00+05:45"
   },
   {
     "id": "football::birmingham-city-west-ham-united::2026-12-19T12:30:00.000Z",
-    "league": "Championship",
+    "league": "FA Cup",
     "home_team": "Birmingham City",
-    "home_flag": "https://img.sofascore.com/api/v1/team/9/image",
+    "home_flag": "https://assets.footylogos.com/logos/birmingham-city/birmingham-city-logo-footylogos.svg",
     "away_team": "West Ham United",
-    "away_flag": "https://img.sofascore.com/api/v1/team/37/image",
+    "away_flag": "https://assets.footylogos.com/logos/west-ham-united/west-ham-united-logo-footylogos.svg",
     "start_time": "2026-12-19T18:30:00+05:45",
-    "end_time": "2026-12-19T20:30:00+05:45"
+    "end_time": "2026-12-19T21:15:00+05:45"
   },
   {
     "id": "football::bolton-wanderers-watford::2026-12-19T12:30:00.000Z",
@@ -520,6 +540,16 @@
     "end_time": "2026-12-19T21:00:00+05:45"
   },
   {
+    "id": "football::racing-santander-sevilla::2026-12-19T14:00:00.000Z",
+    "league": "Copa del Rey",
+    "home_team": "Sevilla",
+    "home_flag": "https://assets.footylogos.com/logos/sevilla-fc/sevilla-fc-logo-footylogos.svg",
+    "away_team": "Racing Santander",
+    "away_flag": "https://assets.footylogos.com/logos/racing-santander/racing-santander-logo-footylogos.svg",
+    "start_time": "2026-12-19T19:45:00+05:45",
+    "end_time": "2026-12-19T21:45:00+05:45"
+  },
+  {
     "id": "football::parma-sassuolo::2026-12-19T14:00:00.000Z",
     "league": "Serie A",
     "home_team": "Sassuolo",
@@ -568,6 +598,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/2676/image",
     "start_time": "2026-12-19T20:30:00+05:45",
     "end_time": "2026-12-19T22:30:00+05:45"
+  },
+  {
+    "id": "football::bb-erzurumspor-istanbul-basaksehir::2026-12-19T15:00:00.000Z",
+    "league": "Turkish Cup",
+    "home_team": "İstanbul Başakşehir",
+    "home_flag": "https://assets.footylogos.com/logos/istanbul-basaksehir/istanbul-basaksehir-logo-footylogos.svg",
+    "away_team": "BB Erzurumspor",
+    "away_flag": "https://assets.footylogos.com/logos/bb-erzurumspor/bb-erzurumspor-logo-footylogos.svg",
+    "start_time": "2026-12-19T20:45:00+05:45",
+    "end_time": "2026-12-19T22:45:00+05:45"
   },
   {
     "id": "football::blackburn-rovers-southampton::2026-12-19T15:00:00.000Z",
@@ -710,6 +750,16 @@
     "end_time": "2026-12-20T00:00:00+05:45"
   },
   {
+    "id": "football::parma-sassuolo::2026-12-19T17:00:00.000Z",
+    "league": "Serie A",
+    "home_team": "Sassuolo",
+    "home_flag": "https://assets.footylogos.com/logos/us-sassuolo/us-sassuolo-logo-footylogos.svg",
+    "away_team": "Parma",
+    "away_flag": "https://assets.footylogos.com/logos/parma-calcio-1913/parma-calcio-1913-logo-footylogos.svg",
+    "start_time": "2026-12-19T22:45:00+05:45",
+    "end_time": "2026-12-20T00:45:00+05:45"
+  },
+  {
     "id": "football::ac-milan-como::2026-12-19T17:00:00.000Z",
     "league": "Serie A",
     "home_team": "AC Milan",
@@ -770,6 +820,16 @@
     "end_time": "2026-12-20T01:00:00+05:45"
   },
   {
+    "id": "football::amarante-chaves::2026-12-19T17:30:00.000Z",
+    "league": "Liga Portugal",
+    "home_team": "Amarante",
+    "home_flag": "https://assets.footylogos.com/logos/amarante-fc/amarante-fc-logo-footylogos.svg",
+    "away_team": "Chaves",
+    "away_flag": "https://assets.footylogos.com/logos/gd-chaves/gd-chaves-logo-footylogos.svg",
+    "start_time": "2026-12-19T23:30:00+05:45",
+    "end_time": "2026-12-20T01:30:00+05:45"
+  },
+  {
     "id": "football::borussia-dortmund-rb-leipzig::2026-12-19T17:30:00.000Z",
     "league": "Bundesliga",
     "home_team": "RB Leipzig",
@@ -820,6 +880,36 @@
     "end_time": "2026-12-20T01:30:00+05:45"
   },
   {
+    "id": "football::augsburg-paderborn::2026-12-19T18:00:00.000Z",
+    "league": "2. Bundesliga",
+    "home_team": "Augsburg",
+    "home_flag": "https://assets.footylogos.com/logos/fc-augsburg/fc-augsburg-logo-footylogos.svg",
+    "away_team": "Paderborn",
+    "away_flag": "https://assets.footylogos.com/logos/sc-paderborn-07/sc-paderborn-07-logo-footylogos.svg",
+    "start_time": "2026-12-19T23:45:00+05:45",
+    "end_time": "2026-12-20T01:45:00+05:45"
+  },
+  {
+    "id": "football::bayer-leverkusen-eintracht-frankfurt::2026-12-19T18:00:00.000Z",
+    "league": "Bundesliga",
+    "home_team": "Bayer Leverkusen",
+    "home_flag": "https://assets.footylogos.com/logos/bayer-leverkusen/bayer-leverkusen-logo-footylogos.svg",
+    "away_team": "Eintracht Frankfurt",
+    "away_flag": "https://assets.footylogos.com/logos/eintracht-frankfurt/eintracht-frankfurt-logo-footylogos.svg",
+    "start_time": "2026-12-19T23:45:00+05:45",
+    "end_time": "2026-12-20T01:45:00+05:45"
+  },
+  {
+    "id": "football::elversberg-hamburger-sv::2026-12-19T18:00:00.000Z",
+    "league": "2. Bundesliga",
+    "home_team": "Elversberg",
+    "home_flag": "https://assets.footylogos.com/logos/sv-elversberg/sv-elversberg-logo-footylogos.svg",
+    "away_team": "Hamburger SV",
+    "away_flag": "https://assets.footylogos.com/logos/hamburger-sv/hamburger-sv-logo-footylogos.svg",
+    "start_time": "2026-12-19T23:45:00+05:45",
+    "end_time": "2026-12-20T01:45:00+05:45"
+  },
+  {
     "id": "football::fortuna-sittard-sparta-rotterdam::2026-12-19T18:00:00.000Z",
     "league": "VriendenLoterij Eredivisie",
     "home_team": "Fortuna Sittard",
@@ -828,6 +918,76 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/2960/image",
     "start_time": "2026-12-19T23:45:00+05:45",
     "end_time": "2026-12-20T01:45:00+05:45"
+  },
+  {
+    "id": "football::afc-bournemouth-coventry-city::2026-12-19T18:30:00.000Z",
+    "league": "FA Cup",
+    "home_team": "AFC Bournemouth",
+    "home_flag": "https://assets.footylogos.com/logos/afc-bournemouth/afc-bournemouth-logo-footylogos.svg",
+    "away_team": "Coventry City",
+    "away_flag": "https://assets.footylogos.com/logos/coventry-city/coventry-city-logo-footylogos.svg",
+    "start_time": "2026-12-20T00:15:00+05:45",
+    "end_time": "2026-12-20T02:15:00+05:45"
+  },
+  {
+    "id": "football::fulham-leeds-united::2026-12-19T18:30:00.000Z",
+    "league": "Premier League",
+    "home_team": "Leeds United",
+    "home_flag": "https://assets.footylogos.com/logos/leeds-united/leeds-united-logo-footylogos.svg",
+    "away_team": "Fulham",
+    "away_flag": "https://assets.footylogos.com/logos/fulham/fulham-logo-footylogos.svg",
+    "start_time": "2026-12-20T00:15:00+05:45",
+    "end_time": "2026-12-20T02:15:00+05:45"
+  },
+  {
+    "id": "football::hull-city-manchester-city::2026-12-19T18:30:00.000Z",
+    "league": "FA Cup",
+    "home_team": "Manchester City",
+    "home_flag": "https://assets.footylogos.com/logos/manchester-city/manchester-city-logo-footylogos.svg",
+    "away_team": "Hull City",
+    "away_flag": "https://assets.footylogos.com/logos/hull-city/hull-city-logo-footylogos.svg",
+    "start_time": "2026-12-20T00:15:00+05:45",
+    "end_time": "2026-12-20T02:15:00+05:45"
+  },
+  {
+    "id": "football::espanyol-valencia::2026-12-19T18:30:00.000Z",
+    "league": "LaLiga",
+    "home_team": "Valencia",
+    "home_flag": "https://assets.footylogos.com/logos/valencia-cf/valencia-cf-logo-footylogos.svg",
+    "away_team": "Espanyol",
+    "away_flag": "https://assets.footylogos.com/logos/rcd-espanyol/rcd-espanyol-logo-footylogos.svg",
+    "start_time": "2026-12-20T00:30:00+05:45",
+    "end_time": "2026-12-20T02:30:00+05:45"
+  },
+  {
+    "id": "football::al-ahli-al-quadisiya::2026-12-19T19:30:00.000Z",
+    "league": "Saudi Pro League",
+    "home_team": "Al Quadisiya",
+    "home_flag": "https://assets.footylogos.com/logos/al-qadsiah/al-qadsiah-logo-footylogos.svg",
+    "away_team": "Al-Ahli",
+    "away_flag": "https://assets.footylogos.com/logos/al-ahli/al-ahli-logo-footylogos.svg",
+    "start_time": "2026-12-20T01:15:00+05:45",
+    "end_time": "2026-12-20T03:15:00+05:45"
+  },
+  {
+    "id": "football::alanyaspor-galatasaray::2026-12-19T19:30:00.000Z",
+    "league": "Süper Lig",
+    "home_team": "Galatasaray",
+    "home_flag": "https://assets.footylogos.com/logos/galatasaray/galatasaray-logo-footylogos.svg",
+    "away_team": "Alanyaspor",
+    "away_flag": "https://assets.footylogos.com/logos/alanyaspor/alanyaspor-logo-footylogos.svg",
+    "start_time": "2026-12-20T01:15:00+05:45",
+    "end_time": "2026-12-20T03:15:00+05:45"
+  },
+  {
+    "id": "football::young-africans-zamalek::2026-12-19T19:30:00.000Z",
+    "league": "CAF Champions League",
+    "home_team": "Zamalek",
+    "home_flag": "https://assets.footylogos.com/logos/zamalek-sc/zamalek-sc-logo-footylogos.svg",
+    "away_team": "Young Africans",
+    "away_flag": "https://assets.footylogos.com/logos/young-africans/young-africans-logo-footylogos.svg",
+    "start_time": "2026-12-20T01:15:00+05:45",
+    "end_time": "2026-12-20T03:15:00+05:45"
   },
   {
     "id": "football::1-fc-magdeburg-vfl-bochum-1848::2026-12-19T19:30:00.000Z",
@@ -890,6 +1050,96 @@
     "end_time": "2026-12-20T04:00:00+05:45"
   },
   {
+    "id": "football::auxerre-union-cosnoise::2026-12-19T20:30:00.000Z",
+    "league": "Coupe de France",
+    "home_team": "Union Cosnoise",
+    "home_flag": "https://assets.footylogos.com/logos/union-cosnoise/union-cosnoise-logo-footylogos.svg",
+    "away_team": "Auxerre",
+    "away_flag": "https://assets.footylogos.com/logos/aj-auxerre/aj-auxerre-logo-footylogos.svg",
+    "start_time": "2026-12-20T02:15:00+05:45",
+    "end_time": "2026-12-20T04:15:00+05:45"
+  },
+  {
+    "id": "football::como-milan::2026-12-19T20:30:00.000Z",
+    "league": "Serie A",
+    "home_team": "Milan",
+    "home_flag": "https://assets.footylogos.com/logos/ac-milan/ac-milan-logo-footylogos.svg",
+    "away_team": "Como",
+    "away_flag": "https://assets.footylogos.com/logos/como-1907/como-1907-logo-footylogos.svg",
+    "start_time": "2026-12-20T02:15:00+05:45",
+    "end_time": "2026-12-20T04:15:00+05:45"
+  },
+  {
+    "id": "football::borussia-dortmund-rb-leipzig::2026-12-19T21:00:00.000Z",
+    "league": "Bundesliga",
+    "home_team": "RB Leipzig",
+    "home_flag": "https://assets.footylogos.com/logos/rb-leipzig/rb-leipzig-logo-footylogos.svg",
+    "away_team": "Borussia Dortmund",
+    "away_flag": "https://assets.footylogos.com/logos/borussia-dortmund/borussia-dortmund-logo-footylogos.svg",
+    "start_time": "2026-12-20T02:45:00+05:45",
+    "end_time": "2026-12-20T04:45:00+05:45"
+  },
+  {
+    "id": "football::liverpool-tottenham-hotspur::2026-12-19T21:00:00.000Z",
+    "league": "Premier League",
+    "home_team": "Liverpool",
+    "home_flag": "https://assets.footylogos.com/logos/liverpool-fc/liverpool-fc-logo-footylogos.svg",
+    "away_team": "Tottenham Hotspur",
+    "away_flag": "https://assets.footylogos.com/logos/tottenham-hotspur/tottenham-hotspur-logo-footylogos.svg",
+    "start_time": "2026-12-20T02:45:00+05:45",
+    "end_time": "2026-12-20T04:45:00+05:45"
+  },
+  {
+    "id": "football::osasuna-villarreal::2026-12-19T21:00:00.000Z",
+    "league": "LaLiga",
+    "home_team": "Osasuna",
+    "home_flag": "https://assets.footylogos.com/logos/ca-osasuna/ca-osasuna-logo-footylogos.svg",
+    "away_team": "Villarreal",
+    "away_flag": "https://assets.footylogos.com/logos/villarreal-cf/villarreal-cf-logo-footylogos.svg",
+    "start_time": "2026-12-20T02:45:00+05:45",
+    "end_time": "2026-12-20T04:45:00+05:45"
+  },
+  {
+    "id": "football::asteras-tripolis-paok::2026-12-19T21:00:00.000Z",
+    "league": "Super League Greece",
+    "home_team": "Asteras Tripolis",
+    "home_flag": "https://assets.footylogos.com/logos/asteras-tripolis/asteras-tripolis-logo-footylogos.svg",
+    "away_team": "PAOK",
+    "away_flag": "https://assets.footylogos.com/logos/paok/paok-logo-footylogos.svg",
+    "start_time": "2026-12-20T03:00:00+05:45",
+    "end_time": "2026-12-20T05:00:00+05:45"
+  },
+  {
+    "id": "football::fortuna-sittard-sparta-rotterdam::2026-12-19T21:30:00.000Z",
+    "league": "Eredivisie",
+    "home_team": "Fortuna Sittard",
+    "home_flag": "https://assets.footylogos.com/logos/fortuna-sittard/fortuna-sittard-logo-footylogos.svg",
+    "away_team": "Sparta Rotterdam",
+    "away_flag": "https://assets.footylogos.com/logos/sparta-rotterdam/sparta-rotterdam-logo-footylogos.svg",
+    "start_time": "2026-12-20T03:15:00+05:45",
+    "end_time": "2026-12-20T05:15:00+05:45"
+  },
+  {
+    "id": "football::alverca-gil-vicente::2026-12-19T21:30:00.000Z",
+    "league": "Liga Portugal",
+    "home_team": "Alverca",
+    "home_flag": "https://assets.footylogos.com/logos/fc-alverca/fc-alverca-logo-footylogos.svg",
+    "away_team": "Gil Vicente",
+    "away_flag": "https://assets.footylogos.com/logos/gil-vicente/gil-vicente-logo-footylogos.svg",
+    "start_time": "2026-12-20T03:30:00+05:45",
+    "end_time": "2026-12-20T05:30:00+05:45"
+  },
+  {
+    "id": "football::cd-argual-w-real-madrid-w::2026-12-19T21:30:00.000Z",
+    "league": "Copa de la Reina",
+    "home_team": "CD Argual W",
+    "home_flag": "https://assets.footylogos.com/logos/cd-argual/cd-argual-logo-footylogos.svg",
+    "away_team": "Real Madrid W",
+    "away_flag": "https://assets.footylogos.com/logos/real-madrid/real-madrid-logo-footylogos.svg",
+    "start_time": "2026-12-20T03:30:00+05:45",
+    "end_time": "2026-12-20T05:30:00+05:45"
+  },
+  {
     "id": "american-football::philadelphia-eagles-seattle-seahawks::2026-12-19T22:00:00.000Z",
     "league": "NFL",
     "home_team": "Philadelphia Eagles",
@@ -900,6 +1150,86 @@
     "end_time": "2026-12-20T07:20:00+05:45"
   },
   {
+    "id": "football::azam-far-rabat::2026-12-19T23:00:00.000Z",
+    "league": "CAF Confederation Cup",
+    "home_team": "FAR Rabat",
+    "home_flag": "https://assets.footylogos.com/logos/as-far/as-far-logo-footylogos.svg",
+    "away_team": "Azam",
+    "away_flag": "https://assets.footylogos.com/logos/azam-fc/azam-fc-logo-footylogos.svg",
+    "start_time": "2026-12-20T04:45:00+05:45",
+    "end_time": "2026-12-20T06:45:00+05:45"
+  },
+  {
+    "id": "football::basel-zurich::2026-12-19T23:30:00.000Z",
+    "league": "Swiss Super League",
+    "home_team": "Basel",
+    "home_flag": "https://assets.footylogos.com/logos/fc-basel/fc-basel-logo-footylogos.svg",
+    "away_team": "Zürich",
+    "away_flag": "https://assets.footylogos.com/logos/fc-zurich/fc-zurich-logo-footylogos.svg",
+    "start_time": "2026-12-20T05:15:00+05:45",
+    "end_time": "2026-12-20T07:15:00+05:45"
+  },
+  {
+    "id": "football::bochum-magdeburg::2026-12-19T23:30:00.000Z",
+    "league": "2. Bundesliga",
+    "home_team": "Bochum",
+    "home_flag": "https://assets.footylogos.com/logos/vfl-bochum/vfl-bochum-logo-footylogos.svg",
+    "away_team": "Magdeburg",
+    "away_flag": "https://assets.footylogos.com/logos/1-fc-magdeburg/1-fc-magdeburg-logo-footylogos.svg",
+    "start_time": "2026-12-20T05:15:00+05:45",
+    "end_time": "2026-12-20T07:15:00+05:45"
+  },
+  {
+    "id": "football::as-roma-juventus::2026-12-19T23:30:00.000Z",
+    "league": "Serie A",
+    "home_team": "AS Roma",
+    "home_flag": "https://assets.footylogos.com/logos/as-roma/as-roma-logo-footylogos.svg",
+    "away_team": "Juventus",
+    "away_flag": "https://assets.footylogos.com/logos/juventus/juventus-logo-footylogos.svg",
+    "start_time": "2026-12-20T05:30:00+05:45",
+    "end_time": "2026-12-20T07:30:00+05:45"
+  },
+  {
+    "id": "football::barcelona-real-sociedad::2026-12-20T00:00:00.000Z",
+    "league": "LaLiga",
+    "home_team": "Barcelona",
+    "home_flag": "https://assets.footylogos.com/logos/fc-barcelona/fc-barcelona-logo-footylogos.svg",
+    "away_team": "Real Sociedad",
+    "away_flag": "https://assets.footylogos.com/logos/real-sociedad/real-sociedad-logo-footylogos.svg",
+    "start_time": "2026-12-20T05:45:00+05:45",
+    "end_time": "2026-12-20T07:45:00+05:45"
+  },
+  {
+    "id": "football::heerenveen-utrecht::2026-12-20T00:00:00.000Z",
+    "league": "Eredivisie",
+    "home_team": "Utrecht",
+    "home_flag": "https://assets.footylogos.com/logos/fc-utrecht/fc-utrecht-logo-footylogos.svg",
+    "away_team": "Heerenveen",
+    "away_flag": "https://assets.footylogos.com/logos/sc-heerenveen/sc-heerenveen-logo-footylogos.svg",
+    "start_time": "2026-12-20T05:45:00+05:45",
+    "end_time": "2026-12-20T07:45:00+05:45"
+  },
+  {
+    "id": "football::paris-saint-germain-saint-pierre-milizac::2026-12-20T00:00:00.000Z",
+    "league": "Coupe de France",
+    "home_team": "Saint-Pierre Milizac",
+    "home_flag": "https://assets.footylogos.com/logos/saint-pierre-milizac/saint-pierre-milizac-logo-footylogos.svg",
+    "away_team": "Paris Saint-Germain",
+    "away_flag": "https://assets.footylogos.com/logos/paris-saint-germain/paris-saint-germain-logo-footylogos.svg",
+    "start_time": "2026-12-20T05:45:00+05:45",
+    "end_time": "2026-12-20T07:45:00+05:45"
+  },
+  {
+    "id": "football::arouca-casa-pia::2026-12-20T00:30:00.000Z",
+    "league": "Liga Portugal",
+    "home_team": "Arouca",
+    "home_flag": "https://assets.footylogos.com/logos/fc-arouca/fc-arouca-logo-footylogos.svg",
+    "away_team": "Casa Pia",
+    "away_flag": "https://assets.footylogos.com/logos/casa-pia/casa-pia-logo-footylogos.svg",
+    "start_time": "2026-12-20T06:15:00+05:45",
+    "end_time": "2026-12-20T08:15:00+05:45"
+  },
+  {
     "id": "american-football::buffalo-bills-chicago-bears::2026-12-20T01:30:00.000Z",
     "league": "NFL",
     "home_team": "Buffalo Bills",
@@ -908,6 +1238,36 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/4391/image",
     "start_time": "2026-12-20T07:20:00+05:45",
     "end_time": "2026-12-20T10:40:00+05:45"
+  },
+  {
+    "id": "cricket::australia-new-zealand::2026-12-20T02:00:00.000Z",
+    "league": "New Zealand Tour of Australia",
+    "home_team": "Australia",
+    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340400/340493.png",
+    "away_team": "New Zealand",
+    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
+    "start_time": "2026-12-20T08:00:00+05:45",
+    "end_time": "2026-12-20T15:20:00+05:45"
+  },
+  {
+    "id": "football::america-de-cali-once-caldas::2026-12-20T03:00:00.000Z",
+    "league": "Categoría Primera A",
+    "home_team": "Once Caldas",
+    "home_flag": "https://assets.footylogos.com/logos/once-caldas/once-caldas-logo-footylogos.svg",
+    "away_team": "América de Cali",
+    "away_flag": "https://assets.footylogos.com/logos/america-de-cali/america-de-cali-logo-footylogos.svg",
+    "start_time": "2026-12-20T08:45:00+05:45",
+    "end_time": "2026-12-20T10:45:00+05:45"
+  },
+  {
+    "id": "football::belgrano-river-plate::2026-12-20T03:00:00.000Z",
+    "league": "Primera División Argentina",
+    "home_team": "River Plate",
+    "home_flag": "https://assets.footylogos.com/logos/river-plate/river-plate-logo-footylogos.svg",
+    "away_team": "Belgrano",
+    "away_flag": "https://assets.footylogos.com/logos/ca-belgrano/ca-belgrano-logo-footylogos.svg",
+    "start_time": "2026-12-20T08:45:00+05:45",
+    "end_time": "2026-12-20T10:45:00+05:45"
   },
   {
     "id": "cricket::italy-jersey::2026-12-20T03:00:00.000Z",
