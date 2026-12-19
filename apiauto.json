@@ -40,16 +40,6 @@
     "end_time": "2026-12-19T18:00:00+05:45"
   },
   {
-    "id": "cricket::eng-sa::2026-12-19T08:00:00.000Z",
-    "league": "Basil D'Oliveira Trophy",
-    "home_team": "SA",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187747/image",
-    "away_team": "ENG",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187757/image",
-    "start_time": "2026-12-19T14:00:00+05:45",
-    "end_time": "2026-12-19T18:00:00+05:45"
-  },
-  {
     "id": "cricket::sydney-sixers-sydney-thunder::2026-12-19T08:00:00.000Z",
     "league": "Big Bash League",
     "home_team": "Sydney Thunder",
@@ -66,16 +56,6 @@
     "home_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776162/india.jpg",
     "away_team": "Sri Lanka",
     "away_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776254/sri-lanka.jpg",
-    "start_time": "2026-12-19T14:15:00+05:45",
-    "end_time": "2026-12-19T18:15:00+05:45"
-  },
-  {
-    "id": "cricket::six-thu::2026-12-19T08:30:00.000Z",
-    "league": "Big Bash League",
-    "home_team": "THU",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187758/image",
-    "away_team": "SIX",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187764/image",
     "start_time": "2026-12-19T14:15:00+05:45",
     "end_time": "2026-12-19T18:15:00+05:45"
   },
@@ -300,32 +280,12 @@
     "end_time": "2026-12-19T22:25:00+05:45"
   },
   {
-    "id": "football::1-fc-koln-1-fsv-mainz-05::2026-12-19T14:30:00.000Z",
-    "league": "Bundesliga",
-    "home_team": "1. FSV Mainz 05",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2556/image",
-    "away_team": "1. FC Köln",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2671/image",
-    "start_time": "2026-12-19T20:30:00+05:45",
-    "end_time": "2026-12-19T22:30:00+05:45"
-  },
-  {
     "id": "football::augsburg-paderborn::2026-12-19T14:30:00.000Z",
     "league": "Bundesliga",
     "home_team": "Augsburg",
     "home_flag": "https://img.sofascore.com/api/v1/team/2600/image",
     "away_team": "Paderborn",
     "away_flag": "https://img.sofascore.com/api/v1/team/2561/image",
-    "start_time": "2026-12-19T20:30:00+05:45",
-    "end_time": "2026-12-19T22:30:00+05:45"
-  },
-  {
-    "id": "football::bayer-04-leverkusen-eintracht-frankfurt::2026-12-19T14:30:00.000Z",
-    "league": "Bundesliga",
-    "home_team": "Bayer 04 Leverkusen",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2681/image",
-    "away_team": "Eintracht Frankfurt",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2674/image",
     "start_time": "2026-12-19T20:30:00+05:45",
     "end_time": "2026-12-19T22:30:00+05:45"
   },
@@ -340,32 +300,12 @@
     "end_time": "2026-12-19T22:30:00+05:45"
   },
   {
-    "id": "football::fc-augsburg-sc-paderborn-07::2026-12-19T14:30:00.000Z",
-    "league": "Bundesliga",
-    "home_team": "FC Augsburg",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2600/image",
-    "away_team": "SC Paderborn 07",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2561/image",
-    "start_time": "2026-12-19T20:30:00+05:45",
-    "end_time": "2026-12-19T22:30:00+05:45"
-  },
-  {
     "id": "football::frankfurt-leverkusen::2026-12-19T14:30:00.000Z",
     "league": "Bundesliga",
     "home_team": "Leverkusen",
     "home_flag": "https://img.sofascore.com/api/v1/team/2681/image",
     "away_team": "Frankfurt",
     "away_flag": "https://img.sofascore.com/api/v1/team/2674/image",
-    "start_time": "2026-12-19T20:30:00+05:45",
-    "end_time": "2026-12-19T22:30:00+05:45"
-  },
-  {
-    "id": "football::hamburger-sv-sv-07-elversberg::2026-12-19T14:30:00.000Z",
-    "league": "Bundesliga",
-    "home_team": "SV 07 Elversberg",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2598/image",
-    "away_team": "Hamburger SV",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2676/image",
     "start_time": "2026-12-19T20:30:00+05:45",
     "end_time": "2026-12-19T22:30:00+05:45"
   },
@@ -646,56 +586,6 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/2692/image",
     "away_team": "Como",
     "away_flag": "https://img.sofascore.com/api/v1/team/2704/image",
-    "start_time": "2026-12-19T23:00:00+05:45",
-    "end_time": "2026-12-20T01:00:00+05:45"
-  },
-  {
-    "id": "football::aj-auxerre-us-cosne::2026-12-19T17:00:00.000Z",
-    "league": "Coupe de France",
-    "home_team": "US Cosne",
-    "home_flag": "https://img.sofascore.com/api/v1/team/455451/image",
-    "away_team": "AJ Auxerre",
-    "away_flag": "https://img.sofascore.com/api/v1/team/1646/image",
-    "start_time": "2026-12-19T23:00:00+05:45",
-    "end_time": "2026-12-20T01:00:00+05:45"
-  },
-  {
-    "id": "football::chateaubriant-stade-brestois::2026-12-19T17:00:00.000Z",
-    "league": "Coupe de France",
-    "home_team": "Chateaubriant",
-    "home_flag": "https://img.sofascore.com/api/v1/team/6929/image",
-    "away_team": "Stade Brestois",
-    "away_flag": "https://img.sofascore.com/api/v1/team/1715/image",
-    "start_time": "2026-12-19T23:00:00+05:45",
-    "end_time": "2026-12-20T01:00:00+05:45"
-  },
-  {
-    "id": "football::fc-st-paul-en-jarez-troyes::2026-12-19T17:00:00.000Z",
-    "league": "Coupe de France",
-    "home_team": "FC St Paul en Jarez",
-    "home_flag": "https://img.sofascore.com/api/v1/team/1074340/image",
-    "away_team": "Troyes",
-    "away_flag": "https://img.sofascore.com/api/v1/team/1652/image",
-    "start_time": "2026-12-19T23:00:00+05:45",
-    "end_time": "2026-12-20T01:00:00+05:45"
-  },
-  {
-    "id": "football::lannion-le-mans::2026-12-19T17:00:00.000Z",
-    "league": "Coupe de France",
-    "home_team": "Lannion",
-    "home_flag": "https://img.sofascore.com/api/v1/team/304000/image",
-    "away_team": "Le Mans",
-    "away_flag": "https://img.sofascore.com/api/v1/team/1672/image",
-    "start_time": "2026-12-19T23:00:00+05:45",
-    "end_time": "2026-12-20T01:00:00+05:45"
-  },
-  {
-    "id": "football::le-havre-racing-club-de-france::2026-12-19T17:00:00.000Z",
-    "league": "Coupe de France",
-    "home_team": "Racing Club de France",
-    "home_flag": "https://img.sofascore.com/api/v1/team/271880/image",
-    "away_team": "Le Havre",
-    "away_flag": "https://img.sofascore.com/api/v1/team/1662/image",
     "start_time": "2026-12-19T23:00:00+05:45",
     "end_time": "2026-12-20T01:00:00+05:45"
   },
@@ -1438,6 +1328,16 @@
     "away_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776237/england.jpg",
     "start_time": "2026-12-20T13:45:00+05:45",
     "end_time": "2026-12-20T18:00:56+05:45"
+  },
+  {
+    "id": "cricket::eng-sa::2026-12-20T08:00:00.000Z",
+    "league": "Basil D'Oliveira Trophy",
+    "home_team": "SA",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187747/image",
+    "away_team": "ENG",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187757/image",
+    "start_time": "2026-12-20T14:00:00+05:45",
+    "end_time": "2026-12-20T18:00:00+05:45"
   },
   {
     "id": "cricket::hobart-hurricanes-perth-scorchers::2026-12-20T08:00:00.000Z",
