@@ -170,6 +170,16 @@
     "end_time": "2026-12-19T09:00:00+05:45"
   },
   {
+    "id": "cricket::australia-new-zealand::2026-12-19T00:30:00.000Z",
+    "league": "🏆Test Series",
+    "home_team": "Australia",
+    "home_flag": "https://aimages.willow.tv/teamLogos/australia.png",
+    "away_team": "New Zealand",
+    "away_flag": "https://aimages.willow.tv/teamLogos/newzealand.png",
+    "start_time": "2026-12-19T06:15:00+05:45",
+    "end_time": "2026-12-19T10:30:07+05:45"
+  },
+  {
     "id": "basketball::cavaliers-pistons::2026-12-19T00:30:00.000Z",
     "league": "NBA",
     "home_team": "Pistons",
@@ -208,16 +218,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
     "start_time": "2026-12-19T06:30:00+05:45",
     "end_time": "2026-12-19T10:30:00+05:45"
-  },
-  {
-    "id": "cricket::australia-new-zealand::2026-12-19T00:30:00.000Z",
-    "league": "Trans-Tasman Trophy",
-    "home_team": "Australia",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187746/image",
-    "away_team": "New Zealand",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
-    "start_time": "2026-12-19T06:30:07+05:45",
-    "end_time": "2026-12-19T10:30:07+05:45"
   },
   {
     "id": "american-football::byu-indiana::2026-12-19T01:00:00.000Z",
@@ -318,6 +318,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/72926/image",
     "start_time": "2026-12-19T12:00:00+05:45",
     "end_time": "2026-12-19T14:00:00+05:45"
+  },
+  {
+    "id": "cricket::bbl-2026-bbl-2026::2026-12-19T08:00:00.000Z",
+    "league": "🏆Big Bash League 2026",
+    "home_team": "BBL 2026",
+    "home_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
+    "away_team": "BBL 2026",
+    "away_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
+    "start_time": "2026-12-19T14:00:00+05:45",
+    "end_time": "2026-12-19T18:00:00+05:45"
   },
   {
     "id": "cricket::sydney-sixers-sydney-thunder::2026-12-19T08:00:00.000Z",
@@ -900,23 +910,23 @@
     "end_time": "2026-12-20T10:40:00+05:45"
   },
   {
-    "id": "cricket::italy-jersey::2026-12-20T04:00:00.000Z",
+    "id": "cricket::italy-jersey::2026-12-20T03:00:00.000Z",
     "league": "ICC Cricket World Cup Qualifier Play-off",
     "home_team": "Italy",
     "home_flag": "https://flagcdn.com/w160/it.png",
     "away_team": "Jersey",
     "away_flag": "https://flagcdn.com/w160/je.png",
-    "start_time": "2026-12-20T10:00:00+05:45",
+    "start_time": "2026-12-20T09:00:00+05:45",
     "end_time": "2026-12-20T18:00:00+05:45"
   },
   {
-    "id": "cricket::namibia-united-arab-emirates::2026-12-20T04:00:00.000Z",
+    "id": "cricket::namibia-united-arab-emirates::2026-12-20T03:00:00.000Z",
     "league": "ICC Cricket World Cup Qualifier Play-off",
     "home_team": "Namibia",
     "home_flag": "https://flagcdn.com/w160/na.png",
     "away_team": "United Arab Emirates",
     "away_flag": "https://flagcdn.com/w160/ae.png",
-    "start_time": "2026-12-20T10:00:00+05:45",
+    "start_time": "2026-12-20T09:00:00+05:45",
     "end_time": "2026-12-20T18:00:00+05:45"
   },
   {
@@ -980,13 +990,13 @@
     "end_time": "2026-12-20T19:30:00+05:45"
   },
   {
-    "id": "cricket::ilt-t20-ilt-t20::2026-12-20T14:30:00.000Z",
-    "league": "International League T20",
-    "home_team": "ILT T20",
+    "id": "cricket::ilt20-ilt20::2026-12-20T14:30:00.000Z",
+    "league": "🏆ILT20-FINAL",
+    "home_team": "ILT20",
     "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-    "away_team": "ILT T20",
+    "away_team": "ILT20",
     "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-    "start_time": "2026-12-20T20:30:15+05:45",
+    "start_time": "2026-12-20T20:15:00+05:45",
     "end_time": "2026-12-21T00:30:15+05:45"
   }
 ]
