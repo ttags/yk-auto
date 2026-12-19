@@ -220,16 +220,6 @@
     "end_time": "2026-12-19T20:30:00+05:45"
   },
   {
-    "id": "football::preston-north-end-swansea-city::2026-12-19T12:30:00.000Z",
-    "league": "Championship",
-    "home_team": "Swansea City",
-    "home_flag": "https://img.sofascore.com/api/v1/team/74/image",
-    "away_team": "Preston North End",
-    "away_flag": "https://img.sofascore.com/api/v1/team/21/image",
-    "start_time": "2026-12-19T18:30:00+05:45",
-    "end_time": "2026-12-19T20:30:00+05:45"
-  },
-  {
     "id": "football::preston-swansea::2026-12-19T12:30:00.000Z",
     "league": "Championship",
     "home_team": "Swansea",
@@ -318,6 +308,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/2690/image",
     "start_time": "2026-12-19T20:00:00+05:45",
     "end_time": "2026-12-19T22:00:00+05:45"
+  },
+  {
+    "id": "football::bundesliga-conference-bundesliga-conference::2026-12-19T14:30:00.000Z",
+    "league": "Bundesliga Conference",
+    "home_team": "Bundesliga Conference",
+    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+    "away_team": "Bundesliga Conference",
+    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+    "start_time": "2026-12-19T20:25:00+05:45",
+    "end_time": "2026-12-19T22:25:00+05:45"
   },
   {
     "id": "football::1-fc-koln-1-fsv-mainz-05::2026-12-19T14:30:00.000Z",
@@ -430,6 +430,16 @@
     "end_time": "2026-12-19T22:45:00+05:45"
   },
   {
+    "id": "football::barnet-grimsby::2026-12-19T15:00:00.000Z",
+    "league": "League Two",
+    "home_team": "Grimsby",
+    "home_flag": "https://img.sofascore.com/api/v1/team/18/image",
+    "away_team": "Barnet",
+    "away_flag": "https://img.sofascore.com/api/v1/team/77/image",
+    "start_time": "2026-12-19T21:00:00+05:45",
+    "end_time": "2026-12-19T23:00:00+05:45"
+  },
+  {
     "id": "football::blackburn-southampton::2026-12-19T15:00:00.000Z",
     "league": "Championship",
     "home_team": "Southampton",
@@ -486,6 +496,16 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/17/image",
     "away_team": "Hull",
     "away_flag": "https://img.sofascore.com/api/v1/team/96/image",
+    "start_time": "2026-12-19T21:00:00+05:45",
+    "end_time": "2026-12-19T23:00:00+05:45"
+  },
+  {
+    "id": "football::leicester-reading::2026-12-19T15:00:00.000Z",
+    "league": "League One",
+    "home_team": "Reading",
+    "home_flag": "https://img.sofascore.com/api/v1/team/28/image",
+    "away_team": "Leicester",
+    "away_flag": "https://img.sofascore.com/api/v1/team/31/image",
     "start_time": "2026-12-19T21:00:00+05:45",
     "end_time": "2026-12-19T23:00:00+05:45"
   },
@@ -1458,6 +1478,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/2934/image",
     "start_time": "2026-12-20T14:00:00+05:45",
     "end_time": "2026-12-20T16:00:00+05:45"
+  },
+  {
+    "id": "cricket::hur-sco::2026-12-20T08:30:00.000Z",
+    "league": "Big Bash League",
+    "home_team": "SCO",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187735/image",
+    "away_team": "HUR",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187759/image",
+    "start_time": "2026-12-20T14:15:00+05:45",
+    "end_time": "2026-12-20T18:15:00+05:45"
   },
   {
     "id": "cricket::ind-u19-sl-u19::2026-12-20T08:30:00.000Z",
