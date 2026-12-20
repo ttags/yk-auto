@@ -90,16 +90,6 @@
     "end_time": "2026-12-20T16:00:00+05:45"
   },
   {
-    "id": "cricket::ind-u19-sl-u19::2026-12-20T08:30:00.000Z",
-    "league": "Women's U19 Asia Cup",
-    "home_team": "IND-U19",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187765/image",
-    "away_team": "SL-U19",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187806/image",
-    "start_time": "2026-12-20T14:30:00+05:45",
-    "end_time": "2026-12-20T18:30:00+05:45"
-  },
-  {
     "id": "football::corum-belediyespor-genclerbirligi::2026-12-20T10:30:00.000Z",
     "league": "1. Lig",
     "home_team": "Gençlerbirliği",
@@ -138,16 +128,6 @@
     "away_flag": "https://assets.footylogos.com/logos/ado-den-haag/ado-den-haag-logo-footylogos.svg",
     "start_time": "2026-12-20T17:00:00+05:45",
     "end_time": "2026-12-20T19:00:00+05:45"
-  },
-  {
-    "id": "football::ado-den-haag-nec-nijmegen::2026-12-20T11:30:00.000Z",
-    "league": "VriendenLoterij Eredivisie",
-    "home_team": "NEC Nijmegen",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2962/image",
-    "away_team": "ADO Den Haag",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2966/image",
-    "start_time": "2026-12-20T17:15:00+05:45",
-    "end_time": "2026-12-20T19:15:00+05:45"
   },
   {
     "id": "football::ado-nec::2026-12-20T11:30:00.000Z",
