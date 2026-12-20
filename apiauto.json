@@ -57,7 +57,7 @@
     "away_team": "England",
     "away_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776237/england.jpg",
     "start_time": "2026-12-20T13:45:00+05:45",
-    "end_time": "2026-12-20T18:00:56+05:45"
+    "end_time": "2026-12-20T17:45:00+05:45"
   },
   {
     "id": "cricket::eng-sa::2026-12-20T08:00:00.000Z",
@@ -180,32 +180,12 @@
     "end_time": "2026-12-20T20:00:00+05:45"
   },
   {
-    "id": "football::1-fc-heidenheim-eintracht-braunschweig::2026-12-20T12:30:00.000Z",
-    "league": "2. Bundesliga",
-    "home_team": "1. FC Heidenheim",
-    "home_flag": "https://img.sofascore.com/api/v1/team/5885/image",
-    "away_team": "Eintracht Braunschweig",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2557/image",
-    "start_time": "2026-12-20T18:30:00+05:45",
-    "end_time": "2026-12-20T20:30:00+05:45"
-  },
-  {
     "id": "football::braunschweig-heidenheim::2026-12-20T12:30:00.000Z",
     "league": "2. Bundesliga",
     "home_team": "Heidenheim",
     "home_flag": "https://img.sofascore.com/api/v1/team/5885/image",
     "away_team": "Braunschweig",
     "away_flag": "https://img.sofascore.com/api/v1/team/2557/image",
-    "start_time": "2026-12-20T18:30:00+05:45",
-    "end_time": "2026-12-20T20:30:00+05:45"
-  },
-  {
-    "id": "football::darmstadt-98-spvgg-greuther-furth::2026-12-20T12:30:00.000Z",
-    "league": "2. Bundesliga",
-    "home_team": "Darmstadt 98",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2576/image",
-    "away_team": "SpVgg Greuther Fürth",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2551/image",
     "start_time": "2026-12-20T18:30:00+05:45",
     "end_time": "2026-12-20T20:30:00+05:45"
   },
