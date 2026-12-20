@@ -250,16 +250,6 @@
     "end_time": "2026-12-20T08:15:00+05:45"
   },
   {
-    "id": "cricket::aus-nz::2026-12-20T00:30:00.000Z",
-    "league": "Trans-Tasman Trophy",
-    "home_team": "AUS",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187746/image",
-    "away_team": "NZ",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
-    "start_time": "2026-12-20T06:30:00+05:45",
-    "end_time": "2026-12-20T10:30:00+05:45"
-  },
-  {
     "id": "cricket::australia-new-zealand::2026-12-20T02:00:00.000Z",
     "league": "New Zealand Tour of Australia",
     "home_team": "Australia",
@@ -360,16 +350,6 @@
     "end_time": "2026-12-20T16:00:00+05:45"
   },
   {
-    "id": "cricket::hur-sco::2026-12-20T08:30:00.000Z",
-    "league": "Big Bash League",
-    "home_team": "SCO",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187735/image",
-    "away_team": "HUR",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187759/image",
-    "start_time": "2026-12-20T14:15:00+05:45",
-    "end_time": "2026-12-20T18:15:00+05:45"
-  },
-  {
     "id": "cricket::ind-u19-sl-u19::2026-12-20T08:30:00.000Z",
     "league": "Women's U19 Asia Cup",
     "home_team": "IND-U19",
@@ -378,16 +358,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/187806/image",
     "start_time": "2026-12-20T14:30:00+05:45",
     "end_time": "2026-12-20T18:30:00+05:45"
-  },
-  {
-    "id": "cricket::asia-cup-asia-cup::2026-12-20T08:30:00.000Z",
-    "league": "Women's U19 Asia Cup",
-    "home_team": "Asia Cup",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-    "away_team": "Asia Cup",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-    "start_time": "2026-12-20T14:30:13+05:45",
-    "end_time": "2026-12-20T18:30:13+05:45"
   },
   {
     "id": "football::corum-belediyespor-genclerbirligi::2026-12-20T10:30:00.000Z",
@@ -1590,6 +1560,16 @@
     "end_time": "2026-12-21T08:30:00+05:45"
   },
   {
+    "id": "cricket::aus-nz::2026-12-21T00:30:00.000Z",
+    "league": "Trans-Tasman Trophy",
+    "home_team": "AUS",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187746/image",
+    "away_team": "NZ",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
+    "start_time": "2026-12-21T06:30:00+05:45",
+    "end_time": "2026-12-21T10:30:00+05:45"
+  },
+  {
     "id": "cricket::australia-new-zealand::2026-12-21T00:30:00.000Z",
     "league": "Trans-Tasman Trophy",
     "home_team": "Australia",
@@ -1698,5 +1678,15 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/5966/image",
     "start_time": "2026-12-21T14:00:00+05:45",
     "end_time": "2026-12-21T16:00:00+05:45"
+  },
+  {
+    "id": "cricket::hea-sta::2026-12-21T08:30:00.000Z",
+    "league": "Big Bash League",
+    "home_team": "STA",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187762/image",
+    "away_team": "HEA",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187736/image",
+    "start_time": "2026-12-21T14:15:00+05:45",
+    "end_time": "2026-12-21T18:15:00+05:45"
   }
 ]
