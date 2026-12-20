@@ -20,6 +20,16 @@
     "end_time": "2026-12-20T15:20:00+05:45"
   },
   {
+    "id": "cricket::canada-uganda::2026-12-20T03:00:00.000Z",
+    "league": "🏆CWC Qualifier Playoff 2026",
+    "home_team": "Canada",
+    "home_flag": "https://aimages.willow.tv/teamLogos/canada.png",
+    "away_team": "Uganda",
+    "away_flag": "https://aimages.willow.tv/teamLogos/uganda.png",
+    "start_time": "2026-12-20T09:00:00+05:45",
+    "end_time": "2026-12-20T13:00:00+05:45"
+  },
+  {
     "id": "cricket::italy-jersey::2026-12-20T03:00:00.000Z",
     "league": "ICC Cricket World Cup Qualifier Play-off",
     "home_team": "Italy",
@@ -1358,6 +1368,16 @@
     "away_flag": "https://flagcdn.com/w160/kw.png",
     "start_time": "2026-12-21T09:00:00+05:45",
     "end_time": "2026-12-21T17:00:00+05:45"
+  },
+  {
+    "id": "cricket::bbl-2026-bbl-2026::2026-12-21T08:00:00.000Z",
+    "league": "🏆Big Bash League 2026",
+    "home_team": "BBL 2026",
+    "home_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
+    "away_team": "BBL 2026",
+    "away_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
+    "start_time": "2026-12-21T14:00:00+05:45",
+    "end_time": "2026-12-21T18:00:00+05:45"
   },
   {
     "id": "cricket::brisbane-heat-melbourne-stars::2026-12-21T08:00:00.000Z",
