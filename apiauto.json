@@ -150,16 +150,6 @@
     "end_time": "2026-12-20T19:30:00+05:45"
   },
   {
-    "id": "football::isl-isl::2026-12-20T11:30:00.000Z",
-    "league": "Indian Super League",
-    "home_team": "ISL",
-    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-    "away_team": "ISL",
-    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-    "start_time": "2026-12-20T17:30:00+05:45",
-    "end_time": "2026-12-20T19:30:00+05:45"
-  },
-  {
     "id": "football::aberdeen-celtic::2026-12-20T12:00:00.000Z",
     "league": "Scottish Premiership",
     "home_team": "Aberdeen",
@@ -436,6 +426,16 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/14/image",
     "away_team": "Everton",
     "away_flag": "https://img.sofascore.com/api/v1/team/48/image",
+    "start_time": "2026-12-20T20:00:00+05:45",
+    "end_time": "2026-12-20T22:00:00+05:45"
+  },
+  {
+    "id": "football::isl-isl::2026-12-20T14:00:00.000Z",
+    "league": "Indian Super League",
+    "home_team": "ISL",
+    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+    "away_team": "ISL",
+    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
     "start_time": "2026-12-20T20:00:00+05:45",
     "end_time": "2026-12-20T22:00:00+05:45"
   },
