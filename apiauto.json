@@ -500,16 +500,6 @@
     "end_time": "2026-12-21T00:00:00+05:45"
   },
   {
-    "id": "football::cd-tenerife-real-oviedo::2026-12-20T15:30:00.000Z",
-    "league": "LaLiga 2",
-    "home_team": "CD Tenerife",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2822/image",
-    "away_team": "Real Oviedo",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2851/image",
-    "start_time": "2026-12-20T21:15:00+05:45",
-    "end_time": "2026-12-20T23:15:00+05:45"
-  },
-  {
     "id": "football::oviedo-tenerife::2026-12-20T15:30:00.000Z",
     "league": "LaLiga 2",
     "home_team": "Tenerife",
