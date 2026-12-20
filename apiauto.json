@@ -80,16 +80,6 @@
     "end_time": "2026-12-20T03:15:00+05:45"
   },
   {
-    "id": "football::as-roma-juventus::2026-12-19T19:30:00.000Z",
-    "league": "Serie A",
-    "home_team": "AS Roma",
-    "home_flag": "https://img.singhs.com.np/team/8686.png",
-    "away_team": "Juventus",
-    "away_flag": "https://img.singhs.com.np/team/9885.png",
-    "start_time": "2026-12-20T01:30:00+05:45",
-    "end_time": "2026-12-20T03:30:00+05:45"
-  },
-  {
     "id": "football::bochum-magdeburg::2026-12-19T19:30:00.000Z",
     "league": "2. Bundesliga",
     "home_team": "Bochum",
@@ -100,32 +90,12 @@
     "end_time": "2026-12-20T03:30:00+05:45"
   },
   {
-    "id": "football::barcelona-real-sociedad::2026-12-19T20:00:00.000Z",
-    "league": "LaLiga",
-    "home_team": "Barcelona",
-    "home_flag": "https://img.singhs.com.np/team/8634.png",
-    "away_team": "Real Sociedad",
-    "away_flag": "https://img.singhs.com.np/team/8560.png",
-    "start_time": "2026-12-20T01:45:00+05:45",
-    "end_time": "2026-12-20T04:00:00+05:45"
-  },
-  {
     "id": "football::juventus-roma::2026-12-19T20:00:00.000Z",
     "league": "Serie A",
     "home_team": "Roma",
     "home_flag": "https://img.sofascore.com/api/v1/team/2702/image",
     "away_team": "Juventus",
     "away_flag": "https://img.sofascore.com/api/v1/team/2687/image",
-    "start_time": "2026-12-20T01:45:00+05:45",
-    "end_time": "2026-12-20T03:45:00+05:45"
-  },
-  {
-    "id": "football::paris-saint-germain-saint-pierre-milizac::2026-12-19T20:00:00.000Z",
-    "league": "Coupe de France",
-    "home_team": "Saint Pierre Milizac",
-    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/1103615.png",
-    "away_team": "Paris Saint-Germain",
-    "away_flag": "https://img.singhs.com.np/team/9847.png",
     "start_time": "2026-12-20T01:45:00+05:45",
     "end_time": "2026-12-20T03:45:00+05:45"
   },
@@ -146,6 +116,16 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/2858/image",
     "away_team": "Valladolid",
     "away_flag": "https://img.sofascore.com/api/v1/team/2831/image",
+    "start_time": "2026-12-20T02:00:00+05:45",
+    "end_time": "2026-12-20T04:00:00+05:45"
+  },
+  {
+    "id": "football::barcelona-real-sociedad::2026-12-19T20:00:00.000Z",
+    "league": "LaLiga",
+    "home_team": "Barcelona",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2817/image",
+    "away_team": "Real Sociedad",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2824/image",
     "start_time": "2026-12-20T02:00:00+05:45",
     "end_time": "2026-12-20T04:00:00+05:45"
   },
@@ -850,6 +830,16 @@
     "end_time": "2026-12-20T21:45:00+05:45"
   },
   {
+    "id": "football::everton-nottingham::2026-12-20T14:00:00.000Z",
+    "league": "Premier League",
+    "home_team": "Nottingham",
+    "home_flag": "https://img.singhs.com.np/team/10203.png",
+    "away_team": "Everton",
+    "away_flag": "https://img.singhs.com.np/team/8668.png",
+    "start_time": "2026-12-20T19:45:00+05:45",
+    "end_time": "2026-12-20T22:00:00+05:45"
+  },
+  {
     "id": "football::lille-valenciennes::2026-12-20T14:00:00.000Z",
     "league": "Coupe de France",
     "home_team": "Valenciennes",
@@ -920,16 +910,6 @@
     "end_time": "2026-12-20T22:00:00+05:45"
   },
   {
-    "id": "football::everton-nottingham-forest::2026-12-20T14:00:00.000Z",
-    "league": "Premier League",
-    "home_team": "Nottingham Forest",
-    "home_flag": "https://img.sofascore.com/api/v1/team/14/image",
-    "away_team": "Everton",
-    "away_flag": "https://img.sofascore.com/api/v1/team/48/image",
-    "start_time": "2026-12-20T20:00:00+05:45",
-    "end_time": "2026-12-20T22:00:00+05:45"
-  },
-  {
     "id": "football::monza-venezia::2026-12-20T14:00:00.000Z",
     "league": "Serie A",
     "home_team": "Venezia",
@@ -960,13 +940,13 @@
     "end_time": "2026-12-20T22:30:00+05:45"
   },
   {
-    "id": "football::atletico-madrid-celta-vigo::2026-12-20T15:30:00.000Z",
+    "id": "football::atletico-madrid-celta-de-vigo::2026-12-20T15:00:00.000Z",
     "league": "LaLiga",
-    "home_team": "Celta Vigo",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2821/image",
+    "home_team": "Celta de Vigo",
+    "home_flag": "https://img.singhs.com.np/team/9910.png",
     "away_team": "Atlético Madrid",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2836/image",
-    "start_time": "2026-12-20T21:15:00+05:45",
+    "away_flag": "https://img.singhs.com.np/team/9906.png",
+    "start_time": "2026-12-20T21:00:00+05:45",
     "end_time": "2026-12-20T23:15:00+05:45"
   },
   {
@@ -991,12 +971,12 @@
   },
   {
     "id": "football::al-kholood-al-nassr::2026-12-20T16:00:00.000Z",
-    "league": "Saudi Super Cup",
+    "league": "Super Cup",
     "home_team": "Al-Nassr",
-    "home_flag": "https://img.sofascore.com/api/v1/team/23400/image",
-    "away_team": "Al-Kholood",
-    "away_flag": "https://img.sofascore.com/api/v1/team/269199/image",
-    "start_time": "2026-12-20T22:00:00+05:45",
+    "home_flag": "https://img.singhs.com.np/team/101918.png",
+    "away_team": "Al Kholood",
+    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/1523706.png",
+    "start_time": "2026-12-20T21:45:00+05:45",
     "end_time": "2026-12-21T00:00:00+05:45"
   },
   {
@@ -1010,22 +990,22 @@
     "end_time": "2026-12-21T00:00:00+05:45"
   },
   {
+    "id": "football::arsenal-manchester-united::2026-12-20T16:30:00.000Z",
+    "league": "Premier League",
+    "home_team": "Arsenal",
+    "home_flag": "https://img.singhs.com.np/team/9825.png",
+    "away_team": "Manchester United",
+    "away_flag": "https://img.singhs.com.np/team/10260.png",
+    "start_time": "2026-12-20T22:15:00+05:45",
+    "end_time": "2026-12-21T00:30:00+05:45"
+  },
+  {
     "id": "football::1-fc-union-berlin-tsg-hoffenheim::2026-12-20T16:30:00.000Z",
     "league": "Bundesliga",
     "home_team": "1. FC Union Berlin",
     "home_flag": "https://img.sofascore.com/api/v1/team/2547/image",
     "away_team": "TSG Hoffenheim",
     "away_flag": "https://img.sofascore.com/api/v1/team/2569/image",
-    "start_time": "2026-12-20T22:30:00+05:45",
-    "end_time": "2026-12-21T00:30:00+05:45"
-  },
-  {
-    "id": "football::arsenal-manchester-united::2026-12-20T16:30:00.000Z",
-    "league": "Premier League",
-    "home_team": "Arsenal",
-    "home_flag": "https://img.sofascore.com/api/v1/team/42/image",
-    "away_team": "Manchester United",
-    "away_flag": "https://img.sofascore.com/api/v1/team/35/image",
     "start_time": "2026-12-20T22:30:00+05:45",
     "end_time": "2026-12-21T00:30:00+05:45"
   },
@@ -1100,14 +1080,24 @@
     "end_time": "2026-12-21T03:00:00+05:45"
   },
   {
-    "id": "football::atalanta-ssc-napoli::2026-12-20T20:00:00.000Z",
+    "id": "football::atalanta-napoli::2026-12-20T19:30:00.000Z",
     "league": "Serie A",
     "home_team": "Atalanta",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2686/image",
-    "away_team": "SSC Napoli",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2714/image",
-    "start_time": "2026-12-21T01:45:00+05:45",
+    "home_flag": "https://img.singhs.com.np/team/8524.png",
+    "away_team": "Napoli",
+    "away_flag": "https://img.singhs.com.np/team/9875.png",
+    "start_time": "2026-12-21T01:30:00+05:45",
     "end_time": "2026-12-21T03:45:00+05:45"
+  },
+  {
+    "id": "football::deportivo-a-coruna-real-madrid::2026-12-20T20:00:00.000Z",
+    "league": "LaLiga",
+    "home_team": "Deportivo A Coruña",
+    "home_flag": "https://img.singhs.com.np/team/9783.png",
+    "away_team": "Real Madrid",
+    "away_flag": "https://img.singhs.com.np/team/8633.png",
+    "start_time": "2026-12-21T01:45:00+05:45",
+    "end_time": "2026-12-21T04:00:00+05:45"
   },
   {
     "id": "football::cd-castellon-granada::2026-12-20T20:00:00.000Z",
@@ -1116,16 +1106,6 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/5067/image",
     "away_team": "Granada",
     "away_flag": "https://img.sofascore.com/api/v1/team/33779/image",
-    "start_time": "2026-12-21T02:00:00+05:45",
-    "end_time": "2026-12-21T04:00:00+05:45"
-  },
-  {
-    "id": "football::deportivo-de-a-coruna-real-madrid::2026-12-20T20:00:00.000Z",
-    "league": "LaLiga",
-    "home_team": "Deportivo de A Coruña",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2832/image",
-    "away_team": "Real Madrid",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2829/image",
     "start_time": "2026-12-21T02:00:00+05:45",
     "end_time": "2026-12-21T04:00:00+05:45"
   },
