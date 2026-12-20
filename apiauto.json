@@ -520,6 +520,16 @@
     "end_time": "2026-12-21T00:30:00+05:45"
   },
   {
+    "id": "cricket::al-kholood-al-nassr::2026-12-20T16:00:00.000Z",
+    "league": "🏆Saudi Pro League",
+    "home_team": "Al Nassr",
+    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/101918.png",
+    "away_team": "Al Kholood",
+    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/1523706.png",
+    "start_time": "2026-12-20T21:45:00+05:45",
+    "end_time": "2026-12-21T01:45:00+05:45"
+  },
+  {
     "id": "football::afc-ajax-go-ahead-eagles::2026-12-20T16:00:00.000Z",
     "league": "VriendenLoterij Eredivisie",
     "home_team": "Go Ahead Eagles",
