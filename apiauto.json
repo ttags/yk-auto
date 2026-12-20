@@ -583,11 +583,11 @@
     "id": "football::arsenal-manchester-united::2026-12-20T16:30:00.000Z",
     "league": "Premier League",
     "home_team": "Arsenal",
-    "home_flag": "https://img.singhs.com.np/team/9825.png",
+    "home_flag": "https://assets.footylogos.com/logos/arsenal/arsenal-logo-footylogos.svg",
     "away_team": "Manchester United",
-    "away_flag": "https://img.singhs.com.np/team/10260.png",
+    "away_flag": "https://assets.footylogos.com/logos/manchester-united/manchester-united-logo-footylogos.svg",
     "start_time": "2026-12-20T22:15:00+05:45",
-    "end_time": "2026-12-21T00:30:00+05:45"
+    "end_time": "2026-12-21T00:45:00+05:45"
   },
   {
     "id": "football::1-fc-union-berlin-tsg-hoffenheim::2026-12-20T16:30:00.000Z",
@@ -908,16 +908,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/2527/image",
     "start_time": "2026-12-21T00:30:00+05:45",
     "end_time": "2026-12-21T02:30:00+05:45"
-  },
-  {
-    "id": "football::arsenal-manchester-united::2026-12-20T19:00:00.000Z",
-    "league": "Premier League",
-    "home_team": "Arsenal",
-    "home_flag": "https://assets.footylogos.com/logos/arsenal/arsenal-logo-footylogos.svg",
-    "away_team": "Manchester United",
-    "away_flag": "https://assets.footylogos.com/logos/manchester-united/manchester-united-logo-footylogos.svg",
-    "start_time": "2026-12-21T00:45:00+05:45",
-    "end_time": "2026-12-21T02:45:00+05:45"
   },
   {
     "id": "football::hoffenheim-union-berlin::2026-12-20T19:00:00.000Z",
