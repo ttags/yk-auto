@@ -200,16 +200,6 @@
     "end_time": "2026-12-21T02:15:00+05:45"
   },
   {
-    "id": "football::borussia-m-gladbach-fc-schalke-04::2026-12-20T18:30:00.000Z",
-    "league": "Bundesliga",
-    "home_team": "FC Schalke 04",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2530/image",
-    "away_team": "Borussia M'gladbach",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2527/image",
-    "start_time": "2026-12-21T00:30:00+05:45",
-    "end_time": "2026-12-21T02:30:00+05:45"
-  },
-  {
     "id": "football::m-gladbach-schalke::2026-12-20T18:30:00.000Z",
     "league": "Bundesliga",
     "home_team": "Schalke",
@@ -570,6 +560,16 @@
     "end_time": "2026-12-21T08:30:00+05:45"
   },
   {
+    "id": "cricket::australia-new-zealand::2026-12-21T00:30:00.000Z",
+    "league": "New Zealand tour of Australia, 2026-27",
+    "home_team": "Australia",
+    "home_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776202/australia.jpg",
+    "away_team": "New Zealand",
+    "away_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776333/new-zealand.jpg",
+    "start_time": "2026-12-21T06:15:00+05:45",
+    "end_time": "2026-12-21T10:30:18+05:45"
+  },
+  {
     "id": "cricket::aus-nz::2026-12-21T00:30:00.000Z",
     "league": "Trans-Tasman Trophy",
     "home_team": "AUS",
@@ -578,16 +578,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
     "start_time": "2026-12-21T06:30:00+05:45",
     "end_time": "2026-12-21T10:30:00+05:45"
-  },
-  {
-    "id": "cricket::australia-new-zealand::2026-12-21T00:30:00.000Z",
-    "league": "Trans-Tasman Trophy",
-    "home_team": "Australia",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187746/image",
-    "away_team": "New Zealand",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
-    "start_time": "2026-12-21T06:30:18+05:45",
-    "end_time": "2026-12-21T10:30:18+05:45"
   },
   {
     "id": "basketball::bucks-warriors::2026-12-21T01:00:00.000Z",
@@ -668,6 +658,16 @@
     "away_flag": "https://flagcdn.com/w160/kw.png",
     "start_time": "2026-12-21T09:00:00+05:45",
     "end_time": "2026-12-21T17:00:00+05:45"
+  },
+  {
+    "id": "cricket::england-lions-south-africa-a::2026-12-21T08:00:00.000Z",
+    "league": "England Lions tour of South Africa, 2026",
+    "home_team": "South Africa A",
+    "home_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776296/south-africa-a.jpg",
+    "away_team": "England Lions",
+    "away_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776239/england-lions.jpg",
+    "start_time": "2026-12-21T13:45:00+05:45",
+    "end_time": "2026-12-21T17:45:00+05:45"
   },
   {
     "id": "cricket::bbl-2026-bbl-2026::2026-12-21T08:00:00.000Z",
@@ -841,11 +841,11 @@
   },
   {
     "id": "cricket::india-sri-lanka::2026-12-22T13:30:00.000Z",
-    "league": "🏆T20I Series",
+    "league": "Sri Lanka tour of India, 2026",
     "home_team": "India",
-    "home_flag": "https://aimages.willow.tv/teamLogos/india.png",
+    "home_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776162/india.jpg",
     "away_team": "Sri Lanka",
-    "away_flag": "https://aimages.willow.tv/teamLogos/srilanka.png",
+    "away_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776254/sri-lanka.jpg",
     "start_time": "2026-12-22T19:15:00+05:45",
     "end_time": "2026-12-22T23:30:45+05:45"
   },
