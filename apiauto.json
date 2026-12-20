@@ -340,16 +340,6 @@
     "end_time": "2026-12-20T22:00:00+05:45"
   },
   {
-    "id": "football::brighton-hove-albion-ipswich-town::2026-12-20T14:00:00.000Z",
-    "league": "Premier League",
-    "home_team": "Brighton & Hove Albion",
-    "home_flag": "https://assets.footylogos.com/logos/brighton-and-hove-albion/brighton-and-hove-albion-logo-footylogos.svg",
-    "away_team": "Ipswich Town",
-    "away_flag": "https://assets.footylogos.com/logos/ipswich-town/ipswich-town-logo-footylogos.svg",
-    "start_time": "2026-12-20T20:00:00+05:45",
-    "end_time": "2026-12-20T22:45:00+05:45"
-  },
-  {
     "id": "football::brighton-ipswich::2026-12-20T14:00:00.000Z",
     "league": "Premier League",
     "home_team": "Brighton",
@@ -478,6 +468,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/273547/image",
     "start_time": "2026-12-20T20:30:00+05:45",
     "end_time": "2026-12-20T22:30:00+05:45"
+  },
+  {
+    "id": "football::brighton-hove-albion-ipswich-town::2026-12-20T15:00:00.000Z",
+    "league": "Premier League",
+    "home_team": "Brighton & Hove Albion",
+    "home_flag": "https://assets.footylogos.com/logos/brighton-and-hove-albion/brighton-and-hove-albion-logo-footylogos.svg",
+    "away_team": "Ipswich Town",
+    "away_flag": "https://assets.footylogos.com/logos/ipswich-town/ipswich-town-logo-footylogos.svg",
+    "start_time": "2026-12-20T20:45:00+05:45",
+    "end_time": "2026-12-20T22:45:00+05:45"
   },
   {
     "id": "football::atletico-madrid-celta-de-vigo::2026-12-20T15:00:00.000Z",
