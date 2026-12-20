@@ -290,16 +290,6 @@
     "end_time": "2026-12-20T07:20:00+05:45"
   },
   {
-    "id": "american-football::philadelphia-eagles-seattle-seahawks::2026-12-19T22:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Philadelphia Eagles",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4428/image",
-    "away_team": "Seattle Seahawks",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4430/image",
-    "start_time": "2026-12-20T04:00:00+05:45",
-    "end_time": "2026-12-20T07:20:00+05:45"
-  },
-  {
     "id": "football::azam-far-rabat::2026-12-19T23:00:00.000Z",
     "league": "CAF Confederation Cup",
     "home_team": "FAR Rabat",
