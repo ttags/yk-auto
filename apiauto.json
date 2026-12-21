@@ -300,16 +300,6 @@
     "end_time": "2026-12-21T05:30:00+05:45"
   },
   {
-    "id": "american-football::arizona-cardinals-new-york-jets::2026-12-20T21:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Arizona Cardinals",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4412/image",
-    "away_team": "New York Jets",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4427/image",
-    "start_time": "2026-12-21T03:05:00+05:45",
-    "end_time": "2026-12-21T06:25:00+05:45"
-  },
-  {
     "id": "american-football::cardinals-jets::2026-12-20T21:00:00.000Z",
     "league": "NFL",
     "home_team": "Cardinals",
@@ -346,26 +336,6 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/4387/image",
     "away_team": "Cowboys",
     "away_flag": "https://img.sofascore.com/api/v1/team/4392/image",
-    "start_time": "2026-12-21T03:25:00+05:45",
-    "end_time": "2026-12-21T06:45:00+05:45"
-  },
-  {
-    "id": "american-football::dallas-cowboys-los-angeles-rams::2026-12-20T21:30:00.000Z",
-    "league": "NFL",
-    "home_team": "Los Angeles Rams",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4387/image",
-    "away_team": "Dallas Cowboys",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4392/image",
-    "start_time": "2026-12-21T03:25:00+05:45",
-    "end_time": "2026-12-21T06:45:00+05:45"
-  },
-  {
-    "id": "american-football::denver-broncos-las-vegas-raiders::2026-12-20T21:30:00.000Z",
-    "league": "NFL",
-    "home_team": "Las Vegas Raiders",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4390/image",
-    "away_team": "Denver Broncos",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4418/image",
     "start_time": "2026-12-21T03:25:00+05:45",
     "end_time": "2026-12-21T06:45:00+05:45"
   },
