@@ -50,26 +50,6 @@
     "end_time": "2026-12-21T03:15:00+05:45"
   },
   {
-    "id": "football::atalanta-napoli::2026-12-20T19:30:00.000Z",
-    "league": "Serie A",
-    "home_team": "Atalanta",
-    "home_flag": "https://img.singhs.com.np/team/8524.png",
-    "away_team": "Napoli",
-    "away_flag": "https://img.singhs.com.np/team/9875.png",
-    "start_time": "2026-12-21T01:30:00+05:45",
-    "end_time": "2026-12-21T03:30:00+05:45"
-  },
-  {
-    "id": "football::deportivo-a-coruna-real-madrid::2026-12-20T20:00:00.000Z",
-    "league": "LaLiga",
-    "home_team": "Deportivo A Coruña",
-    "home_flag": "https://img.singhs.com.np/team/9783.png",
-    "away_team": "Real Madrid",
-    "away_flag": "https://img.singhs.com.np/team/8633.png",
-    "start_time": "2026-12-21T01:45:00+05:45",
-    "end_time": "2026-12-21T03:45:00+05:45"
-  },
-  {
     "id": "football::deportivo-alaves-elche::2026-12-20T20:00:00.000Z",
     "league": "LaLiga",
     "home_team": "Deportivo Alavés",
@@ -247,7 +227,7 @@
     "away_team": "Brisbane Heat",
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313466.logo.png",
     "start_time": "2026-12-21T14:00:00+05:45",
-    "end_time": "2026-12-21T18:15:00+05:45"
+    "end_time": "2026-12-21T18:00:00+05:45"
   },
   {
     "id": "football::central-coast-macarthur::2026-12-21T08:00:00.000Z",
@@ -258,16 +238,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/5966/image",
     "start_time": "2026-12-21T14:00:00+05:45",
     "end_time": "2026-12-21T16:00:00+05:45"
-  },
-  {
-    "id": "cricket::hea-sta::2026-12-21T08:30:00.000Z",
-    "league": "Big Bash League",
-    "home_team": "STA",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187762/image",
-    "away_team": "HEA",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187736/image",
-    "start_time": "2026-12-21T14:15:00+05:45",
-    "end_time": "2026-12-21T18:15:00+05:45"
   },
   {
     "id": "football::isl-isl::2026-12-21T14:00:00.000Z",
@@ -310,13 +280,13 @@
     "end_time": "2026-12-22T01:00:00+05:45"
   },
   {
-    "id": "football::benfica-rio-ave::2026-12-21T19:00:00.000Z",
-    "league": "Liga Portugal Betclic",
+    "id": "football::benfica-rio-ave::2026-12-21T18:30:00.000Z",
+    "league": "Liga Portugal",
     "home_team": "Rio Ave",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3036/image",
+    "home_flag": "https://img.singhs.com.np/team/7841.png",
     "away_team": "Benfica",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3006/image",
-    "start_time": "2026-12-22T00:45:00+05:45",
+    "away_flag": "https://img.singhs.com.np/team/9772.png",
+    "start_time": "2026-12-22T00:30:00+05:45",
     "end_time": "2026-12-22T02:45:00+05:45"
   },
   {
@@ -333,30 +303,30 @@
     "id": "football::aston-villa-chelsea::2026-12-21T20:00:00.000Z",
     "league": "Premier League",
     "home_team": "Chelsea",
-    "home_flag": "https://img.sofascore.com/api/v1/team/38/image",
+    "home_flag": "https://img.singhs.com.np/team/8455.png",
     "away_team": "Aston Villa",
-    "away_flag": "https://img.sofascore.com/api/v1/team/40/image",
-    "start_time": "2026-12-22T02:00:00+05:45",
+    "away_flag": "https://img.singhs.com.np/team/10252.png",
+    "start_time": "2026-12-22T01:45:00+05:45",
     "end_time": "2026-12-22T04:00:00+05:45"
   },
   {
     "id": "football::athletic-club-real-betis::2026-12-21T20:00:00.000Z",
     "league": "LaLiga",
     "home_team": "Athletic Club",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2825/image",
+    "home_flag": "https://img.singhs.com.np/team/8315.png",
     "away_team": "Real Betis",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2816/image",
-    "start_time": "2026-12-22T02:00:00+05:45",
+    "away_flag": "https://img.singhs.com.np/team/8603.png",
+    "start_time": "2026-12-22T01:45:00+05:45",
     "end_time": "2026-12-22T04:00:00+05:45"
   },
   {
-    "id": "football::famalicao-porto::2026-12-21T21:00:00.000Z",
-    "league": "Liga Portugal Betclic",
+    "id": "football::famalicao-porto::2026-12-21T20:30:00.000Z",
+    "league": "Liga Portugal",
     "home_team": "Famalicão",
-    "home_flag": "https://img.sofascore.com/api/v1/team/49531/image",
+    "home_flag": "https://img.singhs.com.np/team/1634.png",
     "away_team": "Porto",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3002/image",
-    "start_time": "2026-12-22T02:45:00+05:45",
+    "away_flag": "https://img.singhs.com.np/team/9773.png",
+    "start_time": "2026-12-22T02:30:00+05:45",
     "end_time": "2026-12-22T04:45:00+05:45"
   },
   {
@@ -460,16 +430,6 @@
     "end_time": "2026-12-22T10:35:00+05:45"
   },
   {
-    "id": "american-football::kansas-city-chiefs-new-england-patriots::2026-12-22T01:30:00.000Z",
-    "league": "NFL",
-    "home_team": "Kansas City Chiefs",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4422/image",
-    "away_team": "New England Patriots",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4424/image",
-    "start_time": "2026-12-22T07:15:00+05:45",
-    "end_time": "2026-12-22T10:35:00+05:45"
-  },
-  {
     "id": "cricket::australia-new-zealand::2026-12-22T02:00:00.000Z",
     "league": "New Zealand Tour of Australia",
     "home_team": "Australia",
@@ -500,16 +460,6 @@
     "end_time": "2026-12-22T12:00:00+05:45"
   },
   {
-    "id": "cricket::melbourne-renegades-sydney-sixers::2026-12-22T08:30:00.000Z",
-    "league": "Big Bash League",
-    "home_team": "Sydney Sixers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187764/image",
-    "away_team": "Melbourne Renegades",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187761/image",
-    "start_time": "2026-12-22T14:15:00+05:45",
-    "end_time": "2026-12-22T18:15:00+05:45"
-  },
-  {
     "id": "cricket::ren-six::2026-12-22T08:30:00.000Z",
     "league": "Big Bash League",
     "home_team": "SIX",
@@ -530,16 +480,6 @@
     "end_time": "2026-12-22T22:00:00+05:45"
   },
   {
-    "id": "cricket::india-women-south-africa-women::2026-12-22T12:00:00.000Z",
-    "league": "One Day International, Women",
-    "home_team": "South Africa Women",
-    "home_flag": "https://img.sofascore.com/api/v1/team/213118/image",
-    "away_team": "India Women",
-    "away_flag": "https://img.sofascore.com/api/v1/team/213119/image",
-    "start_time": "2026-12-22T18:00:46+05:45",
-    "end_time": "2026-12-22T22:00:46+05:45"
-  },
-  {
     "id": "cricket::india-sri-lanka::2026-12-22T13:30:00.000Z",
     "league": "Sri Lanka tour of India, 2026",
     "home_team": "India",
@@ -547,7 +487,7 @@
     "away_team": "Sri Lanka",
     "away_flag": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776254/sri-lanka.jpg",
     "start_time": "2026-12-22T19:15:00+05:45",
-    "end_time": "2026-12-22T23:30:45+05:45"
+    "end_time": "2026-12-22T23:15:00+05:45"
   },
   {
     "id": "cricket::ind-sl::2026-12-22T13:30:00.000Z",
