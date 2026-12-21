@@ -230,6 +230,26 @@
     "end_time": "2026-12-22T00:45:00+05:45"
   },
   {
+    "id": "football::enosis-neon-ypsona-fc-omonia-aradippou::2026-12-21T17:00:00.000Z",
+    "league": "Cyprus League by Stoiximan",
+    "home_team": "Enosis Neon Ypsona FC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/329409/image",
+    "away_team": "Omonia Aradippou",
+    "away_flag": "https://img.sofascore.com/api/v1/team/25542/image",
+    "start_time": "2026-12-21T23:00:00+05:45",
+    "end_time": "2026-12-22T01:00:00+05:45"
+  },
+  {
+    "id": "football::olympiakos-nicosia-pafos-fc::2026-12-21T17:00:00.000Z",
+    "league": "Cyprus League by Stoiximan",
+    "home_team": "Olympiakos Nicosia",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3401/image",
+    "away_team": "Pafos FC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/171626/image",
+    "start_time": "2026-12-21T23:00:00+05:45",
+    "end_time": "2026-12-22T01:00:00+05:45"
+  },
+  {
     "id": "football::csu-craiova-otelul::2026-12-21T18:00:00.000Z",
     "league": "Liga I",
     "home_team": "CSU Craiova",
@@ -238,6 +258,16 @@
     "away_flag": "https://assets.footylogos.com/logos/otelul-galati/otelul-galati-logo-footylogos.svg",
     "start_time": "2026-12-21T23:45:00+05:45",
     "end_time": "2026-12-22T01:45:00+05:45"
+  },
+  {
+    "id": "basketball::miami-hurricanes-south-carolina-upstate-spartans::2026-12-21T18:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Miami Hurricanes",
+    "home_flag": "https://img.sofascore.com/api/v1/team/86752/image",
+    "away_team": "South Carolina Upstate Spartans",
+    "away_flag": "https://img.sofascore.com/api/v1/team/101917/image",
+    "start_time": "2026-12-22T00:00:00+05:45",
+    "end_time": "2026-12-22T02:30:00+05:45"
   },
   {
     "id": "unknown::snooker-snooker::2026-12-21T18:00:00.000Z",
@@ -268,6 +298,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/3901/image",
     "start_time": "2026-12-22T00:45:00+05:45",
     "end_time": "2026-12-22T03:15:00+05:45"
+  },
+  {
+    "id": "basketball::north-florida-ospreys-texas-a-m-aggies::2026-12-21T19:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Texas A&M Aggies",
+    "home_flag": "https://img.sofascore.com/api/v1/team/34605/image",
+    "away_team": "North Florida Ospreys",
+    "away_flag": "https://img.sofascore.com/api/v1/team/101913/image",
+    "start_time": "2026-12-22T01:00:00+05:45",
+    "end_time": "2026-12-22T03:30:00+05:45"
   },
   {
     "id": "hockey::toronto-maple-leafs-washington-capitals::2026-12-21T19:00:00.000Z",
@@ -340,6 +380,26 @@
     "end_time": "2026-12-22T04:45:00+05:45"
   },
   {
+    "id": "basketball::vanderbilt-commodores-wisconsin-milwaukee-panthers::2026-12-21T22:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Vanderbilt Commodores",
+    "home_flag": "https://img.sofascore.com/api/v1/team/41200/image",
+    "away_team": "Wisconsin-Milwaukee Panthers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/86654/image",
+    "start_time": "2026-12-22T04:00:00+05:45",
+    "end_time": "2026-12-22T06:30:00+05:45"
+  },
+  {
+    "id": "basketball::george-washington-revolutionaries-utah-state-aggies::2026-12-21T23:30:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Utah State Aggies",
+    "home_flag": "https://img.sofascore.com/api/v1/team/34637/image",
+    "away_team": "George Washington Revolutionaries",
+    "away_flag": "https://img.sofascore.com/api/v1/team/87204/image",
+    "start_time": "2026-12-22T05:30:00+05:45",
+    "end_time": "2026-12-22T08:00:00+05:45"
+  },
+  {
     "id": "basketball::76ers-hornets::2026-12-22T00:00:00.000Z",
     "league": "NBA",
     "home_team": "Hornets",
@@ -380,6 +440,26 @@
     "end_time": "2026-12-22T08:30:00+05:45"
   },
   {
+    "id": "basketball::duke-blue-devils-texas-tech-red-raiders::2026-12-22T00:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Duke Blue Devils",
+    "home_flag": "https://img.sofascore.com/api/v1/team/34622/image",
+    "away_team": "Texas Tech Red Raiders",
+    "away_flag": "https://img.sofascore.com/api/v1/team/86812/image",
+    "start_time": "2026-12-22T06:00:00+05:45",
+    "end_time": "2026-12-22T08:30:00+05:45"
+  },
+  {
+    "id": "basketball::florida-a-m-rattlers-florida-gators::2026-12-22T00:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Florida Gators",
+    "home_flag": "https://img.sofascore.com/api/v1/team/41197/image",
+    "away_team": "Florida A&M Rattlers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/236870/image",
+    "start_time": "2026-12-22T06:00:00+05:45",
+    "end_time": "2026-12-22T08:30:00+05:45"
+  },
+  {
     "id": "basketball::kings-magic::2026-12-22T00:00:00.000Z",
     "league": "NBA",
     "home_team": "Magic",
@@ -396,6 +476,16 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/3437/image",
     "away_team": "Sacramento Kings",
     "away_flag": "https://img.sofascore.com/api/v1/team/3413/image",
+    "start_time": "2026-12-22T06:00:00+05:45",
+    "end_time": "2026-12-22T08:30:00+05:45"
+  },
+  {
+    "id": "basketball::south-carolina-state-bulldogs-west-virginia-mountaineers::2026-12-22T00:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "West Virginia Mountaineers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/34642/image",
+    "away_team": "South Carolina State Bulldogs",
+    "away_flag": "https://img.sofascore.com/api/v1/team/86818/image",
     "start_time": "2026-12-22T06:00:00+05:45",
     "end_time": "2026-12-22T08:30:00+05:45"
   },
@@ -520,6 +610,16 @@
     "end_time": "2026-12-22T09:30:00+05:45"
   },
   {
+    "id": "basketball::prairie-view-a-m-panthers-texas-longhorns::2026-12-22T01:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Texas Longhorns",
+    "home_flag": "https://img.sofascore.com/api/v1/team/34616/image",
+    "away_team": "Prairie View A&M Panthers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/88334/image",
+    "start_time": "2026-12-22T07:00:00+05:45",
+    "end_time": "2026-12-22T09:30:00+05:45"
+  },
+  {
     "id": "basketball::suns-timberwolves::2026-12-22T01:00:00.000Z",
     "league": "NBA",
     "home_team": "Timberwolves",
@@ -548,6 +648,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/4424/image",
     "start_time": "2026-12-22T07:15:00+05:45",
     "end_time": "2026-12-22T10:35:00+05:45"
+  },
+  {
+    "id": "basketball::arizona-wildcats-northern-illinois-huskies::2026-12-22T02:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Arizona Wildcats",
+    "home_flag": "https://img.sofascore.com/api/v1/team/34645/image",
+    "away_team": "Northern Illinois Huskies",
+    "away_flag": "https://img.sofascore.com/api/v1/team/86688/image",
+    "start_time": "2026-12-22T08:00:00+05:45",
+    "end_time": "2026-12-22T10:30:00+05:45"
   },
   {
     "id": "hockey::utah-mammoth-vancouver-canucks::2026-12-22T02:00:00.000Z",
