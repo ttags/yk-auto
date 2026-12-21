@@ -140,16 +140,6 @@
     "end_time": "2026-12-21T16:00:00+05:45"
   },
   {
-    "id": "cricket::bbl-bbl::2026-12-21T08:30:00.000Z",
-    "league": "Big Bash League",
-    "home_team": "BBL",
-    "home_flag": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-    "away_team": "BBL",
-    "away_flag": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-    "start_time": "2026-12-21T14:15:00+05:45",
-    "end_time": "2026-12-21T18:15:00+05:45"
-  },
-  {
     "id": "basketball::adelaide-36ers-tasmania-jackjumpers::2026-12-21T08:30:00.000Z",
     "league": "NBL",
     "home_team": "Tasmania Jackjumpers",
@@ -208,26 +198,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/46642/image",
     "start_time": "2026-12-21T22:00:00+05:45",
     "end_time": "2026-12-22T01:20:00+05:45"
-  },
-  {
-    "id": "football::al-ahli-al-muharraq-sc::2026-12-21T16:00:00.000Z",
-    "league": "King's Cup",
-    "home_team": "Al-Muharraq SC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/45474/image",
-    "away_team": "Al Ahli",
-    "away_flag": "https://img.sofascore.com/api/v1/team/45471/image",
-    "start_time": "2026-12-21T22:00:00+05:45",
-    "end_time": "2026-12-22T00:00:00+05:45"
-  },
-  {
-    "id": "football::al-ittifaq-al-khaldiya::2026-12-21T16:00:00.000Z",
-    "league": "King's Cup",
-    "home_team": "Al Ittifaq",
-    "home_flag": "https://img.sofascore.com/api/v1/team/213603/image",
-    "away_team": "Al Khaldiya",
-    "away_flag": "https://img.sofascore.com/api/v1/team/371631/image",
-    "start_time": "2026-12-21T22:00:00+05:45",
-    "end_time": "2026-12-22T00:00:00+05:45"
   },
   {
     "id": "football::al-ittihad-al-shabab::2026-12-21T17:00:00.000Z",
@@ -650,12 +620,12 @@
     "end_time": "2026-12-22T15:00:00+05:45"
   },
   {
-    "id": "cricket::melbourne-renegades-sydney-sixers::2026-12-22T08:30:00.000Z",
+    "id": "cricket::bbl-bbl::2026-12-22T08:30:00.000Z",
     "league": "Big Bash League",
-    "home_team": "Sydney Sixers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187764/image",
-    "away_team": "Melbourne Renegades",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187761/image",
+    "home_team": "BBL",
+    "home_flag": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+    "away_team": "BBL",
+    "away_flag": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
     "start_time": "2026-12-22T14:15:00+05:45",
     "end_time": "2026-12-22T18:15:00+05:45"
   },
