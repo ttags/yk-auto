@@ -210,6 +210,26 @@
     "end_time": "2026-12-22T23:00:00+05:45"
   },
   {
+    "id": "football::abu-qir-fertilizers-sc-wadi-degla::2026-12-22T15:00:00.000Z",
+    "league": "Egyptian Premier League",
+    "home_team": "Abu Qir Fertilizers SC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/276648/image",
+    "away_team": "Wadi Degla",
+    "away_flag": "https://img.sofascore.com/api/v1/team/43568/image",
+    "start_time": "2026-12-22T21:00:00+05:45",
+    "end_time": "2026-12-22T23:00:00+05:45"
+  },
+  {
+    "id": "football::asyut-petroleum-el-sharkia-enppi-fc::2026-12-22T15:00:00.000Z",
+    "league": "Egyptian Premier League",
+    "home_team": "Asyut Petroleum",
+    "home_flag": "https://img.sofascore.com/api/v1/team/270807/image",
+    "away_team": "El-Sharkia Enppi FC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/43564/image",
+    "start_time": "2026-12-22T21:00:00+05:45",
+    "end_time": "2026-12-22T23:00:00+05:45"
+  },
+  {
     "id": "football::bursaspor-istanbul-basaksehir::2026-12-22T15:30:00.000Z",
     "league": "Turkish Cup",
     "home_team": "İstanbul Başakşehir",
@@ -218,6 +238,16 @@
     "away_flag": "https://assets.footylogos.com/logos/bursaspor/bursaspor-logo-footylogos.svg",
     "start_time": "2026-12-22T21:15:00+05:45",
     "end_time": "2026-12-22T23:15:00+05:45"
+  },
+  {
+    "id": "football::basaksehir-fk-bursaspor::2026-12-22T15:30:00.000Z",
+    "league": "Türkiye Kupası",
+    "home_team": "Başakşehir FK",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3086/image",
+    "away_team": "Bursaspor",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3055/image",
+    "start_time": "2026-12-22T21:30:00+05:45",
+    "end_time": "2026-12-22T23:30:00+05:45"
   },
   {
     "id": "basketball::besiktas-jk-fenerbahce-tarfin::2026-12-22T17:00:00.000Z",
@@ -687,6 +717,16 @@
     "away_team": "Sydney Thunder",
     "away_flag": "https://aimages.willow.tv/teamLogos/sydneythunder.png",
     "start_time": "2026-12-23T14:00:00+05:45",
+    "end_time": "2026-12-23T18:15:00+05:45"
+  },
+  {
+    "id": "cricket::bbl-bbl::2026-12-23T08:30:00.000Z",
+    "league": "Big Bash League",
+    "home_team": "BBL",
+    "home_flag": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+    "away_team": "BBL",
+    "away_flag": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+    "start_time": "2026-12-23T14:15:00+05:45",
     "end_time": "2026-12-23T18:15:00+05:45"
   },
   {
