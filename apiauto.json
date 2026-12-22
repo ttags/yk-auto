@@ -20,16 +20,6 @@
     "end_time": "2026-12-23T02:45:00+05:45"
   },
   {
-    "id": "basketball::hapoel-tel-aviv-kk-partizan-mozzart-bet::2026-12-22T19:00:00.000Z",
-    "league": "Euroleague",
-    "home_team": "Hapoel Tel-Aviv",
-    "home_flag": "https://img.sofascore.com/api/v1/team/82179/image",
-    "away_team": "KK Partizan Mozzart Bet",
-    "away_flag": "https://img.sofascore.com/api/v1/team/6637/image",
-    "start_time": "2026-12-23T00:45:00+05:45",
-    "end_time": "2026-12-23T03:15:00+05:45"
-  },
-  {
     "id": "football::academico-viseu-braga::2026-12-22T19:00:00.000Z",
     "league": "Liga Portugal Betclic",
     "home_team": "Braga",
@@ -38,26 +28,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/3022/image",
     "start_time": "2026-12-23T00:45:00+05:45",
     "end_time": "2026-12-23T02:45:00+05:45"
-  },
-  {
-    "id": "basketball::barca-basket-ldlc-asvel-lyon-villeurbanne::2026-12-22T19:00:00.000Z",
-    "league": "Euroleague",
-    "home_team": "LDLC ASVEL Lyon-Villeurbanne",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3536/image",
-    "away_team": "Barça Basket",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3543/image",
-    "start_time": "2026-12-23T01:00:00+05:45",
-    "end_time": "2026-12-23T03:30:00+05:45"
-  },
-  {
-    "id": "basketball::bayern-munchen-olympiacos-bc::2026-12-22T19:00:00.000Z",
-    "league": "Euroleague",
-    "home_team": "Bayern München",
-    "home_flag": "https://img.sofascore.com/api/v1/team/26071/image",
-    "away_team": "Olympiacos BC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3501/image",
-    "start_time": "2026-12-23T01:00:00+05:45",
-    "end_time": "2026-12-23T03:30:00+05:45"
   },
   {
     "id": "football::arsenal-u21-wycombe-wanderers::2026-12-22T19:00:00.000Z",
@@ -100,32 +70,12 @@
     "end_time": "2026-12-23T03:00:00+05:45"
   },
   {
-    "id": "football::charlton-u21-stoke-u21::2026-12-22T19:00:00.000Z",
-    "league": "Premier League Cup",
-    "home_team": "Charlton U21",
-    "home_flag": "https://img.sofascore.com/api/v1/team/325681/image",
-    "away_team": "Stoke U21",
-    "away_flag": "https://img.sofascore.com/api/v1/team/36549/image",
-    "start_time": "2026-12-23T01:00:00+05:45",
-    "end_time": "2026-12-23T03:00:00+05:45"
-  },
-  {
     "id": "football::crystal-palace-u21-luton-town::2026-12-22T19:00:00.000Z",
     "league": "Football League Trophy",
     "home_team": "Luton Town",
     "home_flag": "https://img.sofascore.com/api/v1/team/72/image",
     "away_team": "Crystal Palace U21",
     "away_flag": "https://img.sofascore.com/api/v1/team/77869/image",
-    "start_time": "2026-12-23T01:00:00+05:45",
-    "end_time": "2026-12-23T03:00:00+05:45"
-  },
-  {
-    "id": "football::millwall-u21-west-ham-u21::2026-12-22T19:00:00.000Z",
-    "league": "Premier League Cup",
-    "home_team": "West Ham U21",
-    "home_flag": "https://img.sofascore.com/api/v1/team/36552/image",
-    "away_team": "Millwall U21",
-    "away_flag": "https://img.sofascore.com/api/v1/team/325680/image",
     "start_time": "2026-12-23T01:00:00+05:45",
     "end_time": "2026-12-23T03:00:00+05:45"
   },
