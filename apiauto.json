@@ -1,265 +1,5 @@
 [
   {
-    "id": "football::benfica-rio-ave::2026-12-21T18:30:00.000Z",
-    "league": "Primeira Liga",
-    "home_team": "Rio Ave",
-    "home_flag": "https://assets.footylogos.com/logos/rio-ave-fc/rio-ave-fc-logo-footylogos.svg",
-    "away_team": "Benfica",
-    "away_flag": "https://assets.footylogos.com/logos/sl-benfica/sl-benfica-logo-footylogos.svg",
-    "start_time": "2026-12-22T00:30:00+05:45",
-    "end_time": "2026-12-22T02:30:00+05:45"
-  },
-  {
-    "id": "football::celta-de-vigo-b-eldense::2026-12-21T19:30:00.000Z",
-    "league": "Segunda División",
-    "home_team": "Celta de Vigo B",
-    "home_flag": "https://assets.footylogos.com/logos/rc-celta/rc-celta-logo-footylogos.svg",
-    "away_team": "Eldense",
-    "away_flag": "https://assets.footylogos.com/logos/cd-eldense/cd-eldense-logo-footylogos.svg",
-    "start_time": "2026-12-22T01:15:00+05:45",
-    "end_time": "2026-12-22T03:15:00+05:45"
-  },
-  {
-    "id": "football::aston-villa-chelsea::2026-12-21T20:00:00.000Z",
-    "league": "Premier League",
-    "home_team": "Chelsea",
-    "home_flag": "https://assets.footylogos.com/logos/chelsea-fc/chelsea-fc-logo-footylogos.svg",
-    "away_team": "Aston Villa",
-    "away_flag": "https://assets.footylogos.com/logos/aston-villa/aston-villa-logo-footylogos.svg",
-    "start_time": "2026-12-22T01:45:00+05:45",
-    "end_time": "2026-12-22T03:45:00+05:45"
-  },
-  {
-    "id": "football::athletic-club-real-betis::2026-12-21T20:00:00.000Z",
-    "league": "LaLiga",
-    "home_team": "Athletic Club",
-    "home_flag": "https://assets.footylogos.com/logos/athletic-club/athletic-club-logo-footylogos.svg",
-    "away_team": "Real Betis",
-    "away_flag": "https://assets.footylogos.com/logos/real-betis/real-betis-logo-footylogos.svg",
-    "start_time": "2026-12-22T01:45:00+05:45",
-    "end_time": "2026-12-22T03:45:00+05:45"
-  },
-  {
-    "id": "football::famalicao-porto::2026-12-21T20:30:00.000Z",
-    "league": "Primeira Liga",
-    "home_team": "Famalicão",
-    "home_flag": "https://assets.footylogos.com/logos/fc-famalicao/fc-famalicao-logo-footylogos.svg",
-    "away_team": "Porto",
-    "away_flag": "https://assets.footylogos.com/logos/fc-porto/fc-porto-logo-footylogos.svg",
-    "start_time": "2026-12-22T02:30:00+05:45",
-    "end_time": "2026-12-22T04:30:00+05:45"
-  },
-  {
-    "id": "basketball::brisbane-bullets-new-zealand-breakers::2026-12-22T06:30:00.000Z",
-    "league": "NBL",
-    "home_team": "New Zealand Breakers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/122090/image",
-    "away_team": "Brisbane Bullets",
-    "away_flag": "https://img.sofascore.com/api/v1/team/233139/image",
-    "start_time": "2026-12-22T12:30:00+05:45",
-    "end_time": "2026-12-22T15:00:00+05:45"
-  },
-  {
-    "id": "basketball::adelaide-lightning-bendigo-spirit::2026-12-22T08:00:00.000Z",
-    "league": "WNBL",
-    "home_team": "Adelaide Lightning",
-    "home_flag": "https://img.sofascore.com/api/v1/team/122092/image",
-    "away_team": "Bendigo Spirit",
-    "away_flag": "https://img.sofascore.com/api/v1/team/122094/image",
-    "start_time": "2026-12-22T14:00:00+05:45",
-    "end_time": "2026-12-22T16:30:00+05:45"
-  },
-  {
-    "id": "cricket::bbl-2026-bbl-2026::2026-12-22T08:00:00.000Z",
-    "league": "🏆Big Bash League 2026",
-    "home_team": "BBL 2026",
-    "home_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
-    "away_team": "BBL 2026",
-    "away_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
-    "start_time": "2026-12-22T14:00:00+05:45",
-    "end_time": "2026-12-22T18:00:00+05:45"
-  },
-  {
-    "id": "cricket::melbourne-renegades-sydney-sixers::2026-12-22T08:00:00.000Z",
-    "league": "Big Bash League",
-    "home_team": "Sydney Sixers",
-    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313471.logo.png",
-    "away_team": "Melbourne Renegades",
-    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313469.logo.png",
-    "start_time": "2026-12-22T14:00:00+05:45",
-    "end_time": "2026-12-22T18:00:00+05:45"
-  },
-  {
-    "id": "cricket::ren-six::2026-12-22T08:30:00.000Z",
-    "league": "Big Bash League",
-    "home_team": "SIX",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187764/image",
-    "away_team": "REN",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187761/image",
-    "start_time": "2026-12-22T14:15:00+05:45",
-    "end_time": "2026-12-22T18:15:00+05:45"
-  },
-  {
-    "id": "football::konyaspor-umran-yespor::2026-12-22T11:30:00.000Z",
-    "league": "Turkish Cup",
-    "home_team": "Konyaspor",
-    "home_flag": "https://assets.footylogos.com/logos/konyaspor/konyaspor-logo-footylogos.svg",
-    "away_team": "Ümranıyespor",
-    "away_flag": "https://assets.footylogos.com/logos/umraniyespor/umraniyespor-logo-footylogos.svg",
-    "start_time": "2026-12-22T17:15:00+05:45",
-    "end_time": "2026-12-22T19:30:00+05:45"
-  },
-  {
-    "id": "football::isl-isl::2026-12-22T11:30:00.000Z",
-    "league": "Indian Super League",
-    "home_team": "ISL",
-    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-    "away_team": "ISL",
-    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-    "start_time": "2026-12-22T17:30:00+05:45",
-    "end_time": "2026-12-22T19:30:00+05:45"
-  },
-  {
-    "id": "cricket::india-women-south-africa-women::2026-12-22T12:00:00.000Z",
-    "league": "ICC Women's Championship",
-    "home_team": "South Africa Women",
-    "home_flag": "https://img.sofascore.com/api/v1/team/213118/image",
-    "away_team": "India Women",
-    "away_flag": "https://img.sofascore.com/api/v1/team/213119/image",
-    "start_time": "2026-12-22T18:00:00+05:45",
-    "end_time": "2026-12-22T22:00:00+05:45"
-  },
-  {
-    "id": "cricket::indiaa-sri-lankaa::2026-12-22T13:30:00.000Z",
-    "league": "Sri Lanka Tour of India",
-    "home_team": "Sri Lankaa",
-    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340000/340047.png",
-    "away_team": "Indiaa",
-    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/381800/381895.png",
-    "start_time": "2026-12-22T19:15:00+05:45",
-    "end_time": "2026-12-22T23:30:00+05:45"
-  },
-  {
-    "id": "football::kas-mpasa-malatya-ys::2026-12-22T13:30:00.000Z",
-    "league": "Turkish Cup",
-    "home_team": "Kasımpaşa",
-    "home_flag": "https://assets.footylogos.com/logos/kasimpasa/kasimpasa-logo-footylogos.svg",
-    "away_team": "Malatya YS",
-    "away_flag": "https://assets.footylogos.com/logos/malatya-yesilyurtspor/malatya-yesilyurtspor-logo-footylogos.svg",
-    "start_time": "2026-12-22T19:15:00+05:45",
-    "end_time": "2026-12-22T21:15:00+05:45"
-  },
-  {
-    "id": "football::kas-mpasa-malatya-yesilyurt-belediyespor::2026-12-22T13:30:00.000Z",
-    "league": "Türkiye Kupası",
-    "home_team": "Kasımpaşa",
-    "home_flag": "https://img.sofascore.com/api/v1/team/6063/image",
-    "away_team": "Malatya Yeşilyurt Belediyespor",
-    "away_flag": "https://img.sofascore.com/api/v1/team/829847/image",
-    "start_time": "2026-12-22T19:30:00+05:45",
-    "end_time": "2026-12-22T21:30:00+05:45"
-  },
-  {
-    "id": "unknown::cycling-evento-cycling-evento::2026-12-22T13:30:00.000Z",
-    "league": "CYCLING EVENTO",
-    "home_team": "CYCLING EVENTO",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1vaixfJa-lFwIUiknNdDwDqoj4d1IVTk2dMldB5TkAg&s=10",
-    "away_team": "CYCLING EVENTO",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1vaixfJa-lFwIUiknNdDwDqoj4d1IVTk2dMldB5TkAg&s=10",
-    "start_time": "2026-12-22T19:35:00+05:45",
-    "end_time": "2026-12-22T22:35:00+05:45"
-  },
-  {
-    "id": "unknown::darts-pdc-darts-pdc::2026-12-22T13:30:00.000Z",
-    "league": "DARTS PDC",
-    "home_team": "DARTS PDC",
-    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
-    "away_team": "DARTS PDC",
-    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
-    "start_time": "2026-12-22T19:35:00+05:45",
-    "end_time": "2026-12-22T22:35:00+05:45"
-  },
-  {
-    "id": "football::adana-1954-fk-amed-sk::2026-12-22T15:00:00.000Z",
-    "league": "Turkish Cup",
-    "home_team": "Adana 1954 FK",
-    "home_flag": "https://assets.footylogos.com/logos/adana-1954-fk/adana-1954-fk-logo-footylogos.svg",
-    "away_team": "Amed SK",
-    "away_flag": "https://assets.footylogos.com/logos/amed-sportif-faaliyetler/amed-sportif-faaliyetler-logo-footylogos.svg",
-    "start_time": "2026-12-22T20:45:00+05:45",
-    "end_time": "2026-12-22T23:00:00+05:45"
-  },
-  {
-    "id": "football::abu-qir-fertilizers-sc-wadi-degla::2026-12-22T15:00:00.000Z",
-    "league": "Egyptian Premier League",
-    "home_team": "Abu Qir Fertilizers SC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/276648/image",
-    "away_team": "Wadi Degla",
-    "away_flag": "https://img.sofascore.com/api/v1/team/43568/image",
-    "start_time": "2026-12-22T21:00:00+05:45",
-    "end_time": "2026-12-22T23:00:00+05:45"
-  },
-  {
-    "id": "football::asyut-petroleum-el-sharkia-enppi-fc::2026-12-22T15:00:00.000Z",
-    "league": "Egyptian Premier League",
-    "home_team": "Asyut Petroleum",
-    "home_flag": "https://img.sofascore.com/api/v1/team/270807/image",
-    "away_team": "El-Sharkia Enppi FC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/43564/image",
-    "start_time": "2026-12-22T21:00:00+05:45",
-    "end_time": "2026-12-22T23:00:00+05:45"
-  },
-  {
-    "id": "football::bursaspor-istanbul-basaksehir::2026-12-22T15:30:00.000Z",
-    "league": "Turkish Cup",
-    "home_team": "İstanbul Başakşehir",
-    "home_flag": "https://assets.footylogos.com/logos/istanbul-basaksehir/istanbul-basaksehir-logo-footylogos.svg",
-    "away_team": "Bursaspor",
-    "away_flag": "https://assets.footylogos.com/logos/bursaspor/bursaspor-logo-footylogos.svg",
-    "start_time": "2026-12-22T21:15:00+05:45",
-    "end_time": "2026-12-22T23:15:00+05:45"
-  },
-  {
-    "id": "football::basaksehir-fk-bursaspor::2026-12-22T15:30:00.000Z",
-    "league": "Türkiye Kupası",
-    "home_team": "Başakşehir FK",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3086/image",
-    "away_team": "Bursaspor",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3055/image",
-    "start_time": "2026-12-22T21:30:00+05:45",
-    "end_time": "2026-12-22T23:30:00+05:45"
-  },
-  {
-    "id": "basketball::besiktas-jk-fenerbahce-tarfin::2026-12-22T17:00:00.000Z",
-    "league": "Euroleague",
-    "home_team": "Beşiktaş JK",
-    "home_flag": "https://img.sofascore.com/api/v1/team/6678/image",
-    "away_team": "Fenerbahçe Tarfin",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3514/image",
-    "start_time": "2026-12-22T23:00:00+05:45",
-    "end_time": "2026-12-23T01:30:00+05:45"
-  },
-  {
-    "id": "football::24-erzincanspor-fenerbahce::2026-12-22T17:30:00.000Z",
-    "league": "Turkish Cup",
-    "home_team": "Fenerbahçe",
-    "home_flag": "https://assets.footylogos.com/logos/fenerbahce/fenerbahce-logo-footylogos.svg",
-    "away_team": "24 Erzincanspor",
-    "away_flag": "https://assets.footylogos.com/logos/24-erzincanspor/24-erzincanspor-logo-footylogos.svg",
-    "start_time": "2026-12-22T23:15:00+05:45",
-    "end_time": "2026-12-23T01:15:00+05:45"
-  },
-  {
-    "id": "football::erzincan-spor-kulubu-fenerbahce::2026-12-22T17:30:00.000Z",
-    "league": "Türkiye Kupası",
-    "home_team": "Fenerbahçe",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3052/image",
-    "away_team": "Erzincan Spor Kulübü",
-    "away_flag": "https://img.sofascore.com/api/v1/team/297101/image",
-    "start_time": "2026-12-22T23:30:00+05:45",
-    "end_time": "2026-12-23T01:30:00+05:45"
-  },
-  {
     "id": "american-football::delaware-blue-hens-miami-oh-red-hawks::2026-12-22T18:30:00.000Z",
     "league": "NCAA Division FBS",
     "home_team": "Miami (Oh) Red Hawks",
@@ -708,5 +448,35 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/422063/image",
     "start_time": "2026-12-23T23:30:00+05:45",
     "end_time": "2026-12-24T01:30:00+05:45"
+  },
+  {
+    "id": "unknown::aew-aew::2026-12-24T00:00:00.000Z",
+    "league": "AEW Dynamite",
+    "home_team": "AEW",
+    "home_flag": "https://i.ibb.co/sdQb8WBx/20260310-203106.png",
+    "away_team": "AEW",
+    "away_flag": "https://i.ibb.co/sdQb8WBx/20260310-203106.png",
+    "start_time": "2026-12-24T06:00:00+05:45",
+    "end_time": "2026-12-24T09:00:00+05:45"
+  },
+  {
+    "id": "cricket::hobart-hurricanes-melbourne-renegades::2026-12-24T08:30:00.000Z",
+    "league": "Big Bash League",
+    "home_team": "Melbourne Renegades",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187761/image",
+    "away_team": "Hobart Hurricanes",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187759/image",
+    "start_time": "2026-12-24T14:15:00+05:45",
+    "end_time": "2026-12-24T18:15:00+05:45"
+  },
+  {
+    "id": "cricket::india-sri-lanka::2026-12-24T13:30:00.000Z",
+    "league": "T20 International",
+    "home_team": "India",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187765/image",
+    "away_team": "Sri Lanka",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187756/image",
+    "start_time": "2026-12-24T19:30:00+05:45",
+    "end_time": "2026-12-24T23:30:00+05:45"
   }
 ]
