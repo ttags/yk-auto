@@ -90,16 +90,6 @@
     "end_time": "2026-12-22T18:00:00+05:45"
   },
   {
-    "id": "cricket::bbl-bbl::2026-12-22T08:30:00.000Z",
-    "league": "Big Bash League",
-    "home_team": "BBL",
-    "home_flag": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-    "away_team": "BBL",
-    "away_flag": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-    "start_time": "2026-12-22T14:15:00+05:45",
-    "end_time": "2026-12-22T18:15:00+05:45"
-  },
-  {
     "id": "cricket::ren-six::2026-12-22T08:30:00.000Z",
     "league": "Big Bash League",
     "home_team": "SIX",
@@ -150,26 +140,6 @@
     "end_time": "2026-12-22T22:00:00+05:45"
   },
   {
-    "id": "unknown::cycling-evento-cycling-evento::2026-12-22T12:30:00.000Z",
-    "league": "CYCLING EVENTO",
-    "home_team": "CYCLING EVENTO",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1vaixfJa-lFwIUiknNdDwDqoj4d1IVTk2dMldB5TkAg&s=10",
-    "away_team": "CYCLING EVENTO",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1vaixfJa-lFwIUiknNdDwDqoj4d1IVTk2dMldB5TkAg&s=10",
-    "start_time": "2026-12-22T18:30:00+05:45",
-    "end_time": "2026-12-22T21:30:00+05:45"
-  },
-  {
-    "id": "unknown::darts-pdc-darts-pdc::2026-12-22T12:30:00.000Z",
-    "league": "DARTS PDC",
-    "home_team": "DARTS PDC",
-    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
-    "away_team": "DARTS PDC",
-    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
-    "start_time": "2026-12-22T18:30:00+05:45",
-    "end_time": "2026-12-22T21:30:00+05:45"
-  },
-  {
     "id": "cricket::indiaa-sri-lankaa::2026-12-22T13:30:00.000Z",
     "league": "Sri Lanka Tour of India",
     "home_team": "Sri Lankaa",
@@ -208,6 +178,26 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/829847/image",
     "start_time": "2026-12-22T19:30:00+05:45",
     "end_time": "2026-12-22T21:30:00+05:45"
+  },
+  {
+    "id": "unknown::cycling-evento-cycling-evento::2026-12-22T13:30:00.000Z",
+    "league": "CYCLING EVENTO",
+    "home_team": "CYCLING EVENTO",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1vaixfJa-lFwIUiknNdDwDqoj4d1IVTk2dMldB5TkAg&s=10",
+    "away_team": "CYCLING EVENTO",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1vaixfJa-lFwIUiknNdDwDqoj4d1IVTk2dMldB5TkAg&s=10",
+    "start_time": "2026-12-22T19:35:00+05:45",
+    "end_time": "2026-12-22T22:35:00+05:45"
+  },
+  {
+    "id": "unknown::darts-pdc-darts-pdc::2026-12-22T13:30:00.000Z",
+    "league": "DARTS PDC",
+    "home_team": "DARTS PDC",
+    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
+    "away_team": "DARTS PDC",
+    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
+    "start_time": "2026-12-22T19:35:00+05:45",
+    "end_time": "2026-12-22T22:35:00+05:45"
   },
   {
     "id": "football::adana-1954-fk-amed-sk::2026-12-22T15:00:00.000Z",
@@ -690,13 +680,13 @@
     "end_time": "2026-12-23T12:00:00+05:45"
   },
   {
-    "id": "cricket::adelaide-strikers-sydney-thunder::2026-12-23T08:30:00.000Z",
-    "league": "Big Bash League",
+    "id": "cricket::adelaide-strikers-sydney-thunder::2026-12-23T08:00:00.000Z",
+    "league": "Big Bash League 2026-27",
     "home_team": "Adelaide Strikers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187763/image",
+    "home_flag": "https://aimages.willow.tv/teamLogos/adelaidestrikers.png",
     "away_team": "Sydney Thunder",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187758/image",
-    "start_time": "2026-12-23T14:15:00+05:45",
+    "away_flag": "https://aimages.willow.tv/teamLogos/sydneythunder.png",
+    "start_time": "2026-12-23T14:00:00+05:45",
     "end_time": "2026-12-23T18:15:00+05:45"
   },
   {
