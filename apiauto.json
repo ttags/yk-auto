@@ -1,15 +1,5 @@
 [
   {
-    "id": "unknown::darts-darts::2026-12-22T19:00:00.000Z",
-    "league": "Darts Live - WM",
-    "home_team": "Darts",
-    "home_flag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-    "away_team": "Darts",
-    "away_flag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-    "start_time": "2026-12-23T01:00:00+05:45",
-    "end_time": "2026-12-23T04:00:00+05:45"
-  },
-  {
     "id": "football::inter-milan-lazio::2026-12-22T20:00:00.000Z",
     "league": "Super Cup",
     "home_team": "Inter Milan",
@@ -18,16 +8,6 @@
     "away_flag": "https://img.singhs.com.np/team/8543.png",
     "start_time": "2026-12-23T01:45:00+05:45",
     "end_time": "2026-12-23T03:45:00+05:45"
-  },
-  {
-    "id": "unknown::wwe-nxt-wwe-nxt::2026-12-23T01:00:00.000Z",
-    "league": "NXT",
-    "home_team": "WWE NXT",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd_ocMoLmX6ct3RO9vXjOxUOLp0rVKTMaUBojv_hvt7ar9Z2lG2jZkTpI&s=10",
-    "away_team": "WWE NXT",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd_ocMoLmX6ct3RO9vXjOxUOLp0rVKTMaUBojv_hvt7ar9Z2lG2jZkTpI&s=10",
-    "start_time": "2026-12-23T07:00:00+05:45",
-    "end_time": "2026-12-23T10:00:00+05:45"
   },
   {
     "id": "cricket::adelaide-strikers-sydney-thunders::2026-12-23T08:00:00.000Z",
@@ -108,6 +88,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/477045/image",
     "start_time": "2026-12-23T18:50:00+05:45",
     "end_time": "2026-12-23T20:50:00+05:45"
+  },
+  {
+    "id": "unknown::darts-darts::2026-12-23T13:00:00.000Z",
+    "league": "Darts Live - WM",
+    "home_team": "Darts",
+    "home_flag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+    "away_team": "Darts",
+    "away_flag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+    "start_time": "2026-12-23T19:00:00+05:45",
+    "end_time": "2026-12-23T22:00:00+05:45"
   },
   {
     "id": "football::fatih-karagumruk-rizespor::2026-12-23T14:00:00.000Z",
