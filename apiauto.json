@@ -20,16 +20,6 @@
     "end_time": "2026-12-23T18:00:00+05:45"
   },
   {
-    "id": "basketball::cairns-taipans-melbourne-united::2026-12-23T09:00:00.000Z",
-    "league": "NBL",
-    "home_team": "Melbourne United",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3608/image",
-    "away_team": "Cairns Taipans",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3604/image",
-    "start_time": "2026-12-23T15:00:00+05:45",
-    "end_time": "2026-12-23T17:30:00+05:45"
-  },
-  {
     "id": "football::band-rmaspor-genclerbirligi::2026-12-23T10:00:00.000Z",
     "league": "Turkish Cup",
     "home_team": "Bandırmaspor",
@@ -37,17 +27,7 @@
     "away_team": "Gençlerbirliği",
     "away_flag": "https://assets.footylogos.com/logos/genclerbirligi/genclerbirligi-logo-footylogos.svg",
     "start_time": "2026-12-23T15:45:00+05:45",
-    "end_time": "2026-12-23T18:00:00+05:45"
-  },
-  {
-    "id": "basketball::fubon-braves-nagasaki-velca::2026-12-23T10:00:00.000Z",
-    "league": "East Asia Super League",
-    "home_team": "Nagasaki Velca",
-    "home_flag": "https://img.sofascore.com/api/v1/team/405014/image",
-    "away_team": "Fubon Braves",
-    "away_flag": "https://img.sofascore.com/api/v1/team/266680/image",
-    "start_time": "2026-12-23T16:10:00+05:45",
-    "end_time": "2026-12-23T18:40:00+05:45"
+    "end_time": "2026-12-23T17:45:00+05:45"
   },
   {
     "id": "basketball::alvark-tokyo-khasin-khuleguud::2026-12-23T11:00:00.000Z",
