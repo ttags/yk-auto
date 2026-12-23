@@ -260,6 +260,16 @@
     "end_time": "2026-12-24T18:00:00+05:45"
   },
   {
+    "id": "cricket::hobart-hurricanes-melbourne-renegades::2026-12-24T08:30:00.000Z",
+    "league": "Big Bash League",
+    "home_team": "Melbourne Renegades",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187761/image",
+    "away_team": "Hobart Hurricanes",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187759/image",
+    "start_time": "2026-12-24T14:15:00+05:45",
+    "end_time": "2026-12-24T18:15:00+05:45"
+  },
+  {
     "id": "cricket::indiaa-sri-lankaa::2026-12-24T13:30:00.000Z",
     "league": "Sri Lanka Tour of India",
     "home_team": "Sri Lankaa",
@@ -270,6 +280,16 @@
     "end_time": "2026-12-24T23:30:00+05:45"
   },
   {
+    "id": "football::corum-fk-goztepe::2026-12-24T14:00:00.000Z",
+    "league": "Türkiye Kupası",
+    "home_team": "Göztepe",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3054/image",
+    "away_team": "Çorum FK",
+    "away_flag": "https://img.sofascore.com/api/v1/team/77629/image",
+    "start_time": "2026-12-24T20:00:00+05:45",
+    "end_time": "2026-12-24T22:00:00+05:45"
+  },
+  {
     "id": "unknown::cedric-doumbe-jack-paul::2026-12-24T14:00:00.000Z",
     "league": "MVP",
     "home_team": "Jack Paul",
@@ -278,6 +298,46 @@
     "away_flag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
     "start_time": "2026-12-24T20:00:00+05:45",
     "end_time": "2026-12-24T23:00:00+05:45"
+  },
+  {
+    "id": "football::sebat-spor-kulubu-trabzonspor::2026-12-24T16:00:00.000Z",
+    "league": "Türkiye Kupası",
+    "home_team": "Trabzonspor",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3051/image",
+    "away_team": "Sebat Spor Kulübü",
+    "away_flag": "https://img.sofascore.com/api/v1/team/485453/image",
+    "start_time": "2026-12-24T22:00:00+05:45",
+    "end_time": "2026-12-25T00:00:00+05:45"
+  },
+  {
+    "id": "football::besiktas-jk-eskisehirspor::2026-12-24T17:30:00.000Z",
+    "league": "Türkiye Kupası",
+    "home_team": "Beşiktaş JK",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3050/image",
+    "away_team": "Eskişehirspor",
+    "away_flag": "https://img.sofascore.com/api/v1/team/6364/image",
+    "start_time": "2026-12-24T23:30:00+05:45",
+    "end_time": "2026-12-25T01:30:00+05:45"
+  },
+  {
+    "id": "american-football::houston-texans-philadelphia-eagles::2026-12-25T01:30:00.000Z",
+    "league": "NFL",
+    "home_team": "Philadelphia Eagles",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4428/image",
+    "away_team": "Houston Texans",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4324/image",
+    "start_time": "2026-12-25T07:15:00+05:45",
+    "end_time": "2026-12-25T10:35:00+05:45"
+  },
+  {
+    "id": "cricket::fata-cheetas-peshawar-markhors::2026-12-25T06:30:00.000Z",
+    "league": "National T20 Silver League",
+    "home_team": "FATA Cheetas",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187784/image",
+    "away_team": "Peshawar Markhors",
+    "away_flag": "https://img.sofascore.com/api/v1/team/1326866/image",
+    "start_time": "2026-12-25T12:30:00+05:45",
+    "end_time": "2026-12-25T16:30:00+05:45"
   },
   {
     "id": "unknown::one-one::2026-12-25T13:30:00.000Z",
