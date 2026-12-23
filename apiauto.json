@@ -10,16 +10,6 @@
     "end_time": "2026-12-23T18:15:00+05:45"
   },
   {
-    "id": "cricket::bbl-2026-bbl-2026::2026-12-23T08:00:00.000Z",
-    "league": "🏆Big Bash League 2026",
-    "home_team": "BBL 2026",
-    "home_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
-    "away_team": "BBL 2026",
-    "away_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
-    "start_time": "2026-12-23T14:00:00+05:45",
-    "end_time": "2026-12-23T18:00:00+05:45"
-  },
-  {
     "id": "football::band-rmaspor-genclerbirligi::2026-12-23T10:00:00.000Z",
     "league": "Turkish Cup",
     "home_team": "Bandırmaspor",
@@ -118,6 +108,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/47674/image",
     "start_time": "2026-12-23T21:35:00+05:45",
     "end_time": "2026-12-23T23:35:00+05:45"
+  },
+  {
+    "id": "cricket::al-ahli-al-nassr::2026-12-23T16:00:00.000Z",
+    "league": "🏆Saudi Super Cup",
+    "home_team": "Al Nassr",
+    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/101918.png",
+    "away_team": "Al Ahli",
+    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/2530.png",
+    "start_time": "2026-12-23T21:45:00+05:45",
+    "end_time": "2026-12-24T01:45:00+05:45"
   },
   {
     "id": "football::1461-trabzon-fk-alanyaspor::2026-12-23T16:00:00.000Z",
@@ -448,6 +448,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/3428/image",
     "start_time": "2026-12-24T09:30:00+05:45",
     "end_time": "2026-12-24T12:00:00+05:45"
+  },
+  {
+    "id": "cricket::bbl-2026-bbl-2026::2026-12-24T08:00:00.000Z",
+    "league": "🏆Big Bash League 2026",
+    "home_team": "BBL 2026",
+    "home_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
+    "away_team": "BBL 2026",
+    "away_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
+    "start_time": "2026-12-24T14:00:00+05:45",
+    "end_time": "2026-12-24T18:00:00+05:45"
   },
   {
     "id": "cricket::indiaa-sri-lankaa::2026-12-24T13:30:00.000Z",
