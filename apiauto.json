@@ -150,6 +150,16 @@
     "end_time": "2026-12-23T23:45:00+05:45"
   },
   {
+    "id": "basketball::bc-dubai-panathinaikos-bc::2026-12-23T16:00:00.000Z",
+    "league": "Euroleague",
+    "home_team": "BC Dubai",
+    "home_flag": "https://img.sofascore.com/api/v1/team/526165/image",
+    "away_team": "Panathinaikos BC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3508/image",
+    "start_time": "2026-12-23T22:00:00+05:45",
+    "end_time": "2026-12-24T00:30:00+05:45"
+  },
+  {
     "id": "football::1984-musspor-galatasaray::2026-12-23T17:30:00.000Z",
     "league": "Turkish Cup",
     "home_team": "Galatasaray",
@@ -208,6 +218,26 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/4364/image",
     "start_time": "2026-12-24T01:00:00+05:45",
     "end_time": "2026-12-24T04:20:00+05:45"
+  },
+  {
+    "id": "basketball::kk-crvena-zvezda-meridianbet-kosner-baskonia::2026-12-23T19:00:00.000Z",
+    "league": "Euroleague",
+    "home_team": "KK Crvena Zvezda Meridianbet",
+    "home_flag": "https://img.sofascore.com/api/v1/team/57183/image",
+    "away_team": "Kosner Baskonia",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3553/image",
+    "start_time": "2026-12-24T01:00:00+05:45",
+    "end_time": "2026-12-24T03:30:00+05:45"
+  },
+  {
+    "id": "basketball::ea7-emporio-armani-milano-paris-basketball::2026-12-23T19:30:00.000Z",
+    "league": "Euroleague",
+    "home_team": "EA7 Emporio Armani Milano",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3580/image",
+    "away_team": "Paris Basketball",
+    "away_flag": "https://img.sofascore.com/api/v1/team/295374/image",
+    "start_time": "2026-12-24T01:30:00+05:45",
+    "end_time": "2026-12-24T04:00:00+05:45"
   },
   {
     "id": "football::amal-tiznit-far-rabat::2026-12-23T20:00:00.000Z",
