@@ -1,15 +1,5 @@
 [
   {
-    "id": "football::inter-milan-lazio::2026-12-22T20:00:00.000Z",
-    "league": "Super Cup",
-    "home_team": "Inter Milan",
-    "home_flag": "https://img.singhs.com.np/team/8636.png",
-    "away_team": "Lazio",
-    "away_flag": "https://img.singhs.com.np/team/8543.png",
-    "start_time": "2026-12-23T01:45:00+05:45",
-    "end_time": "2026-12-23T03:45:00+05:45"
-  },
-  {
     "id": "cricket::adelaide-strikers-sydney-thunders::2026-12-23T08:00:00.000Z",
     "league": "Big Bash League",
     "home_team": "Sydney Thunders",
@@ -50,6 +40,26 @@
     "end_time": "2026-12-23T18:00:00+05:45"
   },
   {
+    "id": "basketball::fubon-braves-nagasaki-velca::2026-12-23T10:00:00.000Z",
+    "league": "East Asia Super League",
+    "home_team": "Nagasaki Velca",
+    "home_flag": "https://img.sofascore.com/api/v1/team/405014/image",
+    "away_team": "Fubon Braves",
+    "away_flag": "https://img.sofascore.com/api/v1/team/266680/image",
+    "start_time": "2026-12-23T16:10:00+05:45",
+    "end_time": "2026-12-23T18:40:00+05:45"
+  },
+  {
+    "id": "basketball::alvark-tokyo-khasin-khuleguud::2026-12-23T11:00:00.000Z",
+    "league": "East Asia Super League",
+    "home_team": "Khasin Khuleguud",
+    "home_flag": "https://img.sofascore.com/api/v1/team/1077216/image",
+    "away_team": "Alvark Tokyo",
+    "away_flag": "https://img.sofascore.com/api/v1/team/123560/image",
+    "start_time": "2026-12-23T17:10:00+05:45",
+    "end_time": "2026-12-23T19:40:00+05:45"
+  },
+  {
     "id": "football::samsunspor-sivasspor::2026-12-23T12:00:00.000Z",
     "league": "Turkish Cup",
     "home_team": "Sivasspor",
@@ -58,6 +68,16 @@
     "away_flag": "https://assets.footylogos.com/logos/samsunspor/samsunspor-logo-footylogos.svg",
     "start_time": "2026-12-23T17:45:00+05:45",
     "end_time": "2026-12-23T20:00:00+05:45"
+  },
+  {
+    "id": "basketball::hong-kong-eastern-long-lions-ryukyu-golden-kings::2026-12-23T12:00:00.000Z",
+    "league": "East Asia Super League",
+    "home_team": "Hong Kong Eastern Long Lions",
+    "home_flag": "https://img.sofascore.com/api/v1/team/286020/image",
+    "away_team": "Ryukyu Golden Kings",
+    "away_flag": "https://img.sofascore.com/api/v1/team/124608/image",
+    "start_time": "2026-12-23T18:10:00+05:45",
+    "end_time": "2026-12-23T20:40:00+05:45"
   },
   {
     "id": "cricket::d3-trophy-t20-d3-trophy-t20::2026-12-23T12:30:00.000Z",
