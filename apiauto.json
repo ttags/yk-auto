@@ -300,16 +300,6 @@
     "end_time": "2026-12-24T22:00:00+05:45"
   },
   {
-    "id": "unknown::cedric-doumbe-jack-paul::2026-12-24T14:00:00.000Z",
-    "league": "MVP",
-    "home_team": "Jack Paul",
-    "home_flag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
-    "away_team": "Cedric Doumbe",
-    "away_flag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
-    "start_time": "2026-12-24T20:00:00+05:45",
-    "end_time": "2026-12-24T23:00:00+05:45"
-  },
-  {
     "id": "football::al-ain-al-sharjah::2026-12-24T15:30:00.000Z",
     "league": "UAE Pro League",
     "home_team": "Al-Sharjah",
@@ -338,6 +328,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/6364/image",
     "start_time": "2026-12-24T23:30:00+05:45",
     "end_time": "2026-12-25T01:30:00+05:45"
+  },
+  {
+    "id": "unknown::cedric-doumbe-jack-paul::2026-12-24T19:00:00.000Z",
+    "league": "MVP",
+    "home_team": "Jack Paul",
+    "home_flag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
+    "away_team": "Cedric Doumbe",
+    "away_flag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
+    "start_time": "2026-12-25T01:00:00+05:45",
+    "end_time": "2026-12-25T04:00:00+05:45"
   },
   {
     "id": "american-football::tulane-green-wave-wyoming-cowboys::2026-12-24T19:30:00.000Z",
