@@ -240,16 +240,6 @@
     "end_time": "2026-12-24T12:00:00+05:45"
   },
   {
-    "id": "cricket::d3-trophy-t20-d3-trophy-t20::2026-12-24T06:30:00.000Z",
-    "league": "D3 Trophy T20 2026",
-    "home_team": "D3 Trophy T20",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-    "away_team": "D3 Trophy T20",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-    "start_time": "2026-12-24T12:30:00+05:45",
-    "end_time": "2026-12-24T16:30:00+05:45"
-  },
-  {
     "id": "cricket::bbl-2026-bbl-2026::2026-12-24T08:00:00.000Z",
     "league": "🏆Big Bash League 2026",
     "home_team": "BBL 2026",
@@ -268,6 +258,26 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/187759/image",
     "start_time": "2026-12-24T14:15:00+05:45",
     "end_time": "2026-12-24T18:15:00+05:45"
+  },
+  {
+    "id": "cricket::d3-trophy-t20-d3-trophy-t20::2026-12-24T12:00:00.000Z",
+    "league": "D3 Trophy T20 2026",
+    "home_team": "D3 Trophy T20",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+    "away_team": "D3 Trophy T20",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+    "start_time": "2026-12-24T18:00:00+05:45",
+    "end_time": "2026-12-24T22:00:00+05:45"
+  },
+  {
+    "id": "football::al-nasr-dubai-khor-fakkan::2026-12-24T13:00:00.000Z",
+    "league": "UAE Pro League",
+    "home_team": "Al-Nasr Dubai",
+    "home_flag": "https://img.sofascore.com/api/v1/team/46332/image",
+    "away_team": "Khor Fakkan",
+    "away_flag": "https://img.sofascore.com/api/v1/team/234227/image",
+    "start_time": "2026-12-24T18:50:00+05:45",
+    "end_time": "2026-12-24T20:50:00+05:45"
   },
   {
     "id": "cricket::indiaa-sri-lankaa::2026-12-24T13:30:00.000Z",
@@ -300,6 +310,16 @@
     "end_time": "2026-12-24T23:00:00+05:45"
   },
   {
+    "id": "football::al-ain-al-sharjah::2026-12-24T15:30:00.000Z",
+    "league": "UAE Pro League",
+    "home_team": "Al-Sharjah",
+    "home_flag": "https://img.sofascore.com/api/v1/team/34060/image",
+    "away_team": "Al-Ain",
+    "away_flag": "https://img.sofascore.com/api/v1/team/37082/image",
+    "start_time": "2026-12-24T21:35:00+05:45",
+    "end_time": "2026-12-24T23:35:00+05:45"
+  },
+  {
     "id": "football::sebat-spor-kulubu-trabzonspor::2026-12-24T16:00:00.000Z",
     "league": "Türkiye Kupası",
     "home_team": "Trabzonspor",
@@ -318,6 +338,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/6364/image",
     "start_time": "2026-12-24T23:30:00+05:45",
     "end_time": "2026-12-25T01:30:00+05:45"
+  },
+  {
+    "id": "american-football::tulane-green-wave-wyoming-cowboys::2026-12-24T19:30:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "Tulane Green Wave",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4285/image",
+    "away_team": "Wyoming Cowboys",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4347/image",
+    "start_time": "2026-12-25T01:30:00+05:45",
+    "end_time": "2026-12-25T04:50:00+05:45"
   },
   {
     "id": "american-football::houston-texans-philadelphia-eagles::2026-12-25T01:30:00.000Z",
