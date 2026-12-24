@@ -150,6 +150,16 @@
     "end_time": "2026-12-26T20:30:00+05:45"
   },
   {
+    "id": "cricket::india-sri-lanka::2026-12-26T13:30:00.000Z",
+    "league": "T20 International",
+    "home_team": "India",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187765/image",
+    "away_team": "Sri Lanka",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187756/image",
+    "start_time": "2026-12-26T19:30:00+05:45",
+    "end_time": "2026-12-26T23:30:00+05:45"
+  },
+  {
     "id": "football::birmingham-city-blackburn-rovers::2026-12-26T15:00:00.000Z",
     "league": "Championship",
     "home_team": "Blackburn Rovers",
