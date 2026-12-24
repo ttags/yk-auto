@@ -240,14 +240,14 @@
     "end_time": "2026-12-24T12:00:00+05:45"
   },
   {
-    "id": "cricket::d3-trophy-t20-d3-trophy-t20::2026-12-24T05:00:00.000Z",
+    "id": "cricket::d3-trophy-t20-d3-trophy-t20::2026-12-24T06:30:00.000Z",
     "league": "D3 Trophy T20 2026",
     "home_team": "D3 Trophy T20",
     "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
     "away_team": "D3 Trophy T20",
     "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-    "start_time": "2026-12-24T11:00:00+05:45",
-    "end_time": "2026-12-24T15:00:00+05:45"
+    "start_time": "2026-12-24T12:30:00+05:45",
+    "end_time": "2026-12-24T16:30:00+05:45"
   },
   {
     "id": "cricket::bbl-2026-bbl-2026::2026-12-24T08:00:00.000Z",
@@ -328,16 +328,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/4324/image",
     "start_time": "2026-12-25T07:15:00+05:45",
     "end_time": "2026-12-25T10:35:00+05:45"
-  },
-  {
-    "id": "cricket::fata-cheetas-peshawar-markhors::2026-12-25T06:30:00.000Z",
-    "league": "National T20 Silver League",
-    "home_team": "FATA Cheetas",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187784/image",
-    "away_team": "Peshawar Markhors",
-    "away_flag": "https://img.sofascore.com/api/v1/team/1326866/image",
-    "start_time": "2026-12-25T12:30:00+05:45",
-    "end_time": "2026-12-25T16:30:00+05:45"
   },
   {
     "id": "unknown::one-one::2026-12-25T13:30:00.000Z",
