@@ -151,7 +151,7 @@
   },
   {
     "id": "cricket::australia-new-zealand::2026-12-25T23:30:00.000Z",
-    "league": "🏆Test Series",
+    "league": "New Zealand tour of Australia, 2026-27",
     "home_team": "Australia",
     "home_flag": "https://aimages.willow.tv/teamLogos/australia.png",
     "away_team": "New Zealand",
@@ -200,8 +200,18 @@
     "end_time": "2026-12-26T12:00:00+05:45"
   },
   {
+    "id": "cricket::brisbane-heat-sydney-sixers::2026-12-26T07:00:00.000Z",
+    "league": "Big Bash League 2026-27",
+    "home_team": "Sydney Sixers",
+    "home_flag": "https://aimages.willow.tv/teamLogos/sydneysixers.png",
+    "away_team": "Brisbane Heat",
+    "away_flag": "https://aimages.willow.tv/teamLogos/brisbaneheat.png",
+    "start_time": "2026-12-26T12:50:00+05:45",
+    "end_time": "2026-12-26T16:50:00+05:45"
+  },
+  {
     "id": "cricket::england-south-africa::2026-12-26T08:00:00.000Z",
-    "league": "🏆Test Series",
+    "league": "England tour of South Africa, 2026-27",
     "home_team": "South Africa",
     "home_flag": "https://aimages.willow.tv/teamLogos/southafrica.png",
     "away_team": "England",
@@ -256,6 +266,16 @@
     "home_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
     "away_team": "BBL 2026",
     "away_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
+    "start_time": "2026-12-26T16:00:00+05:45",
+    "end_time": "2026-12-26T20:00:00+05:45"
+  },
+  {
+    "id": "cricket::melbourne-stars-perth-scorchers::2026-12-26T10:00:00.000Z",
+    "league": "Big Bash League 2026-27",
+    "home_team": "Perth Scorchers",
+    "home_flag": "https://aimages.willow.tv/teamLogos/perthscorchers.png",
+    "away_team": "Melbourne Stars",
+    "away_flag": "https://aimages.willow.tv/teamLogos/melbournestars.png",
     "start_time": "2026-12-26T16:00:00+05:45",
     "end_time": "2026-12-26T20:00:00+05:45"
   },
