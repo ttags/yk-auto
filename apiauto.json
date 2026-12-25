@@ -50,6 +50,16 @@
     "end_time": "2026-12-25T22:00:00+05:45"
   },
   {
+    "id": "football::al-dhafra-al-jazira::2026-12-25T13:00:00.000Z",
+    "league": "UAE Pro League",
+    "home_team": "Al-Jazira",
+    "home_flag": "https://img.sofascore.com/api/v1/team/8090/image",
+    "away_team": "Al-Dhafra",
+    "away_flag": "https://img.sofascore.com/api/v1/team/81305/image",
+    "start_time": "2026-12-25T18:50:00+05:45",
+    "end_time": "2026-12-25T20:50:00+05:45"
+  },
+  {
     "id": "unknown::one-one::2026-12-25T13:30:00.000Z",
     "league": "ONE FRIDAY FIGHTS 184",
     "home_team": "ONE",
@@ -58,6 +68,36 @@
     "away_flag": "https://upload.wikimedia.org/wikipedia/en/b/b0/ONE_Championship_company_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
     "start_time": "2026-12-25T19:30:00+05:45",
     "end_time": "2026-12-25T22:30:00+05:45"
+  },
+  {
+    "id": "football::a-ali-al-ittifaq::2026-12-25T15:00:00.000Z",
+    "league": "Bahraini Premier League",
+    "home_team": "Al Ittifaq",
+    "home_flag": "https://img.sofascore.com/api/v1/team/213603/image",
+    "away_team": "A'ali",
+    "away_flag": "https://img.sofascore.com/api/v1/team/448068/image",
+    "start_time": "2026-12-25T21:00:00+05:45",
+    "end_time": "2026-12-25T23:00:00+05:45"
+  },
+  {
+    "id": "football::al-najma-manama::2026-12-25T15:00:00.000Z",
+    "league": "Bahraini Premier League",
+    "home_team": "Manama",
+    "home_flag": "https://img.sofascore.com/api/v1/team/45478/image",
+    "away_team": "Al Najma",
+    "away_flag": "https://img.sofascore.com/api/v1/team/45475/image",
+    "start_time": "2026-12-25T21:00:00+05:45",
+    "end_time": "2026-12-25T23:00:00+05:45"
+  },
+  {
+    "id": "football::al-wahda-fc-shabab-al-ahli-dubai::2026-12-25T15:30:00.000Z",
+    "league": "UAE Pro League",
+    "home_team": "Shabab Al-Ahli Dubai",
+    "home_flag": "https://img.sofascore.com/api/v1/team/264111/image",
+    "away_team": "Al-Wahda FC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/264115/image",
+    "start_time": "2026-12-25T21:35:00+05:45",
+    "end_time": "2026-12-25T23:35:00+05:45"
   },
   {
     "id": "basketball::new-york-knicks-san-antonio-spurs::2026-12-25T17:00:00.000Z",
@@ -168,6 +208,46 @@
     "away_flag": "https://aimages.willow.tv/teamLogos/england.png",
     "start_time": "2026-12-26T13:45:00+05:45",
     "end_time": "2026-12-26T18:00:00+05:45"
+  },
+  {
+    "id": "football::abahani-limited-dhaka-city-club-dhaka::2026-12-26T08:30:00.000Z",
+    "league": "Bangladesh Football League",
+    "home_team": "City Club Dhaka",
+    "home_flag": "https://img.sofascore.com/api/v1/team/1079783/image",
+    "away_team": "Abahani Limited Dhaka",
+    "away_flag": "https://img.sofascore.com/api/v1/team/246836/image",
+    "start_time": "2026-12-26T14:30:00+05:45",
+    "end_time": "2026-12-26T16:30:00+05:45"
+  },
+  {
+    "id": "football::brothers-union-fakirerpool-young-men-s-club::2026-12-26T08:30:00.000Z",
+    "league": "Bangladesh Football League",
+    "home_team": "Fakirerpool Young Men's Club",
+    "home_flag": "https://img.sofascore.com/api/v1/team/238724/image",
+    "away_team": "Brothers Union",
+    "away_flag": "https://img.sofascore.com/api/v1/team/254080/image",
+    "start_time": "2026-12-26T14:30:00+05:45",
+    "end_time": "2026-12-26T16:30:00+05:45"
+  },
+  {
+    "id": "football::fortis-fc-rahmatganj-mfs::2026-12-26T08:30:00.000Z",
+    "league": "Bangladesh Football League",
+    "home_team": "Rahmatganj MFS",
+    "home_flag": "https://img.sofascore.com/api/v1/team/230294/image",
+    "away_team": "Fortis FC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/375005/image",
+    "start_time": "2026-12-26T14:30:00+05:45",
+    "end_time": "2026-12-26T16:30:00+05:45"
+  },
+  {
+    "id": "football::newcastle-jets-western-sydney-wanderers::2026-12-26T08:30:00.000Z",
+    "league": "A-League Men",
+    "home_team": "Western Sydney Wanderers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/72926/image",
+    "away_team": "Newcastle Jets",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2934/image",
+    "start_time": "2026-12-26T14:40:00+05:45",
+    "end_time": "2026-12-26T16:40:00+05:45"
   },
   {
     "id": "cricket::bbl-2026-bbl-2026::2026-12-26T10:00:00.000Z",
