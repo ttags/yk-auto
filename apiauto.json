@@ -1,35 +1,5 @@
 [
   {
-    "id": "basketball::boston-celtics-miami-heat::2026-12-25T19:30:00.000Z",
-    "league": "NBA",
-    "home_team": "Boston Celtics",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3422/image",
-    "away_team": "Miami Heat",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3435/image",
-    "start_time": "2026-12-26T01:30:00+05:45",
-    "end_time": "2026-12-26T04:00:00+05:45"
-  },
-  {
-    "id": "american-football::buffalo-bills-denver-broncos::2026-12-25T21:30:00.000Z",
-    "league": "NFL",
-    "home_team": "Denver Broncos",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4418/image",
-    "away_team": "Buffalo Bills",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4414/image",
-    "start_time": "2026-12-26T03:30:00+05:45",
-    "end_time": "2026-12-26T06:50:00+05:45"
-  },
-  {
-    "id": "basketball::los-angeles-lakers-philadelphia-76ers::2026-12-25T22:00:00.000Z",
-    "league": "NBA",
-    "home_team": "Los Angeles Lakers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3427/image",
-    "away_team": "Philadelphia 76ers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3420/image",
-    "start_time": "2026-12-26T04:00:00+05:45",
-    "end_time": "2026-12-26T06:30:00+05:45"
-  },
-  {
     "id": "cricket::australia-new-zealand::2026-12-25T23:30:00.000Z",
     "league": "New Zealand tour of Australia, 2026-27",
     "home_team": "Australia",
@@ -40,26 +10,6 @@
     "end_time": "2026-12-26T09:15:00+05:45"
   },
   {
-    "id": "basketball::minnesota-timberwolves-oklahoma-city-thunder::2026-12-26T01:00:00.000Z",
-    "league": "NBA",
-    "home_team": "Minnesota Timberwolves",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3426/image",
-    "away_team": "Oklahoma City Thunder",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3418/image",
-    "start_time": "2026-12-26T07:00:00+05:45",
-    "end_time": "2026-12-26T09:30:00+05:45"
-  },
-  {
-    "id": "american-football::los-angeles-rams-seattle-seahawks::2026-12-26T01:30:00.000Z",
-    "league": "NFL",
-    "home_team": "Seattle Seahawks",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4430/image",
-    "away_team": "Los Angeles Rams",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4387/image",
-    "start_time": "2026-12-26T07:15:00+05:45",
-    "end_time": "2026-12-26T10:35:00+05:45"
-  },
-  {
     "id": "cricket::australia-new-zealand::2026-12-26T02:00:00.000Z",
     "league": "New Zealand Tour of Australia",
     "home_team": "Australia",
@@ -68,16 +18,6 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
     "start_time": "2026-12-26T08:00:00+05:45",
     "end_time": "2026-12-26T15:20:00+05:45"
-  },
-  {
-    "id": "basketball::denver-nuggets-golden-state-warriors::2026-12-26T03:30:00.000Z",
-    "league": "NBA",
-    "home_team": "Golden State Warriors",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3428/image",
-    "away_team": "Denver Nuggets",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3417/image",
-    "start_time": "2026-12-26T09:30:00+05:45",
-    "end_time": "2026-12-26T12:00:00+05:45"
   },
   {
     "id": "cricket::brisbane-heat-sydney-sixers::2026-12-26T07:00:00.000Z",
@@ -97,7 +37,7 @@
     "away_team": "England",
     "away_flag": "https://aimages.willow.tv/teamLogos/england.png",
     "start_time": "2026-12-26T13:45:00+05:45",
-    "end_time": "2026-12-26T18:00:00+05:45"
+    "end_time": "2026-12-26T17:45:00+05:45"
   },
   {
     "id": "football::newcastle-jets-western-sydney-wanderers::2026-12-26T08:30:00.000Z",
@@ -107,37 +47,7 @@
     "away_team": "Newcastle Jets",
     "away_flag": "https://assets.footylogos.com/logos/newcastle-jets/newcastle-jets-logo-footylogos.svg",
     "start_time": "2026-12-26T14:25:00+05:45",
-    "end_time": "2026-12-26T16:40:00+05:45"
-  },
-  {
-    "id": "football::abahani-limited-dhaka-city-club-dhaka::2026-12-26T08:30:00.000Z",
-    "league": "Bangladesh Football League",
-    "home_team": "City Club Dhaka",
-    "home_flag": "https://img.sofascore.com/api/v1/team/1079783/image",
-    "away_team": "Abahani Limited Dhaka",
-    "away_flag": "https://img.sofascore.com/api/v1/team/246836/image",
-    "start_time": "2026-12-26T14:30:00+05:45",
-    "end_time": "2026-12-26T16:30:00+05:45"
-  },
-  {
-    "id": "football::brothers-union-fakirerpool-young-men-s-club::2026-12-26T08:30:00.000Z",
-    "league": "Bangladesh Football League",
-    "home_team": "Fakirerpool Young Men's Club",
-    "home_flag": "https://img.sofascore.com/api/v1/team/238724/image",
-    "away_team": "Brothers Union",
-    "away_flag": "https://img.sofascore.com/api/v1/team/254080/image",
-    "start_time": "2026-12-26T14:30:00+05:45",
-    "end_time": "2026-12-26T16:30:00+05:45"
-  },
-  {
-    "id": "football::fortis-fc-rahmatganj-mfs::2026-12-26T08:30:00.000Z",
-    "league": "Bangladesh Football League",
-    "home_team": "Rahmatganj MFS",
-    "home_flag": "https://img.sofascore.com/api/v1/team/230294/image",
-    "away_team": "Fortis FC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/375005/image",
-    "start_time": "2026-12-26T14:30:00+05:45",
-    "end_time": "2026-12-26T16:30:00+05:45"
+    "end_time": "2026-12-26T16:25:00+05:45"
   },
   {
     "id": "cricket::bbl-2026-bbl-2026::2026-12-26T10:00:00.000Z",
@@ -158,16 +68,6 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313470.logo.png",
     "start_time": "2026-12-26T16:00:00+05:45",
     "end_time": "2026-12-26T20:00:00+05:45"
-  },
-  {
-    "id": "cricket::d3-trophy-t20-d3-trophy-t20::2026-12-26T12:00:00.000Z",
-    "league": "D3 Trophy T20 2026",
-    "home_team": "D3 Trophy T20",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-    "away_team": "D3 Trophy T20",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-    "start_time": "2026-12-26T18:00:00+05:45",
-    "end_time": "2026-12-26T22:00:00+05:45"
   },
   {
     "id": "football::aston-villa-leeds-united::2026-12-26T12:30:00.000Z",
@@ -400,6 +300,16 @@
     "end_time": "2026-12-27T02:00:00+05:45"
   },
   {
+    "id": "american-football::northwestern-wildcats-virginia-cavaliers::2026-12-26T17:00:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "Northwestern Wildcats",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4366/image",
+    "away_team": "Virginia Cavaliers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/61356/image",
+    "start_time": "2026-12-26T23:00:00+05:45",
+    "end_time": "2026-12-27T02:20:00+05:45"
+  },
+  {
     "id": "football::hull-city-liverpool::2026-12-26T17:30:00.000Z",
     "league": "Premier League",
     "home_team": "Hull City",
@@ -417,7 +327,7 @@
     "away_team": "Rangers",
     "away_flag": "https://assets.footylogos.com/logos/rangers/rangers-logo-footylogos.svg",
     "start_time": "2026-12-26T23:30:00+05:45",
-    "end_time": "2026-12-27T01:30:00+05:45"
+    "end_time": "2026-12-27T01:45:00+05:45"
   },
   {
     "id": "rugby::gloucester-rugby-sale-sharks::2026-12-26T17:30:00.000Z",
@@ -440,6 +350,26 @@
     "end_time": "2026-12-27T01:30:00+05:45"
   },
   {
+    "id": "basketball::portland-trail-blazers-washington-wizards::2026-12-26T18:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Washington Wizards",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3431/image",
+    "away_team": "Portland Trail Blazers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3414/image",
+    "start_time": "2026-12-27T00:00:00+05:45",
+    "end_time": "2026-12-27T02:30:00+05:45"
+  },
+  {
+    "id": "american-football::james-madison-dukes-pittsburgh-panthers::2026-12-26T19:00:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "Pittsburgh Panthers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/47362/image",
+    "away_team": "James Madison Dukes",
+    "away_flag": "https://img.sofascore.com/api/v1/team/296503/image",
+    "start_time": "2026-12-27T01:00:00+05:45",
+    "end_time": "2026-12-27T04:20:00+05:45"
+  },
+  {
     "id": "football::manchester-city-newcastle-united::2026-12-26T20:00:00.000Z",
     "league": "Premier League",
     "home_team": "Newcastle United",
@@ -450,6 +380,56 @@
     "end_time": "2026-12-27T04:00:00+05:45"
   },
   {
+    "id": "american-football::illinois-fighting-illini-north-carolina-tar-heels::2026-12-26T20:30:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "North Carolina Tar Heels",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4307/image",
+    "away_team": "Illinois Fighting Illini",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4293/image",
+    "start_time": "2026-12-27T02:30:00+05:45",
+    "end_time": "2026-12-27T05:50:00+05:45"
+  },
+  {
+    "id": "basketball::atlanta-hawks-charlotte-hornets::2026-12-26T20:30:00.000Z",
+    "league": "NBA",
+    "home_team": "Atlanta Hawks",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3423/image",
+    "away_team": "Charlotte Hornets",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3430/image",
+    "start_time": "2026-12-27T02:30:00+05:45",
+    "end_time": "2026-12-27T05:00:00+05:45"
+  },
+  {
+    "id": "american-football::cincinnati-bengals-indianapolis-colts::2026-12-26T21:30:00.000Z",
+    "league": "NFL",
+    "home_team": "Indianapolis Colts",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4421/image",
+    "away_team": "Cincinnati Bengals",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4416/image",
+    "start_time": "2026-12-27T03:30:00+05:45",
+    "end_time": "2026-12-27T06:50:00+05:45"
+  },
+  {
+    "id": "basketball::indiana-pacers-utah-jazz::2026-12-26T22:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Utah Jazz",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3434/image",
+    "away_team": "Indiana Pacers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3419/image",
+    "start_time": "2026-12-27T04:00:00+05:45",
+    "end_time": "2026-12-27T06:30:00+05:45"
+  },
+  {
+    "id": "basketball::brooklyn-nets-new-orleans-pelicans::2026-12-26T23:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Brooklyn Nets",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3436/image",
+    "away_team": "New Orleans Pelicans",
+    "away_flag": "https://img.sofascore.com/api/v1/team/5539/image",
+    "start_time": "2026-12-27T05:00:00+05:45",
+    "end_time": "2026-12-27T07:30:00+05:45"
+  },
+  {
     "id": "cricket::central-hinds-wellington-blaze::2026-12-26T23:00:00.000Z",
     "league": "Women's Super Smash",
     "home_team": "Central Hinds",
@@ -458,6 +438,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/414008/image",
     "start_time": "2026-12-27T05:00:00+05:45",
     "end_time": "2026-12-27T09:00:00+05:45"
+  },
+  {
+    "id": "hockey::florida-panthers-tampa-bay-lightning::2026-12-26T23:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Florida Panthers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3687/image",
+    "away_team": "Tampa Bay Lightning",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3694/image",
+    "start_time": "2026-12-27T05:00:00+05:45",
+    "end_time": "2026-12-27T07:30:00+05:45"
   },
   {
     "id": "cricket::auckland-hearts-northern-brave-women::2026-12-26T23:30:00.000Z",
@@ -480,6 +470,76 @@
     "end_time": "2026-12-27T09:30:00+05:45"
   },
   {
+    "id": "basketball::orlando-magic-toronto-raptors::2026-12-27T00:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Orlando Magic",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3437/image",
+    "away_team": "Toronto Raptors",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3433/image",
+    "start_time": "2026-12-27T06:00:00+05:45",
+    "end_time": "2026-12-27T08:30:00+05:45"
+  },
+  {
+    "id": "hockey::boston-bruins-new-york-islanders::2026-12-27T00:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Boston Bruins",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3677/image",
+    "away_team": "New York Islanders",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3703/image",
+    "start_time": "2026-12-27T06:00:00+05:45",
+    "end_time": "2026-12-27T08:30:00+05:45"
+  },
+  {
+    "id": "hockey::buffalo-sabres-new-jersey-devils::2026-12-27T00:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Buffalo Sabres",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3678/image",
+    "away_team": "New Jersey Devils",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3704/image",
+    "start_time": "2026-12-27T06:00:00+05:45",
+    "end_time": "2026-12-27T08:30:00+05:45"
+  },
+  {
+    "id": "hockey::carolina-hurricanes-pittsburgh-penguins::2026-12-27T00:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Carolina Hurricanes",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3680/image",
+    "away_team": "Pittsburgh Penguins",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3697/image",
+    "start_time": "2026-12-27T06:00:00+05:45",
+    "end_time": "2026-12-27T08:30:00+05:45"
+  },
+  {
+    "id": "hockey::detroit-red-wings-nashville-predators::2026-12-27T00:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Nashville Predators",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3705/image",
+    "away_team": "Detroit Red Wings",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3685/image",
+    "start_time": "2026-12-27T06:00:00+05:45",
+    "end_time": "2026-12-27T08:30:00+05:45"
+  },
+  {
+    "id": "hockey::minnesota-wild-winnipeg-jets::2026-12-27T00:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Minnesota Wild",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3689/image",
+    "away_team": "Winnipeg Jets",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3676/image",
+    "start_time": "2026-12-27T06:00:00+05:45",
+    "end_time": "2026-12-27T08:30:00+05:45"
+  },
+  {
+    "id": "hockey::montreal-canadiens-toronto-maple-leafs::2026-12-27T00:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Montréal Canadiens",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3690/image",
+    "away_team": "Toronto Maple Leafs",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3693/image",
+    "start_time": "2026-12-27T06:00:00+05:45",
+    "end_time": "2026-12-27T08:30:00+05:45"
+  },
+  {
     "id": "cricket::australia-new-zealand::2026-12-27T00:30:00.000Z",
     "league": "Trans-Tasman Trophy",
     "home_team": "Australia",
@@ -488,6 +548,46 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
     "start_time": "2026-12-27T06:30:00+05:45",
     "end_time": "2026-12-27T10:30:00+05:45"
+  },
+  {
+    "id": "american-football::minnesota-vikings-washington-commanders::2026-12-27T01:00:00.000Z",
+    "league": "NFL",
+    "home_team": "Minnesota Vikings",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4423/image",
+    "away_team": "Washington Commanders",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4432/image",
+    "start_time": "2026-12-27T07:00:00+05:45",
+    "end_time": "2026-12-27T10:20:00+05:45"
+  },
+  {
+    "id": "basketball::chicago-bulls-detroit-pistons::2026-12-27T01:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Chicago Bulls",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3409/image",
+    "away_team": "Detroit Pistons",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3424/image",
+    "start_time": "2026-12-27T07:00:00+05:45",
+    "end_time": "2026-12-27T09:30:00+05:45"
+  },
+  {
+    "id": "basketball::dallas-mavericks-phoenix-suns::2026-12-27T01:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Dallas Mavericks",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3411/image",
+    "away_team": "Phoenix Suns",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3416/image",
+    "start_time": "2026-12-27T07:00:00+05:45",
+    "end_time": "2026-12-27T09:30:00+05:45"
+  },
+  {
+    "id": "hockey::columbus-blue-jackets-washington-capitals::2026-12-27T01:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Washington Capitals",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3691/image",
+    "away_team": "Columbus Blue Jackets",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3683/image",
+    "start_time": "2026-12-27T07:00:00+05:45",
+    "end_time": "2026-12-27T09:30:00+05:45"
   },
   {
     "id": "unknown::collision-collision::2026-12-27T01:00:00.000Z",
@@ -520,6 +620,36 @@
     "end_time": "2026-12-27T12:45:00+05:45"
   },
   {
+    "id": "hockey::calgary-flames-vancouver-canucks::2026-12-27T03:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Calgary Flames",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3679/image",
+    "away_team": "Vancouver Canucks",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3692/image",
+    "start_time": "2026-12-27T09:00:00+05:45",
+    "end_time": "2026-12-27T11:30:00+05:45"
+  },
+  {
+    "id": "hockey::los-angeles-kings-utah-mammoth::2026-12-27T03:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Los Angeles Kings",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3688/image",
+    "away_team": "Utah Mammoth",
+    "away_flag": "https://img.sofascore.com/api/v1/team/530472/image",
+    "start_time": "2026-12-27T09:00:00+05:45",
+    "end_time": "2026-12-27T11:30:00+05:45"
+  },
+  {
+    "id": "hockey::san-jose-sharks-vegas-golden-knights::2026-12-27T03:00:00.000Z",
+    "league": "NHL",
+    "home_team": "San Jose Sharks",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3696/image",
+    "away_team": "Vegas Golden Knights",
+    "away_flag": "https://img.sofascore.com/api/v1/team/257523/image",
+    "start_time": "2026-12-27T09:00:00+05:45",
+    "end_time": "2026-12-27T11:30:00+05:45"
+  },
+  {
     "id": "cricket::auckland-aces-northern-districts::2026-12-27T03:30:00.000Z",
     "league": "Super Smash",
     "home_team": "Auckland Aces",
@@ -540,6 +670,36 @@
     "end_time": "2026-12-27T13:20:00+05:45"
   },
   {
+    "id": "basketball::los-angeles-clippers-memphis-grizzlies::2026-12-27T03:30:00.000Z",
+    "league": "NBA",
+    "home_team": "Los Angeles Clippers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3425/image",
+    "away_team": "Memphis Grizzlies",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3415/image",
+    "start_time": "2026-12-27T09:30:00+05:45",
+    "end_time": "2026-12-27T12:00:00+05:45"
+  },
+  {
+    "id": "football::auckland-fc-melbourne-city::2026-12-27T07:00:00.000Z",
+    "league": "A-League Men",
+    "home_team": "Melbourne City",
+    "home_flag": "https://img.sofascore.com/api/v1/team/42210/image",
+    "away_team": "Auckland FC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/800224/image",
+    "start_time": "2026-12-27T13:00:00+05:45",
+    "end_time": "2026-12-27T15:00:00+05:45"
+  },
+  {
+    "id": "cricket::england-south-africa::2026-12-27T08:00:00.000Z",
+    "league": "Basil D'Oliveira Trophy",
+    "home_team": "South Africa",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187747/image",
+    "away_team": "England",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187757/image",
+    "start_time": "2026-12-27T14:00:00+05:45",
+    "end_time": "2026-12-27T18:00:00+05:45"
+  },
+  {
     "id": "cricket::melbourne-renegades-sydney-thunder::2026-12-27T08:30:00.000Z",
     "league": "Big Bash League",
     "home_team": "Sydney Thunder",
@@ -548,6 +708,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/187761/image",
     "start_time": "2026-12-27T14:15:00+05:45",
     "end_time": "2026-12-27T18:15:00+05:45"
+  },
+  {
+    "id": "football::adelaide-united-central-coast-mariners::2026-12-27T09:00:00.000Z",
+    "league": "A-League Men",
+    "home_team": "Adelaide United",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2946/image",
+    "away_team": "Central Coast Mariners",
+    "away_flag": "https://img.sofascore.com/api/v1/team/5966/image",
+    "start_time": "2026-12-27T15:00:00+05:45",
+    "end_time": "2026-12-27T17:00:00+05:45"
   },
   {
     "id": "cricket::indiaa-sri-lankaa::2026-12-27T13:30:00.000Z",
@@ -578,6 +748,26 @@
     "away_flag": "https://img.singhs.com.np/team/8455.png",
     "start_time": "2026-12-27T19:45:00+05:45",
     "end_time": "2026-12-27T22:00:00+05:45"
+  },
+  {
+    "id": "football::cf-estrela-amadora-santa-clara::2026-12-27T15:30:00.000Z",
+    "league": "Liga Portugal Betclic",
+    "home_team": "Santa Clara",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3011/image",
+    "away_team": "CF Estrela Amadora",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3035/image",
+    "start_time": "2026-12-27T21:30:00+05:45",
+    "end_time": "2026-12-27T23:30:00+05:45"
+  },
+  {
+    "id": "football::al-nassr-al-wasl::2026-12-27T16:00:00.000Z",
+    "league": "AFC Champions League Elite",
+    "home_team": "Al-Nassr",
+    "home_flag": "https://img.sofascore.com/api/v1/team/23400/image",
+    "away_team": "Al Wasl",
+    "away_flag": "https://img.sofascore.com/api/v1/team/47674/image",
+    "start_time": "2026-12-27T22:00:00+05:45",
+    "end_time": "2026-12-28T00:00:00+05:45"
   },
   {
     "id": "football::manchester-united-nottingham-forest::2026-12-27T16:30:00.000Z",
