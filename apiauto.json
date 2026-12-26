@@ -50,6 +50,16 @@
     "end_time": "2026-12-27T05:00:00+05:45"
   },
   {
+    "id": "hockey::finland-u20-sweden-u20::2026-12-26T20:30:00.000Z",
+    "league": "World Junior Ice Hockey Championships",
+    "home_team": "Sweden U20",
+    "home_flag": "https://img.sofascore.com/api/v1/team/39512/image",
+    "away_team": "Finland U20",
+    "away_flag": "https://img.sofascore.com/api/v1/team/6391/image",
+    "start_time": "2026-12-27T02:30:00+05:45",
+    "end_time": "2026-12-27T05:00:00+05:45"
+  },
+  {
     "id": "american-football::cincinnati-bengals-indianapolis-colts::2026-12-26T21:30:00.000Z",
     "league": "NFL",
     "home_team": "Indianapolis Colts",
