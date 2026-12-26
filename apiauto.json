@@ -1,15 +1,5 @@
 [
   {
-    "id": "basketball::portland-trail-blazers-washington-wizards::2026-12-26T18:00:00.000Z",
-    "league": "NBA",
-    "home_team": "Washington Wizards",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3431/image",
-    "away_team": "Portland Trail Blazers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3414/image",
-    "start_time": "2026-12-27T00:00:00+05:45",
-    "end_time": "2026-12-27T02:30:00+05:45"
-  },
-  {
     "id": "american-football::james-madison-dukes-pittsburgh-panthers::2026-12-26T19:00:00.000Z",
     "league": "NCAA Division FBS",
     "home_team": "Pittsburgh Panthers",
@@ -90,16 +80,6 @@
     "end_time": "2026-12-27T07:30:00+05:45"
   },
   {
-    "id": "cricket::central-hinds-wellington-blaze::2026-12-26T23:00:00.000Z",
-    "league": "Women's Super Smash",
-    "home_team": "Central Hinds",
-    "home_flag": "https://img.sofascore.com/api/v1/team/447949/image",
-    "away_team": "Wellington Blaze",
-    "away_flag": "https://img.sofascore.com/api/v1/team/414008/image",
-    "start_time": "2026-12-27T05:00:00+05:45",
-    "end_time": "2026-12-27T09:00:00+05:45"
-  },
-  {
     "id": "hockey::florida-panthers-tampa-bay-lightning::2026-12-26T23:00:00.000Z",
     "league": "NHL",
     "home_team": "Florida Panthers",
@@ -108,26 +88,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/3694/image",
     "start_time": "2026-12-27T05:00:00+05:45",
     "end_time": "2026-12-27T07:30:00+05:45"
-  },
-  {
-    "id": "cricket::auckland-hearts-northern-brave-women::2026-12-26T23:30:00.000Z",
-    "league": "Women's Super Smash",
-    "home_team": "Auckland Hearts",
-    "home_flag": "https://img.sofascore.com/api/v1/team/414007/image",
-    "away_team": "Northern Brave Women",
-    "away_flag": "https://img.sofascore.com/api/v1/team/414006/image",
-    "start_time": "2026-12-27T05:30:00+05:45",
-    "end_time": "2026-12-27T09:30:00+05:45"
-  },
-  {
-    "id": "cricket::canterbury-magicians-otago-sparks::2026-12-26T23:30:00.000Z",
-    "league": "Women's Super Smash",
-    "home_team": "Otago Sparks",
-    "home_flag": "https://img.sofascore.com/api/v1/team/414009/image",
-    "away_team": "Canterbury Magicians",
-    "away_flag": "https://img.sofascore.com/api/v1/team/447948/image",
-    "start_time": "2026-12-27T05:30:00+05:45",
-    "end_time": "2026-12-27T09:30:00+05:45"
   },
   {
     "id": "basketball::orlando-magic-toronto-raptors::2026-12-27T00:00:00.000Z",
