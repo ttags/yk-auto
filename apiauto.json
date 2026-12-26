@@ -120,6 +120,16 @@
     "end_time": "2026-12-26T18:00:00+05:45"
   },
   {
+    "id": "basketball::hong-kong-eastern-long-lions-taoyuan-pilots::2026-12-26T08:00:00.000Z",
+    "league": "East Asia Super League",
+    "home_team": "Hong Kong Eastern Long Lions",
+    "home_flag": "https://img.sofascore.com/api/v1/team/286020/image",
+    "away_team": "Taoyuan Pilots",
+    "away_flag": "https://img.sofascore.com/api/v1/team/411504/image",
+    "start_time": "2026-12-26T14:10:00+05:45",
+    "end_time": "2026-12-26T16:40:00+05:45"
+  },
+  {
     "id": "football::newcastle-jets-western-sydney-wanderers::2026-12-26T08:30:00.000Z",
     "league": "A-League Men",
     "home_team": "Western Sydney Wanderers",
