@@ -50,16 +50,6 @@
     "end_time": "2026-12-26T09:30:00+05:45"
   },
   {
-    "id": "unknown::smackdown-smackdown::2026-12-26T01:00:00.000Z",
-    "league": "Friday Night SmackDown",
-    "home_team": "SmackDown",
-    "home_flag": "https://d2thvodm3xyo6j.cloudfront.net/media/2021/05/485dcbc111ecb0b1-600x338.jpg",
-    "away_team": "SmackDown",
-    "away_flag": "https://d2thvodm3xyo6j.cloudfront.net/media/2021/05/485dcbc111ecb0b1-600x338.jpg",
-    "start_time": "2026-12-26T07:00:00+05:45",
-    "end_time": "2026-12-26T10:00:00+05:45"
-  },
-  {
     "id": "american-football::los-angeles-rams-seattle-seahawks::2026-12-26T01:30:00.000Z",
     "league": "NFL",
     "home_team": "Seattle Seahawks",
@@ -90,16 +80,6 @@
     "end_time": "2026-12-26T12:00:00+05:45"
   },
   {
-    "id": "cricket::d3-trophy-t20-d3-trophy-t20::2026-12-26T06:30:00.000Z",
-    "league": "D3 Trophy T20 2026",
-    "home_team": "D3 Trophy T20",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-    "away_team": "D3 Trophy T20",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-    "start_time": "2026-12-26T12:30:00+05:45",
-    "end_time": "2026-12-26T16:30:00+05:45"
-  },
-  {
     "id": "cricket::brisbane-heat-sydney-sixers::2026-12-26T07:00:00.000Z",
     "league": "Big Bash League",
     "home_team": "Sydney Sixers",
@@ -118,16 +98,6 @@
     "away_flag": "https://aimages.willow.tv/teamLogos/england.png",
     "start_time": "2026-12-26T13:45:00+05:45",
     "end_time": "2026-12-26T18:00:00+05:45"
-  },
-  {
-    "id": "basketball::hong-kong-eastern-long-lions-taoyuan-pilots::2026-12-26T08:00:00.000Z",
-    "league": "East Asia Super League",
-    "home_team": "Hong Kong Eastern Long Lions",
-    "home_flag": "https://img.sofascore.com/api/v1/team/286020/image",
-    "away_team": "Taoyuan Pilots",
-    "away_flag": "https://img.sofascore.com/api/v1/team/411504/image",
-    "start_time": "2026-12-26T14:10:00+05:45",
-    "end_time": "2026-12-26T16:40:00+05:45"
   },
   {
     "id": "football::newcastle-jets-western-sydney-wanderers::2026-12-26T08:30:00.000Z",
@@ -188,6 +158,16 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313470.logo.png",
     "start_time": "2026-12-26T16:00:00+05:45",
     "end_time": "2026-12-26T20:15:00+05:45"
+  },
+  {
+    "id": "cricket::d3-trophy-t20-d3-trophy-t20::2026-12-26T12:00:00.000Z",
+    "league": "D3 Trophy T20 2026",
+    "home_team": "D3 Trophy T20",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+    "away_team": "D3 Trophy T20",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+    "start_time": "2026-12-26T18:00:00+05:45",
+    "end_time": "2026-12-26T22:00:00+05:45"
   },
   {
     "id": "football::aston-villa-leeds-united::2026-12-26T12:30:00.000Z",
