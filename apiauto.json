@@ -230,16 +230,6 @@
     "end_time": "2026-12-27T15:20:00+05:45"
   },
   {
-    "id": "cricket::central-stags-wellington-firebirds::2026-12-27T03:00:00.000Z",
-    "league": "Super Smash",
-    "home_team": "Central Stags",
-    "home_flag": "https://img.sofascore.com/api/v1/team/241848/image",
-    "away_team": "Wellington Firebirds",
-    "away_flag": "https://img.sofascore.com/api/v1/team/241847/image",
-    "start_time": "2026-12-27T08:45:00+05:45",
-    "end_time": "2026-12-27T12:45:00+05:45"
-  },
-  {
     "id": "hockey::calgary-flames-vancouver-canucks::2026-12-27T03:00:00.000Z",
     "league": "NHL",
     "home_team": "Calgary Flames",
@@ -268,26 +258,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/257523/image",
     "start_time": "2026-12-27T09:00:00+05:45",
     "end_time": "2026-12-27T11:30:00+05:45"
-  },
-  {
-    "id": "cricket::auckland-aces-northern-districts::2026-12-27T03:30:00.000Z",
-    "league": "Super Smash",
-    "home_team": "Auckland Aces",
-    "home_flag": "https://img.sofascore.com/api/v1/team/241849/image",
-    "away_team": "Northern Districts",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187778/image",
-    "start_time": "2026-12-27T09:15:00+05:45",
-    "end_time": "2026-12-27T13:15:00+05:45"
-  },
-  {
-    "id": "cricket::canterbury-otago-volts::2026-12-27T03:30:00.000Z",
-    "league": "Super Smash",
-    "home_team": "Otago Volts",
-    "home_flag": "https://img.sofascore.com/api/v1/team/189202/image",
-    "away_team": "Canterbury",
-    "away_flag": "https://img.sofascore.com/api/v1/team/241846/image",
-    "start_time": "2026-12-27T09:20:00+05:45",
-    "end_time": "2026-12-27T13:20:00+05:45"
   },
   {
     "id": "basketball::los-angeles-clippers-memphis-grizzlies::2026-12-27T03:30:00.000Z",
