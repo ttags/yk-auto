@@ -210,6 +210,16 @@
     "end_time": "2026-12-27T15:20:00+05:45"
   },
   {
+    "id": "cricket::central-stags-wellington-firebirds::2026-12-27T03:00:00.000Z",
+    "league": "Super Smash",
+    "home_team": "Central Stags",
+    "home_flag": "https://img.sofascore.com/api/v1/team/241848/image",
+    "away_team": "Wellington Firebirds",
+    "away_flag": "https://img.sofascore.com/api/v1/team/241847/image",
+    "start_time": "2026-12-27T08:45:00+05:45",
+    "end_time": "2026-12-27T12:45:00+05:45"
+  },
+  {
     "id": "hockey::calgary-flames-vancouver-canucks::2026-12-27T03:00:00.000Z",
     "league": "NHL",
     "home_team": "Calgary Flames",
