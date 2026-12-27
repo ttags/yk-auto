@@ -170,16 +170,6 @@
     "end_time": "2026-12-27T21:45:00+05:45"
   },
   {
-    "id": "rugby::edinburgh-rugby-glasgow-warriors::2026-12-27T15:00:00.000Z",
-    "league": "United Rugby Championship",
-    "home_team": "Edinburgh Rugby",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4206/image",
-    "away_team": "Glasgow Warriors",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4214/image",
-    "start_time": "2026-12-27T21:00:00+05:45",
-    "end_time": "2026-12-27T23:00:00+05:45"
-  },
-  {
     "id": "rugby::rc-vannes-stade-rochelais::2026-12-27T15:00:00.000Z",
     "league": "France - Top 14",
     "home_team": "RC Vannes",
@@ -188,16 +178,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/43847/image",
     "start_time": "2026-12-27T21:00:00+05:45",
     "end_time": "2026-12-27T23:00:00+05:45"
-  },
-  {
-    "id": "rugby::exeter-chiefs-saracens::2026-12-27T15:00:00.000Z",
-    "league": "Prem Rugby",
-    "home_team": "Exeter Chiefs",
-    "home_flag": "https://img.sofascore.com/api/v1/team/43335/image",
-    "away_team": "Saracens",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4197/image",
-    "start_time": "2026-12-27T21:05:00+05:45",
-    "end_time": "2026-12-27T23:05:00+05:45"
   },
   {
     "id": "football::estrela-santa-clara::2026-12-27T15:30:00.000Z",
@@ -210,16 +190,6 @@
     "end_time": "2026-12-27T23:15:00+05:45"
   },
   {
-    "id": "football::cf-estrela-amadora-santa-clara::2026-12-27T15:30:00.000Z",
-    "league": "Liga Portugal Betclic",
-    "home_team": "Santa Clara",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3011/image",
-    "away_team": "CF Estrela Amadora",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3035/image",
-    "start_time": "2026-12-27T21:30:00+05:45",
-    "end_time": "2026-12-27T23:30:00+05:45"
-  },
-  {
     "id": "football::al-nassr-al-wasl::2026-12-27T16:00:00.000Z",
     "league": "AFC Champions League Elite",
     "home_team": "Al Nassr",
@@ -227,7 +197,7 @@
     "away_team": "Al Wasl",
     "away_flag": "https://assets.footylogos.com/logos/al-wasl/al-wasl-logo-footylogos.svg",
     "start_time": "2026-12-27T21:45:00+05:45",
-    "end_time": "2026-12-28T00:00:00+05:45"
+    "end_time": "2026-12-27T23:45:00+05:45"
   },
   {
     "id": "football::cesena-pisa::2026-12-27T16:30:00.000Z",
@@ -248,16 +218,6 @@
     "away_flag": "https://assets.footylogos.com/logos/nottingham-forest/nottingham-forest-logo-footylogos.svg",
     "start_time": "2026-12-27T22:15:00+05:45",
     "end_time": "2026-12-28T00:30:00+05:45"
-  },
-  {
-    "id": "football::kaa-gent-royal-antwerp-fc::2026-12-27T17:30:00.000Z",
-    "league": "Pro League",
-    "home_team": "KAA Gent",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2903/image",
-    "away_team": "Royal Antwerp FC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2889/image",
-    "start_time": "2026-12-27T23:30:00+05:45",
-    "end_time": "2026-12-28T01:30:00+05:45"
   },
   {
     "id": "rugby::bath-rugby-leicester-tigers::2026-12-27T17:30:00.000Z",
@@ -348,6 +308,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/4424/image",
     "start_time": "2026-12-28T00:00:00+05:45",
     "end_time": "2026-12-28T03:20:00+05:45"
+  },
+  {
+    "id": "hockey::czechia-u20-latvia-u20::2026-12-27T18:00:00.000Z",
+    "league": "World Junior Ice Hockey Championships",
+    "home_team": "Latvia U20",
+    "home_flag": "https://img.sofascore.com/api/v1/team/39516/image",
+    "away_team": "Czechia U20",
+    "away_flag": "https://img.sofascore.com/api/v1/team/39514/image",
+    "start_time": "2026-12-28T00:00:00+05:45",
+    "end_time": "2026-12-28T02:30:00+05:45"
   },
   {
     "id": "football::hellas-verona-sampdoria::2026-12-27T18:30:00.000Z",
