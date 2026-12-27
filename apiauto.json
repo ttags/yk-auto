@@ -1,255 +1,5 @@
 [
   {
-    "id": "cricket::australia-new-zealand::2026-12-26T23:30:00.000Z",
-    "league": "🏆Test Series",
-    "home_team": "Australia",
-    "home_flag": "https://aimages.willow.tv/teamLogos/australia.png",
-    "away_team": "New Zealand",
-    "away_flag": "https://aimages.willow.tv/teamLogos/newzealand.png",
-    "start_time": "2026-12-27T05:15:00+05:45",
-    "end_time": "2026-12-27T09:15:00+05:45"
-  },
-  {
-    "id": "cricket::australia-new-zealand::2026-12-27T02:00:00.000Z",
-    "league": "New Zealand Tour of Australia",
-    "home_team": "Australia",
-    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340400/340493.png",
-    "away_team": "New Zealand",
-    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
-    "start_time": "2026-12-27T08:00:00+05:45",
-    "end_time": "2026-12-27T15:20:00+05:45"
-  },
-  {
-    "id": "football::melbourne-city-sydney-fc::2026-12-27T04:00:00.000Z",
-    "league": "A-League Women",
-    "home_team": "Melbourne City",
-    "home_flag": "https://assets.footylogos.com/logos/melbourne-city/melbourne-city-logo-footylogos.svg",
-    "away_team": "Sydney FC",
-    "away_flag": "https://assets.footylogos.com/logos/sydney-fc/sydney-fc-logo-footylogos.svg",
-    "start_time": "2026-12-27T10:00:00+05:45",
-    "end_time": "2026-12-27T12:00:00+05:45"
-  },
-  {
-    "id": "football::arsenal-crystal-pal::2026-12-27T07:00:00.000Z",
-    "league": "🏆Premier League",
-    "home_team": "Arsenal",
-    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/9825.png",
-    "away_team": "Crystal Pal",
-    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/9826.png",
-    "start_time": "2026-12-27T12:45:00+05:45",
-    "end_time": "2026-12-27T14:45:00+05:45"
-  },
-  {
-    "id": "football::auckland-w-melbourne-city-w::2026-12-27T07:00:00.000Z",
-    "league": "A-League Women",
-    "home_team": "Melbourne City W",
-    "home_flag": "https://assets.footylogos.com/logos/melbourne-city/melbourne-city-logo-footylogos.svg",
-    "away_team": "Auckland W",
-    "away_flag": "https://assets.footylogos.com/logos/auckland-fc/auckland-fc-logo-footylogos.svg",
-    "start_time": "2026-12-27T12:45:00+05:45",
-    "end_time": "2026-12-27T15:00:00+05:45"
-  },
-  {
-    "id": "cricket::england-south-africa::2026-12-27T08:00:00.000Z",
-    "league": "🏆Test Series",
-    "home_team": "South Africa",
-    "home_flag": "https://aimages.willow.tv/teamLogos/southafrica.png",
-    "away_team": "England",
-    "away_flag": "https://aimages.willow.tv/teamLogos/england.png",
-    "start_time": "2026-12-27T13:45:00+05:45",
-    "end_time": "2026-12-27T17:45:00+05:45"
-  },
-  {
-    "id": "football::macarthur-sydney-fc::2026-12-27T08:00:00.000Z",
-    "league": "A-League Men",
-    "home_team": "Sydney FC",
-    "home_flag": "https://assets.footylogos.com/logos/sydney-fc/sydney-fc-logo-footylogos.svg",
-    "away_team": "Macarthur",
-    "away_flag": "https://assets.footylogos.com/logos/macarthur-fc/macarthur-fc-logo-footylogos.svg",
-    "start_time": "2026-12-27T13:45:00+05:45",
-    "end_time": "2026-12-27T15:45:00+05:45"
-  },
-  {
-    "id": "cricket::melbourne-renegades-sydney-thunder::2026-12-27T08:30:00.000Z",
-    "league": "Big Bash League",
-    "home_team": "Sydney Thunder",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187758/image",
-    "away_team": "Melbourne Renegades",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187761/image",
-    "start_time": "2026-12-27T14:15:00+05:45",
-    "end_time": "2026-12-27T18:15:00+05:45"
-  },
-  {
-    "id": "football::adelaide-united-central-coast-mariners::2026-12-27T09:00:00.000Z",
-    "league": "A-League Men",
-    "home_team": "Adelaide United",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2946/image",
-    "away_team": "Central Coast Mariners",
-    "away_flag": "https://img.sofascore.com/api/v1/team/5966/image",
-    "start_time": "2026-12-27T15:00:00+05:45",
-    "end_time": "2026-12-27T17:00:00+05:45"
-  },
-  {
-    "id": "cricket::bbl-2026-bbl-2026::2026-12-27T10:00:00.000Z",
-    "league": "🏆Big Bash League 2026",
-    "home_team": "BBL 2026",
-    "home_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
-    "away_team": "BBL 2026",
-    "away_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
-    "start_time": "2026-12-27T16:00:00+05:45",
-    "end_time": "2026-12-27T20:00:00+05:45"
-  },
-  {
-    "id": "football::chaves-torreense::2026-12-27T11:00:00.000Z",
-    "league": "Liga Portugal 2",
-    "home_team": "Chaves",
-    "home_flag": "https://assets.footylogos.com/logos/chaves/chaves-logo-footylogos.svg",
-    "away_team": "Torreense",
-    "away_flag": "https://assets.footylogos.com/logos/torreense/torreense-logo-footylogos.svg",
-    "start_time": "2026-12-27T16:45:00+05:45",
-    "end_time": "2026-12-27T18:45:00+05:45"
-  },
-  {
-    "id": "football::hearts-hibernian::2026-12-27T12:00:00.000Z",
-    "league": "Scottish Premiership",
-    "home_team": "Hearts",
-    "home_flag": "https://assets.footylogos.com/logos/hearts/hearts-logo-footylogos.svg",
-    "away_team": "Hibernian",
-    "away_flag": "https://assets.footylogos.com/logos/hibernian/hibernian-logo-footylogos.svg",
-    "start_time": "2026-12-27T17:45:00+05:45",
-    "end_time": "2026-12-27T19:45:00+05:45"
-  },
-  {
-    "id": "football::heart-of-midlothian-hibernian::2026-12-27T12:00:00.000Z",
-    "league": "Scottish Premiership",
-    "home_team": "Heart of Midlothian",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2353/image",
-    "away_team": "Hibernian",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2354/image",
-    "start_time": "2026-12-27T18:00:00+05:45",
-    "end_time": "2026-12-27T20:00:00+05:45"
-  },
-  {
-    "id": "unknown::darts-darts::2026-12-27T13:00:00.000Z",
-    "league": "Darts Live - WM",
-    "home_team": "Darts",
-    "home_flag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-    "away_team": "Darts",
-    "away_flag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-    "start_time": "2026-12-27T18:45:00+05:45",
-    "end_time": "2026-12-27T21:45:00+05:45"
-  },
-  {
-    "id": "cricket::indiaa-sri-lankaa::2026-12-27T13:30:00.000Z",
-    "league": "Sri Lanka Tour of India",
-    "home_team": "Sri Lankaa",
-    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340000/340047.png",
-    "away_team": "Indiaa",
-    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/381800/381895.png",
-    "start_time": "2026-12-27T19:15:00+05:45",
-    "end_time": "2026-12-27T23:15:00+05:45"
-  },
-  {
-    "id": "football::avs-porto-b::2026-12-27T14:00:00.000Z",
-    "league": "Liga Portugal 2",
-    "home_team": "AVS",
-    "home_flag": "https://assets.footylogos.com/logos/avs/avs-logo-footylogos.svg",
-    "away_team": "Porto B",
-    "away_flag": "https://assets.footylogos.com/logos/porto/porto-logo-footylogos.svg",
-    "start_time": "2026-12-27T19:45:00+05:45",
-    "end_time": "2026-12-27T21:45:00+05:45"
-  },
-  {
-    "id": "football::chelsea-coventry-city::2026-12-27T14:00:00.000Z",
-    "league": "Premier League",
-    "home_team": "Coventry City",
-    "home_flag": "https://assets.footylogos.com/logos/coventry-city/coventry-city-logo-footylogos.svg",
-    "away_team": "Chelsea",
-    "away_flag": "https://assets.footylogos.com/logos/chelsea/chelsea-logo-footylogos.svg",
-    "start_time": "2026-12-27T19:45:00+05:45",
-    "end_time": "2026-12-27T21:45:00+05:45"
-  },
-  {
-    "id": "rugby::rc-vannes-stade-rochelais::2026-12-27T15:00:00.000Z",
-    "league": "France - Top 14",
-    "home_team": "RC Vannes",
-    "home_flag": "https://img.sofascore.com/api/v1/team/228613/image",
-    "away_team": "Stade Rochelais",
-    "away_flag": "https://img.sofascore.com/api/v1/team/43847/image",
-    "start_time": "2026-12-27T21:00:00+05:45",
-    "end_time": "2026-12-27T23:00:00+05:45"
-  },
-  {
-    "id": "football::estrela-santa-clara::2026-12-27T15:30:00.000Z",
-    "league": "Primeira Liga",
-    "home_team": "Santa Clara",
-    "home_flag": "https://assets.footylogos.com/logos/santa-clara/santa-clara-logo-footylogos.svg",
-    "away_team": "Estrela",
-    "away_flag": "https://assets.footylogos.com/logos/estrela-da-amadora/estrela-da-amadora-logo-footylogos.svg",
-    "start_time": "2026-12-27T21:15:00+05:45",
-    "end_time": "2026-12-27T23:15:00+05:45"
-  },
-  {
-    "id": "football::al-nassr-al-wasl::2026-12-27T16:00:00.000Z",
-    "league": "AFC Champions League Elite",
-    "home_team": "Al Nassr",
-    "home_flag": "https://assets.footylogos.com/logos/al-nassr/al-nassr-logo-footylogos.svg",
-    "away_team": "Al Wasl",
-    "away_flag": "https://assets.footylogos.com/logos/al-wasl/al-wasl-logo-footylogos.svg",
-    "start_time": "2026-12-27T21:45:00+05:45",
-    "end_time": "2026-12-27T23:45:00+05:45"
-  },
-  {
-    "id": "football::cesena-pisa::2026-12-27T16:30:00.000Z",
-    "league": "Serie B",
-    "home_team": "Cesena",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2742/image",
-    "away_team": "Pisa",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2737/image",
-    "start_time": "2026-12-27T22:15:00+05:45",
-    "end_time": "2026-12-28T00:15:00+05:45"
-  },
-  {
-    "id": "football::manchester-united-nottingham-forest::2026-12-27T16:30:00.000Z",
-    "league": "Premier League",
-    "home_team": "Manchester United",
-    "home_flag": "https://assets.footylogos.com/logos/manchester-united/manchester-united-logo-footylogos.svg",
-    "away_team": "Nottingham Forest",
-    "away_flag": "https://assets.footylogos.com/logos/nottingham-forest/nottingham-forest-logo-footylogos.svg",
-    "start_time": "2026-12-27T22:15:00+05:45",
-    "end_time": "2026-12-28T00:30:00+05:45"
-  },
-  {
-    "id": "rugby::bath-rugby-leicester-tigers::2026-12-27T17:30:00.000Z",
-    "league": "Prem Rugby",
-    "home_team": "Bath Rugby",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4196/image",
-    "away_team": "Leicester Tigers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4193/image",
-    "start_time": "2026-12-27T23:30:00+05:45",
-    "end_time": "2026-12-28T01:30:00+05:45"
-  },
-  {
-    "id": "rugby::connacht-rugby-ulster-rugby::2026-12-27T17:30:00.000Z",
-    "league": "United Rugby Championship",
-    "home_team": "Ulster Rugby",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4211/image",
-    "away_team": "Connacht Rugby",
-    "away_flag": "https://img.sofascore.com/api/v1/team/8083/image",
-    "start_time": "2026-12-27T23:30:00+05:45",
-    "end_time": "2026-12-28T01:30:00+05:45"
-  },
-  {
-    "id": "american-football::nfl-redzone-nfl-redzone::2026-12-27T18:00:00.000Z",
-    "league": "NFL | NFL REDZONE",
-    "home_team": "NFL REDZONE",
-    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
-    "away_team": "NFL REDZONE",
-    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
-    "start_time": "2026-12-27T23:55:00+05:45",
-    "end_time": "2026-12-28T03:15:00+05:45"
-  },
-  {
     "id": "american-football::arizona-cardinals-new-orleans-saints::2026-12-27T18:00:00.000Z",
     "league": "NFL",
     "home_team": "New Orleans Saints",
@@ -628,5 +378,35 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/371682/image",
     "start_time": "2026-12-28T14:00:00+05:45",
     "end_time": "2026-12-28T16:00:00+05:45"
+  },
+  {
+    "id": "unknown::wwe-raw-wwe-raw::2026-12-29T01:00:00.000Z",
+    "league": "WWE Monday Night RAW",
+    "home_team": "WWE RAW",
+    "home_flag": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1920,h_1080/c_fill,w_720,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/wrestling_on_fannation/01j7cr769n5sz41833rh.jpg",
+    "away_team": "WWE RAW",
+    "away_flag": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1920,h_1080/c_fill,w_720,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/wrestling_on_fannation/01j7cr769n5sz41833rh.jpg",
+    "start_time": "2026-12-29T07:00:00+05:45",
+    "end_time": "2026-12-29T10:00:00+05:45"
+  },
+  {
+    "id": "cricket::australia-new-zealand::2026-12-29T02:00:00.000Z",
+    "league": "New Zealand Tour of Australia",
+    "home_team": "Australia",
+    "home_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340400/340493.png",
+    "away_team": "New Zealand",
+    "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
+    "start_time": "2026-12-29T08:00:00+05:45",
+    "end_time": "2026-12-29T15:20:00+05:45"
+  },
+  {
+    "id": "unknown::jotko-muradov::2026-12-29T17:00:00.000Z",
+    "league": "OKTAGON 100",
+    "home_team": "JOTKO",
+    "home_flag": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
+    "away_team": "MURADOV",
+    "away_flag": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
+    "start_time": "2026-12-29T23:00:00+05:45",
+    "end_time": "2026-12-30T02:00:00+05:45"
   }
 ]
