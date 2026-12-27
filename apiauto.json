@@ -17,7 +17,7 @@
     "away_team": "New Zealand",
     "away_flag": "https://aimages.willow.tv/teamLogos/newzealand.png",
     "start_time": "2026-12-27T05:15:00+05:45",
-    "end_time": "2026-12-27T10:30:00+05:45"
+    "end_time": "2026-12-27T09:15:00+05:45"
   },
   {
     "id": "cricket::australia-new-zealand::2026-12-27T02:00:00.000Z",
@@ -28,16 +28,6 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
     "start_time": "2026-12-27T08:00:00+05:45",
     "end_time": "2026-12-27T15:20:00+05:45"
-  },
-  {
-    "id": "cricket::central-stags-wellington-firebirds::2026-12-27T03:00:00.000Z",
-    "league": "Super Smash",
-    "home_team": "Central Stags",
-    "home_flag": "https://img.sofascore.com/api/v1/team/241848/image",
-    "away_team": "Wellington Firebirds",
-    "away_flag": "https://img.sofascore.com/api/v1/team/241847/image",
-    "start_time": "2026-12-27T08:45:00+05:45",
-    "end_time": "2026-12-27T12:45:00+05:45"
   },
   {
     "id": "football::auckland-fc-melbourne-city::2026-12-27T07:00:00.000Z",
@@ -150,42 +140,12 @@
     "end_time": "2026-12-27T22:00:00+05:45"
   },
   {
-    "id": "football::arezzo-l-r-vicenza::2026-12-27T14:00:00.000Z",
-    "league": "Serie B",
-    "home_team": "Arezzo",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2731/image",
-    "away_team": "L.R. Vicenza",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2722/image",
-    "start_time": "2026-12-27T20:00:00+05:45",
-    "end_time": "2026-12-27T22:00:00+05:45"
-  },
-  {
     "id": "football::ascoli-cremonese::2026-12-27T14:00:00.000Z",
     "league": "Serie B",
     "home_team": "Cremonese",
     "home_flag": "https://img.sofascore.com/api/v1/team/2761/image",
     "away_team": "Ascoli",
     "away_flag": "https://img.sofascore.com/api/v1/team/2707/image",
-    "start_time": "2026-12-27T20:00:00+05:45",
-    "end_time": "2026-12-27T22:00:00+05:45"
-  },
-  {
-    "id": "football::benevento-virtus-entella::2026-12-27T14:00:00.000Z",
-    "league": "Serie B",
-    "home_team": "Virtus Entella",
-    "home_flag": "https://img.sofascore.com/api/v1/team/43680/image",
-    "away_team": "Benevento",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2759/image",
-    "start_time": "2026-12-27T20:00:00+05:45",
-    "end_time": "2026-12-27T22:00:00+05:45"
-  },
-  {
-    "id": "football::catanzaro-empoli::2026-12-27T14:00:00.000Z",
-    "league": "Serie B",
-    "home_team": "Catanzaro",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2796/image",
-    "away_team": "Empoli",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2705/image",
     "start_time": "2026-12-27T20:00:00+05:45",
     "end_time": "2026-12-27T22:00:00+05:45"
   },
@@ -390,6 +350,16 @@
     "end_time": "2026-12-28T03:20:00+05:45"
   },
   {
+    "id": "american-football::nfl-redzone-nfl-redzone::2026-12-27T18:00:00.000Z",
+    "league": "NFL | NFL REDZONE",
+    "home_team": "NFL REDZONE",
+    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
+    "away_team": "NFL REDZONE",
+    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
+    "start_time": "2026-12-28T00:00:00+05:45",
+    "end_time": "2026-12-28T03:20:00+05:45"
+  },
+  {
     "id": "football::kv-mechelen-sv-zulte-waregem::2026-12-27T18:30:00.000Z",
     "league": "Pro League",
     "home_team": "KV Mechelen",
@@ -588,6 +558,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/3700/image",
     "start_time": "2026-12-28T06:00:00+05:45",
     "end_time": "2026-12-28T08:30:00+05:45"
+  },
+  {
+    "id": "cricket::australia-new-zealand::2026-12-28T00:30:00.000Z",
+    "league": "Trans-Tasman Trophy",
+    "home_team": "Australia",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187746/image",
+    "away_team": "New Zealand",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
+    "start_time": "2026-12-28T06:30:00+05:45",
+    "end_time": "2026-12-28T10:30:00+05:45"
   },
   {
     "id": "basketball::denver-nuggets-indiana-pacers::2026-12-28T01:00:00.000Z",
