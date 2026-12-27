@@ -140,6 +140,16 @@
     "end_time": "2026-12-28T05:00:00+05:45"
   },
   {
+    "id": "hockey::slovakia-u20-sweden-u20::2026-12-27T20:30:00.000Z",
+    "league": "World Junior Ice Hockey Championships",
+    "home_team": "Slovakia U20",
+    "home_flag": "https://img.sofascore.com/api/v1/team/7961/image",
+    "away_team": "Sweden U20",
+    "away_flag": "https://img.sofascore.com/api/v1/team/39512/image",
+    "start_time": "2026-12-28T02:30:00+05:45",
+    "end_time": "2026-12-28T05:00:00+05:45"
+  },
+  {
     "id": "american-football::las-vegas-raiders-tennessee-titans::2026-12-27T21:00:00.000Z",
     "league": "NFL",
     "home_team": "Las Vegas Raiders",
@@ -226,6 +236,16 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/3683/image",
     "away_team": "Edmonton Oilers",
     "away_flag": "https://img.sofascore.com/api/v1/team/3686/image",
+    "start_time": "2026-12-28T05:00:00+05:45",
+    "end_time": "2026-12-28T07:30:00+05:45"
+  },
+  {
+    "id": "hockey::norway-u20-switzerland-u20::2026-12-27T23:00:00.000Z",
+    "league": "World Junior Ice Hockey Championships",
+    "home_team": "Switzerland U20",
+    "home_flag": "https://img.sofascore.com/api/v1/team/7689/image",
+    "away_team": "Norway U20",
+    "away_flag": "https://img.sofascore.com/api/v1/team/43406/image",
     "start_time": "2026-12-28T05:00:00+05:45",
     "end_time": "2026-12-28T07:30:00+05:45"
   },
@@ -326,6 +346,16 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/3428/image",
     "away_team": "Minnesota Timberwolves",
     "away_flag": "https://img.sofascore.com/api/v1/team/3426/image",
+    "start_time": "2026-12-28T07:30:00+05:45",
+    "end_time": "2026-12-28T10:00:00+05:45"
+  },
+  {
+    "id": "hockey::finland-u20-germany-u20::2026-12-28T01:30:00.000Z",
+    "league": "World Junior Ice Hockey Championships",
+    "home_team": "Germany U20",
+    "home_flag": "https://img.sofascore.com/api/v1/team/43405/image",
+    "away_team": "Finland U20",
+    "away_flag": "https://img.sofascore.com/api/v1/team/6391/image",
     "start_time": "2026-12-28T07:30:00+05:45",
     "end_time": "2026-12-28T10:00:00+05:45"
   },
