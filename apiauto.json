@@ -190,13 +190,13 @@
     "end_time": "2026-12-27T23:30:00+05:45"
   },
   {
-    "id": "football::al-nassr-al-wasl::2026-12-27T16:00:00.000Z",
-    "league": "AFC Champions League Elite",
-    "home_team": "Al-Nassr",
-    "home_flag": "https://img.sofascore.com/api/v1/team/23400/image",
-    "away_team": "Al Wasl",
-    "away_flag": "https://img.sofascore.com/api/v1/team/47674/image",
-    "start_time": "2026-12-27T22:00:00+05:45",
+    "id": "football::al-nassr-al-wasal::2026-12-27T16:00:00.000Z",
+    "league": "🏆AFC Champions League",
+    "home_team": "Al Nassr",
+    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/101918.png",
+    "away_team": "Al-Wasal",
+    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/102111_small.png",
+    "start_time": "2026-12-27T21:45:00+05:45",
     "end_time": "2026-12-28T00:00:00+05:45"
   },
   {
@@ -248,6 +248,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/8083/image",
     "start_time": "2026-12-27T23:30:00+05:45",
     "end_time": "2026-12-28T01:30:00+05:45"
+  },
+  {
+    "id": "american-football::nfl-redzone-nfl-redzone::2026-12-27T18:00:00.000Z",
+    "league": "NFL | NFL REDZONE",
+    "home_team": "NFL REDZONE",
+    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
+    "away_team": "NFL REDZONE",
+    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
+    "start_time": "2026-12-27T23:55:00+05:45",
+    "end_time": "2026-12-28T03:15:00+05:45"
   },
   {
     "id": "american-football::arizona-cardinals-new-orleans-saints::2026-12-27T18:00:00.000Z",
@@ -306,16 +316,6 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/4427/image",
     "away_team": "New England Patriots",
     "away_flag": "https://img.sofascore.com/api/v1/team/4424/image",
-    "start_time": "2026-12-28T00:00:00+05:45",
-    "end_time": "2026-12-28T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::nfl-redzone-nfl-redzone::2026-12-27T18:00:00.000Z",
-    "league": "NFL | NFL REDZONE",
-    "home_team": "NFL REDZONE",
-    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
-    "away_team": "NFL REDZONE",
-    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
     "start_time": "2026-12-28T00:00:00+05:45",
     "end_time": "2026-12-28T03:20:00+05:45"
   },
