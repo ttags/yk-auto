@@ -140,26 +140,6 @@
     "end_time": "2026-12-27T22:00:00+05:45"
   },
   {
-    "id": "rugby::chinnor-rotherham-titans::2026-12-27T14:00:00.000Z",
-    "league": "Champ Rugby",
-    "home_team": "Chinnor",
-    "home_flag": "https://img.sofascore.com/api/v1/team/555861/image",
-    "away_team": "Rotherham Titans",
-    "away_flag": "https://img.sofascore.com/api/v1/team/109851/image",
-    "start_time": "2026-12-27T20:00:00+05:45",
-    "end_time": "2026-12-27T22:00:00+05:45"
-  },
-  {
-    "id": "rugby::ealing-trailfinders-nottingham::2026-12-27T14:00:00.000Z",
-    "league": "Champ Rugby",
-    "home_team": "Ealing Trailfinders",
-    "home_flag": "https://img.sofascore.com/api/v1/team/109791/image",
-    "away_team": "Nottingham",
-    "away_flag": "https://img.sofascore.com/api/v1/team/109847/image",
-    "start_time": "2026-12-27T20:00:00+05:45",
-    "end_time": "2026-12-27T22:00:00+05:45"
-  },
-  {
     "id": "football::krc-genk-lommel-sk::2026-12-27T15:00:00.000Z",
     "league": "Pro League",
     "home_team": "KRC Genk",
@@ -348,16 +328,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
     "start_time": "2026-12-28T00:00:00+05:45",
     "end_time": "2026-12-28T03:20:00+05:45"
-  },
-  {
-    "id": "football::kv-mechelen-sv-zulte-waregem::2026-12-27T18:30:00.000Z",
-    "league": "Pro League",
-    "home_team": "KV Mechelen",
-    "home_flag": "https://img.sofascore.com/api/v1/team/5044/image",
-    "away_team": "SV Zulte Waregem",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2933/image",
-    "start_time": "2026-12-28T00:15:00+05:45",
-    "end_time": "2026-12-28T02:15:00+05:45"
   },
   {
     "id": "football::hellas-verona-sampdoria::2026-12-27T18:30:00.000Z",
