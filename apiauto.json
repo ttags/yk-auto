@@ -1,25 +1,5 @@
 [
   {
-    "id": "american-football::arizona-cardinals-new-orleans-saints::2026-12-27T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "New Orleans Saints",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4425/image",
-    "away_team": "Arizona Cardinals",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4412/image",
-    "start_time": "2026-12-28T00:00:00+05:45",
-    "end_time": "2026-12-28T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::atlanta-falcons-tampa-bay-buccaneers::2026-12-27T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Atlanta Falcons",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4393/image",
-    "away_team": "Tampa Bay Buccaneers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4388/image",
-    "start_time": "2026-12-28T00:00:00+05:45",
-    "end_time": "2026-12-28T03:20:00+05:45"
-  },
-  {
     "id": "american-football::baltimore-ravens-cleveland-browns::2026-12-27T18:00:00.000Z",
     "league": "NFL",
     "home_team": "Baltimore Ravens",
@@ -28,46 +8,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/4417/image",
     "start_time": "2026-12-28T00:00:00+05:45",
     "end_time": "2026-12-28T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::carolina-panthers-pittsburgh-steelers::2026-12-27T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Pittsburgh Steelers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4345/image",
-    "away_team": "Carolina Panthers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4415/image",
-    "start_time": "2026-12-28T00:00:00+05:45",
-    "end_time": "2026-12-28T03:20:00+05:45"
-  },
-  {
-    "id": "american-football::los-angeles-chargers-miami-dolphins::2026-12-27T18:00:00.000Z",
-    "league": "NFL",
-    "home_team": "Miami Dolphins",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4287/image",
-    "away_team": "Los Angeles Chargers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4429/image",
-    "start_time": "2026-12-28T00:00:00+05:45",
-    "end_time": "2026-12-28T03:20:00+05:45"
-  },
-  {
-    "id": "hockey::czechia-u20-latvia-u20::2026-12-27T18:00:00.000Z",
-    "league": "World Junior Ice Hockey Championships",
-    "home_team": "Latvia U20",
-    "home_flag": "https://img.sofascore.com/api/v1/team/39516/image",
-    "away_team": "Czechia U20",
-    "away_flag": "https://img.sofascore.com/api/v1/team/39514/image",
-    "start_time": "2026-12-28T00:00:00+05:45",
-    "end_time": "2026-12-28T02:30:00+05:45"
-  },
-  {
-    "id": "football::hellas-verona-sampdoria::2026-12-27T18:30:00.000Z",
-    "league": "Serie B",
-    "home_team": "Sampdoria",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2711/image",
-    "away_team": "Hellas Verona",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2701/image",
-    "start_time": "2026-12-28T00:30:00+05:45",
-    "end_time": "2026-12-28T02:30:00+05:45"
   },
   {
     "id": "football::arsenal-crystal-palace::2026-12-27T19:00:00.000Z",
@@ -410,6 +350,16 @@
     "end_time": "2026-12-28T16:00:00+05:45"
   },
   {
+    "id": "cricket::adelaide-strikers-brisbane-heat::2026-12-28T08:30:00.000Z",
+    "league": "Big Bash League",
+    "home_team": "Brisbane Heat",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187736/image",
+    "away_team": "Adelaide Strikers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187763/image",
+    "start_time": "2026-12-28T14:15:00+05:45",
+    "end_time": "2026-12-28T18:15:00+05:45"
+  },
+  {
     "id": "unknown::wwe-raw-wwe-raw::2026-12-29T01:00:00.000Z",
     "league": "WWE Monday Night RAW",
     "home_team": "WWE RAW",
@@ -428,6 +378,16 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
     "start_time": "2026-12-29T08:00:00+05:45",
     "end_time": "2026-12-29T15:20:00+05:45"
+  },
+  {
+    "id": "cricket::hobart-hurricanes-melbourne-stars::2026-12-29T08:30:00.000Z",
+    "league": "Big Bash League",
+    "home_team": "Hobart Hurricanes",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187759/image",
+    "away_team": "Melbourne Stars",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187762/image",
+    "start_time": "2026-12-29T14:15:00+05:45",
+    "end_time": "2026-12-29T18:15:00+05:45"
   },
   {
     "id": "unknown::jotko-muradov::2026-12-29T17:00:00.000Z",
