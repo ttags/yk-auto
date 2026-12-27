@@ -80,16 +80,6 @@
     "end_time": "2026-12-27T20:00:00+05:45"
   },
   {
-    "id": "football::modena-palermo::2026-12-27T11:30:00.000Z",
-    "league": "Serie B",
-    "home_team": "Modena",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2706/image",
-    "away_team": "Palermo",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2715/image",
-    "start_time": "2026-12-27T17:30:00+05:45",
-    "end_time": "2026-12-27T19:30:00+05:45"
-  },
-  {
     "id": "football::heart-of-midlothian-hibernian::2026-12-27T12:00:00.000Z",
     "league": "Scottish Premiership",
     "home_team": "Heart of Midlothian",
@@ -98,16 +88,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/2354/image",
     "start_time": "2026-12-27T18:00:00+05:45",
     "end_time": "2026-12-27T20:00:00+05:45"
-  },
-  {
-    "id": "football::rsc-anderlecht-sint-truidense-vv::2026-12-27T12:30:00.000Z",
-    "league": "Pro League",
-    "home_team": "RSC Anderlecht",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2900/image",
-    "away_team": "Sint-Truidense VV",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2895/image",
-    "start_time": "2026-12-27T18:30:00+05:45",
-    "end_time": "2026-12-27T20:30:00+05:45"
   },
   {
     "id": "unknown::darts-darts::2026-12-27T13:00:00.000Z",
