@@ -1,15 +1,5 @@
 [
   {
-    "id": "football::manchester-city-newcastle-united::2026-12-26T20:00:00.000Z",
-    "league": "Premier League",
-    "home_team": "Newcastle United",
-    "home_flag": "https://assets.footylogos.com/logos/newcastle-united/newcastle-united-logo-footylogos.svg",
-    "away_team": "Manchester City",
-    "away_flag": "https://assets.footylogos.com/logos/manchester-city/manchester-city-logo-footylogos.svg",
-    "start_time": "2026-12-27T01:45:00+05:45",
-    "end_time": "2026-12-27T03:45:00+05:45"
-  },
-  {
     "id": "cricket::australia-new-zealand::2026-12-26T23:30:00.000Z",
     "league": "🏆Test Series",
     "home_team": "Australia",
@@ -30,6 +20,16 @@
     "end_time": "2026-12-27T15:20:00+05:45"
   },
   {
+    "id": "football::melbourne-city-sydney-fc::2026-12-27T04:00:00.000Z",
+    "league": "A-League Women",
+    "home_team": "Melbourne City",
+    "home_flag": "https://assets.footylogos.com/logos/melbourne-city/melbourne-city-logo-footylogos.svg",
+    "away_team": "Sydney FC",
+    "away_flag": "https://assets.footylogos.com/logos/sydney-fc/sydney-fc-logo-footylogos.svg",
+    "start_time": "2026-12-27T10:00:00+05:45",
+    "end_time": "2026-12-27T12:00:00+05:45"
+  },
+  {
     "id": "football::arsenal-crystal-pal::2026-12-27T07:00:00.000Z",
     "league": "🏆Premier League",
     "home_team": "Arsenal",
@@ -40,13 +40,13 @@
     "end_time": "2026-12-27T14:45:00+05:45"
   },
   {
-    "id": "football::auckland-fc-melbourne-city::2026-12-27T07:00:00.000Z",
-    "league": "A-League Men",
-    "home_team": "Melbourne City",
-    "home_flag": "https://img.sofascore.com/api/v1/team/42210/image",
-    "away_team": "Auckland FC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/800224/image",
-    "start_time": "2026-12-27T13:00:00+05:45",
+    "id": "football::auckland-w-melbourne-city-w::2026-12-27T07:00:00.000Z",
+    "league": "A-League Women",
+    "home_team": "Melbourne City W",
+    "home_flag": "https://assets.footylogos.com/logos/melbourne-city/melbourne-city-logo-footylogos.svg",
+    "away_team": "Auckland W",
+    "away_flag": "https://assets.footylogos.com/logos/auckland-fc/auckland-fc-logo-footylogos.svg",
+    "start_time": "2026-12-27T12:45:00+05:45",
     "end_time": "2026-12-27T15:00:00+05:45"
   },
   {
@@ -58,6 +58,16 @@
     "away_flag": "https://aimages.willow.tv/teamLogos/england.png",
     "start_time": "2026-12-27T13:45:00+05:45",
     "end_time": "2026-12-27T17:45:00+05:45"
+  },
+  {
+    "id": "football::macarthur-sydney-fc::2026-12-27T08:00:00.000Z",
+    "league": "A-League Men",
+    "home_team": "Sydney FC",
+    "home_flag": "https://assets.footylogos.com/logos/sydney-fc/sydney-fc-logo-footylogos.svg",
+    "away_team": "Macarthur",
+    "away_flag": "https://assets.footylogos.com/logos/macarthur-fc/macarthur-fc-logo-footylogos.svg",
+    "start_time": "2026-12-27T13:45:00+05:45",
+    "end_time": "2026-12-27T15:45:00+05:45"
   },
   {
     "id": "cricket::melbourne-renegades-sydney-thunder::2026-12-27T08:30:00.000Z",
@@ -90,6 +100,26 @@
     "end_time": "2026-12-27T20:00:00+05:45"
   },
   {
+    "id": "football::chaves-torreense::2026-12-27T11:00:00.000Z",
+    "league": "Liga Portugal 2",
+    "home_team": "Chaves",
+    "home_flag": "https://assets.footylogos.com/logos/chaves/chaves-logo-footylogos.svg",
+    "away_team": "Torreense",
+    "away_flag": "https://assets.footylogos.com/logos/torreense/torreense-logo-footylogos.svg",
+    "start_time": "2026-12-27T16:45:00+05:45",
+    "end_time": "2026-12-27T18:45:00+05:45"
+  },
+  {
+    "id": "football::hearts-hibernian::2026-12-27T12:00:00.000Z",
+    "league": "Scottish Premiership",
+    "home_team": "Hearts",
+    "home_flag": "https://assets.footylogos.com/logos/hearts/hearts-logo-footylogos.svg",
+    "away_team": "Hibernian",
+    "away_flag": "https://assets.footylogos.com/logos/hibernian/hibernian-logo-footylogos.svg",
+    "start_time": "2026-12-27T17:45:00+05:45",
+    "end_time": "2026-12-27T19:45:00+05:45"
+  },
+  {
     "id": "football::heart-of-midlothian-hibernian::2026-12-27T12:00:00.000Z",
     "league": "Scottish Premiership",
     "home_team": "Heart of Midlothian",
@@ -118,6 +148,26 @@
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/381800/381895.png",
     "start_time": "2026-12-27T19:15:00+05:45",
     "end_time": "2026-12-27T23:30:00+05:45"
+  },
+  {
+    "id": "football::avs-porto-b::2026-12-27T14:00:00.000Z",
+    "league": "Liga Portugal 2",
+    "home_team": "AVS",
+    "home_flag": "https://assets.footylogos.com/logos/avs/avs-logo-footylogos.svg",
+    "away_team": "Porto B",
+    "away_flag": "https://assets.footylogos.com/logos/porto/porto-logo-footylogos.svg",
+    "start_time": "2026-12-27T19:45:00+05:45",
+    "end_time": "2026-12-27T21:45:00+05:45"
+  },
+  {
+    "id": "football::chelsea-coventry-city::2026-12-27T14:00:00.000Z",
+    "league": "Premier League",
+    "home_team": "Coventry City",
+    "home_flag": "https://assets.footylogos.com/logos/coventry-city/coventry-city-logo-footylogos.svg",
+    "away_team": "Chelsea",
+    "away_flag": "https://assets.footylogos.com/logos/chelsea/chelsea-logo-footylogos.svg",
+    "start_time": "2026-12-27T19:45:00+05:45",
+    "end_time": "2026-12-27T21:45:00+05:45"
   },
   {
     "id": "football::krc-genk-lommel-sk::2026-12-27T15:00:00.000Z",
@@ -160,6 +210,16 @@
     "end_time": "2026-12-27T23:05:00+05:45"
   },
   {
+    "id": "football::estrela-santa-clara::2026-12-27T15:30:00.000Z",
+    "league": "Primeira Liga",
+    "home_team": "Santa Clara",
+    "home_flag": "https://assets.footylogos.com/logos/santa-clara/santa-clara-logo-footylogos.svg",
+    "away_team": "Estrela",
+    "away_flag": "https://assets.footylogos.com/logos/estrela-da-amadora/estrela-da-amadora-logo-footylogos.svg",
+    "start_time": "2026-12-27T21:15:00+05:45",
+    "end_time": "2026-12-27T23:15:00+05:45"
+  },
+  {
     "id": "football::cf-estrela-amadora-santa-clara::2026-12-27T15:30:00.000Z",
     "league": "Liga Portugal Betclic",
     "home_team": "Santa Clara",
@@ -171,11 +231,11 @@
   },
   {
     "id": "football::al-nassr-al-wasl::2026-12-27T16:00:00.000Z",
-    "league": "AFC Champions League Elite West",
-    "home_team": "Al-Nassr",
-    "home_flag": "https://img.singhs.com.np/team/101918.png",
-    "away_team": "Al-Wasl",
-    "away_flag": "https://img.singhs.com.np/team/102111.png",
+    "league": "AFC Champions League Elite",
+    "home_team": "Al Nassr",
+    "home_flag": "https://assets.footylogos.com/logos/al-nassr/al-nassr-logo-footylogos.svg",
+    "away_team": "Al Wasl",
+    "away_flag": "https://assets.footylogos.com/logos/al-wasl/al-wasl-logo-footylogos.svg",
     "start_time": "2026-12-27T21:45:00+05:45",
     "end_time": "2026-12-28T00:00:00+05:45"
   },
@@ -190,12 +250,12 @@
     "end_time": "2026-12-28T00:15:00+05:45"
   },
   {
-    "id": "football::manchester-united-nottingham::2026-12-27T16:30:00.000Z",
+    "id": "football::manchester-united-nottingham-forest::2026-12-27T16:30:00.000Z",
     "league": "Premier League",
     "home_team": "Manchester United",
-    "home_flag": "https://img.singhs.com.np/team/10260.png",
-    "away_team": "Nottingham",
-    "away_flag": "https://img.singhs.com.np/team/10203.png",
+    "home_flag": "https://assets.footylogos.com/logos/manchester-united/manchester-united-logo-footylogos.svg",
+    "away_team": "Nottingham Forest",
+    "away_flag": "https://assets.footylogos.com/logos/nottingham-forest/nottingham-forest-logo-footylogos.svg",
     "start_time": "2026-12-27T22:15:00+05:45",
     "end_time": "2026-12-28T00:30:00+05:45"
   },
@@ -313,9 +373,9 @@
     "id": "football::arsenal-crystal-palace::2026-12-27T19:00:00.000Z",
     "league": "Premier League",
     "home_team": "Crystal Palace",
-    "home_flag": "https://img.singhs.com.np/team/9826.png",
+    "home_flag": "https://assets.footylogos.com/logos/crystal-palace/crystal-palace-logo-footylogos.svg",
     "away_team": "Arsenal",
-    "away_flag": "https://img.singhs.com.np/team/9825.png",
+    "away_flag": "https://assets.footylogos.com/logos/arsenal/arsenal-logo-footylogos.svg",
     "start_time": "2026-12-28T00:45:00+05:45",
     "end_time": "2026-12-28T03:00:00+05:45"
   },
@@ -338,6 +398,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/3699/image",
     "start_time": "2026-12-28T02:00:00+05:45",
     "end_time": "2026-12-28T04:30:00+05:45"
+  },
+  {
+    "id": "football::farense-portimonense::2026-12-27T20:30:00.000Z",
+    "league": "Liga Portugal 2",
+    "home_team": "Farense",
+    "home_flag": "https://assets.footylogos.com/logos/farense/farense-logo-footylogos.svg",
+    "away_team": "Portimonense",
+    "away_flag": "https://assets.footylogos.com/logos/portimonense/portimonense-logo-footylogos.svg",
+    "start_time": "2026-12-28T02:15:00+05:45",
+    "end_time": "2026-12-28T04:15:00+05:45"
   },
   {
     "id": "basketball::houston-rockets-oklahoma-city-thunder::2026-12-27T20:30:00.000Z",
