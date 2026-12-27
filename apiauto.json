@@ -160,6 +160,16 @@
     "end_time": "2026-12-27T23:00:00+05:45"
   },
   {
+    "id": "rugby::rc-vannes-stade-rochelais::2026-12-27T15:00:00.000Z",
+    "league": "France - Top 14",
+    "home_team": "RC Vannes",
+    "home_flag": "https://img.sofascore.com/api/v1/team/228613/image",
+    "away_team": "Stade Rochelais",
+    "away_flag": "https://img.sofascore.com/api/v1/team/43847/image",
+    "start_time": "2026-12-27T21:00:00+05:45",
+    "end_time": "2026-12-27T23:00:00+05:45"
+  },
+  {
     "id": "rugby::exeter-chiefs-saracens::2026-12-27T15:00:00.000Z",
     "league": "Prem Rugby",
     "home_team": "Exeter Chiefs",
