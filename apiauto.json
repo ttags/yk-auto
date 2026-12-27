@@ -190,26 +190,6 @@
     "end_time": "2026-12-27T23:30:00+05:45"
   },
   {
-    "id": "football::al-khaldiya-sitra::2026-12-27T16:00:00.000Z",
-    "league": "Bahraini Premier League",
-    "home_team": "Al Khaldiya",
-    "home_flag": "https://img.sofascore.com/api/v1/team/371631/image",
-    "away_team": "Sitra",
-    "away_flag": "https://img.sofascore.com/api/v1/team/117220/image",
-    "start_time": "2026-12-27T22:00:00+05:45",
-    "end_time": "2026-12-28T00:00:00+05:45"
-  },
-  {
-    "id": "football::al-muharraq-sc-hidd::2026-12-27T16:00:00.000Z",
-    "league": "Bahraini Premier League",
-    "home_team": "Al-Muharraq SC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/45474/image",
-    "away_team": "Hidd",
-    "away_flag": "https://img.sofascore.com/api/v1/team/45472/image",
-    "start_time": "2026-12-27T22:00:00+05:45",
-    "end_time": "2026-12-28T00:00:00+05:45"
-  },
-  {
     "id": "football::al-nassr-al-wasl::2026-12-27T16:00:00.000Z",
     "league": "AFC Champions League Elite",
     "home_team": "Al-Nassr",
