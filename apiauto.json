@@ -30,6 +30,16 @@
     "end_time": "2026-12-27T15:20:00+05:45"
   },
   {
+    "id": "football::arsenal-crystal-pal::2026-12-27T07:00:00.000Z",
+    "league": "🏆Premier League",
+    "home_team": "Arsenal",
+    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/9825.png",
+    "away_team": "Crystal Pal",
+    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/9826.png",
+    "start_time": "2026-12-27T12:45:00+05:45",
+    "end_time": "2026-12-27T14:45:00+05:45"
+  },
+  {
     "id": "football::auckland-fc-melbourne-city::2026-12-27T07:00:00.000Z",
     "league": "A-League Men",
     "home_team": "Melbourne City",
@@ -120,22 +130,22 @@
     "end_time": "2026-12-27T21:30:00+05:45"
   },
   {
-    "id": "football::chelsea-coventry-city::2026-12-27T14:00:00.000Z",
-    "league": "Premier League",
-    "home_team": "Coventry City",
-    "home_flag": "https://img.singhs.com.np/team/8669.png",
-    "away_team": "Chelsea",
-    "away_flag": "https://img.singhs.com.np/team/8455.png",
-    "start_time": "2026-12-27T19:45:00+05:45",
-    "end_time": "2026-12-27T22:00:00+05:45"
-  },
-  {
     "id": "football::ascoli-cremonese::2026-12-27T14:00:00.000Z",
     "league": "Serie B",
     "home_team": "Cremonese",
     "home_flag": "https://img.sofascore.com/api/v1/team/2761/image",
     "away_team": "Ascoli",
     "away_flag": "https://img.sofascore.com/api/v1/team/2707/image",
+    "start_time": "2026-12-27T20:00:00+05:45",
+    "end_time": "2026-12-27T22:00:00+05:45"
+  },
+  {
+    "id": "football::chelsea-coventry-city::2026-12-27T14:00:00.000Z",
+    "league": "Premier League",
+    "home_team": "Coventry City",
+    "home_flag": "https://img.sofascore.com/api/v1/team/11/image",
+    "away_team": "Chelsea",
+    "away_flag": "https://img.sofascore.com/api/v1/team/38/image",
     "start_time": "2026-12-27T20:00:00+05:45",
     "end_time": "2026-12-27T22:00:00+05:45"
   },
@@ -190,12 +200,12 @@
     "end_time": "2026-12-27T23:30:00+05:45"
   },
   {
-    "id": "football::al-nassr-al-wasal::2026-12-27T16:00:00.000Z",
-    "league": "🏆AFC Champions League",
-    "home_team": "Al Nassr",
-    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/101918.png",
-    "away_team": "Al-Wasal",
-    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/102111_small.png",
+    "id": "football::al-nassr-al-wasl::2026-12-27T16:00:00.000Z",
+    "league": "AFC Champions League Elite West",
+    "home_team": "Al-Nassr",
+    "home_flag": "https://img.singhs.com.np/team/101918.png",
+    "away_team": "Al-Wasl",
+    "away_flag": "https://img.singhs.com.np/team/102111.png",
     "start_time": "2026-12-27T21:45:00+05:45",
     "end_time": "2026-12-28T00:00:00+05:45"
   },
@@ -210,13 +220,13 @@
     "end_time": "2026-12-28T00:15:00+05:45"
   },
   {
-    "id": "football::manchester-united-nottingham-forest::2026-12-27T16:30:00.000Z",
+    "id": "football::manchester-united-nottingham::2026-12-27T16:30:00.000Z",
     "league": "Premier League",
     "home_team": "Manchester United",
-    "home_flag": "https://img.sofascore.com/api/v1/team/35/image",
-    "away_team": "Nottingham Forest",
-    "away_flag": "https://img.sofascore.com/api/v1/team/14/image",
-    "start_time": "2026-12-27T22:30:00+05:45",
+    "home_flag": "https://img.singhs.com.np/team/10260.png",
+    "away_team": "Nottingham",
+    "away_flag": "https://img.singhs.com.np/team/10203.png",
+    "start_time": "2026-12-27T22:15:00+05:45",
     "end_time": "2026-12-28T00:30:00+05:45"
   },
   {
@@ -333,10 +343,10 @@
     "id": "football::arsenal-crystal-palace::2026-12-27T19:00:00.000Z",
     "league": "Premier League",
     "home_team": "Crystal Palace",
-    "home_flag": "https://img.sofascore.com/api/v1/team/7/image",
+    "home_flag": "https://img.singhs.com.np/team/9826.png",
     "away_team": "Arsenal",
-    "away_flag": "https://img.sofascore.com/api/v1/team/42/image",
-    "start_time": "2026-12-28T01:00:00+05:45",
+    "away_flag": "https://img.singhs.com.np/team/9825.png",
+    "start_time": "2026-12-28T00:45:00+05:45",
     "end_time": "2026-12-28T03:00:00+05:45"
   },
   {
