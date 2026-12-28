@@ -47,7 +47,7 @@
     "away_team": "England",
     "away_flag": "https://aimages.willow.tv/teamLogos/england.png",
     "start_time": "2026-12-28T13:45:00+05:45",
-    "end_time": "2026-12-28T18:00:00+05:45"
+    "end_time": "2026-12-28T17:45:00+05:45"
   },
   {
     "id": "cricket::adelaide-strikers-brisbane-heat::2026-12-28T08:00:00.000Z",
@@ -78,16 +78,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/371682/image",
     "start_time": "2026-12-28T14:00:00+05:45",
     "end_time": "2026-12-28T16:00:00+05:45"
-  },
-  {
-    "id": "cricket::d3-trophy-t20-d3-trophy-t20::2026-12-28T12:30:00.000Z",
-    "league": "D3 Trophy T20 2026",
-    "home_team": "D3 Trophy T20",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-    "away_team": "D3 Trophy T20",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-    "start_time": "2026-12-28T18:30:00+05:45",
-    "end_time": "2026-12-28T22:30:00+05:45"
   },
   {
     "id": "unknown::darts-darts::2026-12-28T13:00:00.000Z",
@@ -388,6 +378,26 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/3426/image",
     "start_time": "2026-12-29T09:30:00+05:45",
     "end_time": "2026-12-29T12:00:00+05:45"
+  },
+  {
+    "id": "cricket::d3-trophy-t20-d3-trophy-t20::2026-12-29T06:30:00.000Z",
+    "league": "D3 Trophy T20 2026",
+    "home_team": "D3 Trophy T20",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+    "away_team": "D3 Trophy T20",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+    "start_time": "2026-12-29T12:30:00+05:45",
+    "end_time": "2026-12-29T16:30:00+05:45"
+  },
+  {
+    "id": "cricket::england-south-africa::2026-12-29T08:00:00.000Z",
+    "league": "Basil D'Oliveira Trophy",
+    "home_team": "South Africa",
+    "home_flag": "https://img.sofascore.com/api/v1/team/187747/image",
+    "away_team": "England",
+    "away_flag": "https://img.sofascore.com/api/v1/team/187757/image",
+    "start_time": "2026-12-29T14:00:00+05:45",
+    "end_time": "2026-12-29T18:00:00+05:45"
   },
   {
     "id": "cricket::hobart-hurricanes-melbourne-stars::2026-12-29T08:30:00.000Z",
