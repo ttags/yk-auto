@@ -130,6 +130,16 @@
     "end_time": "2026-12-28T07:30:00+05:45"
   },
   {
+    "id": "cricket::australia-new-zealand::2026-12-27T23:30:00.000Z",
+    "league": "🏆Test Series",
+    "home_team": "Australia",
+    "home_flag": "https://aimages.willow.tv/teamLogos/australia.png",
+    "away_team": "New Zealand",
+    "away_flag": "https://aimages.willow.tv/teamLogos/newzealand.png",
+    "start_time": "2026-12-28T05:15:00+05:45",
+    "end_time": "2026-12-28T10:30:00+05:45"
+  },
+  {
     "id": "basketball::atlanta-hawks-san-antonio-spurs::2026-12-28T00:00:00.000Z",
     "league": "NBA",
     "home_team": "San Antonio Spurs",
@@ -178,16 +188,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/3700/image",
     "start_time": "2026-12-28T06:00:00+05:45",
     "end_time": "2026-12-28T08:30:00+05:45"
-  },
-  {
-    "id": "cricket::australia-new-zealand::2026-12-28T00:30:00.000Z",
-    "league": "Trans-Tasman Trophy",
-    "home_team": "Australia",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187746/image",
-    "away_team": "New Zealand",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
-    "start_time": "2026-12-28T06:30:00+05:45",
-    "end_time": "2026-12-28T10:30:00+05:45"
   },
   {
     "id": "basketball::denver-nuggets-indiana-pacers::2026-12-28T01:00:00.000Z",
@@ -281,11 +281,21 @@
   },
   {
     "id": "cricket::england-south-africa::2026-12-28T08:00:00.000Z",
-    "league": "Basil D'Oliveira Trophy",
+    "league": "🏆Test Series",
     "home_team": "South Africa",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187747/image",
+    "home_flag": "https://aimages.willow.tv/teamLogos/southafrica.png",
     "away_team": "England",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187757/image",
+    "away_flag": "https://aimages.willow.tv/teamLogos/england.png",
+    "start_time": "2026-12-28T13:45:00+05:45",
+    "end_time": "2026-12-28T18:00:00+05:45"
+  },
+  {
+    "id": "cricket::bbl-2026-bbl-2026::2026-12-28T08:00:00.000Z",
+    "league": "🏆Big Bash League 2026",
+    "home_team": "BBL 2026",
+    "home_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
+    "away_team": "BBL 2026",
+    "away_flag": "https://crystalpng.com/wp-content/uploads/2025/11/Big-Bash-League-Logo.png",
     "start_time": "2026-12-28T14:00:00+05:45",
     "end_time": "2026-12-28T18:00:00+05:45"
   },
