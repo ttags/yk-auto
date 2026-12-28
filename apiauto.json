@@ -90,26 +90,6 @@
     "end_time": "2026-12-28T21:45:00+05:45"
   },
   {
-    "id": "football::abu-qir-fertilizers-sc-arab-contractors-fc::2026-12-28T15:00:00.000Z",
-    "league": "Egyptian Premier League",
-    "home_team": "Arab Contractors FC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/42365/image",
-    "away_team": "Abu Qir Fertilizers SC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/276648/image",
-    "start_time": "2026-12-28T21:00:00+05:45",
-    "end_time": "2026-12-28T23:00:00+05:45"
-  },
-  {
-    "id": "football::el-gouna-fc-ghazl-el-mahalla-fc::2026-12-28T15:00:00.000Z",
-    "league": "Egyptian Premier League",
-    "home_team": "El Gouna FC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/43565/image",
-    "away_team": "Ghazl El Mahalla FC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/58319/image",
-    "start_time": "2026-12-28T21:00:00+05:45",
-    "end_time": "2026-12-28T23:00:00+05:45"
-  },
-  {
     "id": "football::globe-soccer-awards-globe-soccer-awards::2026-12-28T15:00:00.000Z",
     "league": "Globe Soccer Awards",
     "home_team": "Globe Soccer Awards",
