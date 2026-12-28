@@ -40,16 +40,6 @@
     "end_time": "2026-12-28T03:45:00+05:45"
   },
   {
-    "id": "hockey::chicago-blackhawks-philadelphia-flyers::2026-12-27T20:00:00.000Z",
-    "league": "NHL",
-    "home_team": "Chicago Blackhawks",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3681/image",
-    "away_team": "Philadelphia Flyers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3699/image",
-    "start_time": "2026-12-28T02:00:00+05:45",
-    "end_time": "2026-12-28T04:30:00+05:45"
-  },
-  {
     "id": "football::farense-portimonense::2026-12-27T20:30:00.000Z",
     "league": "Liga Portugal 2",
     "home_team": "Farense",
@@ -66,16 +56,6 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/3412/image",
     "away_team": "Oklahoma City Thunder",
     "away_flag": "https://img.sofascore.com/api/v1/team/3418/image",
-    "start_time": "2026-12-28T02:30:00+05:45",
-    "end_time": "2026-12-28T05:00:00+05:45"
-  },
-  {
-    "id": "hockey::slovakia-u20-sweden-u20::2026-12-27T20:30:00.000Z",
-    "league": "World Junior Ice Hockey Championships",
-    "home_team": "Slovakia U20",
-    "home_flag": "https://img.sofascore.com/api/v1/team/7961/image",
-    "away_team": "Sweden U20",
-    "away_flag": "https://img.sofascore.com/api/v1/team/39512/image",
     "start_time": "2026-12-28T02:30:00+05:45",
     "end_time": "2026-12-28T05:00:00+05:45"
   },
@@ -98,16 +78,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/4389/image",
     "start_time": "2026-12-28T03:25:00+05:45",
     "end_time": "2026-12-28T06:45:00+05:45"
-  },
-  {
-    "id": "hockey::new-york-rangers-st-louis-blues::2026-12-27T22:00:00.000Z",
-    "league": "NHL",
-    "home_team": "St. Louis Blues",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3695/image",
-    "away_team": "New York Rangers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3701/image",
-    "start_time": "2026-12-28T04:00:00+05:45",
-    "end_time": "2026-12-28T06:30:00+05:45"
   },
   {
     "id": "basketball::brooklyn-nets-new-york-knicks::2026-12-27T23:00:00.000Z",
@@ -156,26 +126,6 @@
     "home_flag": "https://img.sofascore.com/api/v1/team/3413/image",
     "away_team": "Utah Jazz",
     "away_flag": "https://img.sofascore.com/api/v1/team/3434/image",
-    "start_time": "2026-12-28T05:00:00+05:45",
-    "end_time": "2026-12-28T07:30:00+05:45"
-  },
-  {
-    "id": "hockey::columbus-blue-jackets-edmonton-oilers::2026-12-27T23:00:00.000Z",
-    "league": "NHL",
-    "home_team": "Columbus Blue Jackets",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3683/image",
-    "away_team": "Edmonton Oilers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3686/image",
-    "start_time": "2026-12-28T05:00:00+05:45",
-    "end_time": "2026-12-28T07:30:00+05:45"
-  },
-  {
-    "id": "hockey::norway-u20-switzerland-u20::2026-12-27T23:00:00.000Z",
-    "league": "World Junior Ice Hockey Championships",
-    "home_team": "Switzerland U20",
-    "home_flag": "https://img.sofascore.com/api/v1/team/7689/image",
-    "away_team": "Norway U20",
-    "away_flag": "https://img.sofascore.com/api/v1/team/43406/image",
     "start_time": "2026-12-28T05:00:00+05:45",
     "end_time": "2026-12-28T07:30:00+05:45"
   },
