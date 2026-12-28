@@ -120,6 +120,16 @@
     "end_time": "2026-12-28T23:00:00+05:45"
   },
   {
+    "id": "football::globe-soccer-awards-globe-soccer-awards::2026-12-28T15:00:00.000Z",
+    "league": "Globe Soccer Awards",
+    "home_team": "Globe Soccer Awards",
+    "home_flag": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",
+    "away_team": "Globe Soccer Awards",
+    "away_flag": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",
+    "start_time": "2026-12-28T21:00:00+05:45",
+    "end_time": "2026-12-28T23:00:00+05:45"
+  },
+  {
     "id": "rugby::harlequin-fc-northampton-saints::2026-12-28T17:00:00.000Z",
     "league": "Prem Rugby",
     "home_team": "Harlequin FC",
