@@ -1,41 +1,11 @@
 [
   {
-    "id": "football::al-masry-modern-sport-fc::2026-12-29T18:00:00.000Z",
-    "league": "Egyptian Premier League",
-    "home_team": "Modern Sport FC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/265830/image",
-    "away_team": "Al-Masry",
-    "away_flag": "https://img.sofascore.com/api/v1/team/43560/image",
-    "start_time": "2026-12-30T00:00:00+05:45",
-    "end_time": "2026-12-30T02:00:00+05:45"
-  },
-  {
     "id": "football::blackburn-rovers-wrexham::2026-12-29T18:00:00.000Z",
     "league": "Championship",
     "home_team": "Wrexham",
     "home_flag": "https://img.sofascore.com/api/v1/team/64/image",
     "away_team": "Blackburn Rovers",
     "away_flag": "https://img.sofascore.com/api/v1/team/46/image",
-    "start_time": "2026-12-30T00:00:00+05:45",
-    "end_time": "2026-12-30T02:00:00+05:45"
-  },
-  {
-    "id": "football::cd-tropezon-rayo-cantabria::2026-12-29T18:00:00.000Z",
-    "league": "Club Friendly Games",
-    "home_team": "CD Tropezón",
-    "home_flag": "https://img.sofascore.com/api/v1/team/115051/image",
-    "away_team": "Rayo Cantabria",
-    "away_flag": "https://img.sofascore.com/api/v1/team/24356/image",
-    "start_time": "2026-12-30T00:00:00+05:45",
-    "end_time": "2026-12-30T02:00:00+05:45"
-  },
-  {
-    "id": "football::smouha-zed-fc::2026-12-29T18:00:00.000Z",
-    "league": "Egyptian Premier League",
-    "home_team": "ZED FC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/373168/image",
-    "away_team": "Smouha",
-    "away_flag": "https://img.sofascore.com/api/v1/team/43563/image",
     "start_time": "2026-12-30T00:00:00+05:45",
     "end_time": "2026-12-30T02:00:00+05:45"
   },
