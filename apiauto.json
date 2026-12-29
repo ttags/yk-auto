@@ -140,36 +140,6 @@
     "end_time": "2026-12-29T18:15:00+05:45"
   },
   {
-    "id": "football::arambagh-krira-sangha-bangladesh-police-fc::2026-12-29T08:30:00.000Z",
-    "league": "Bangladesh Federation Cup",
-    "home_team": "Bangladesh Police FC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/241598/image",
-    "away_team": "Arambagh Krira Sangha",
-    "away_flag": "https://img.sofascore.com/api/v1/team/273720/image",
-    "start_time": "2026-12-29T14:30:00+05:45",
-    "end_time": "2026-12-29T16:30:00+05:45"
-  },
-  {
-    "id": "football::bashundhara-kings-pwd-sc::2026-12-29T08:30:00.000Z",
-    "league": "Bangladesh Federation Cup",
-    "home_team": "Bashundhara Kings",
-    "home_flag": "https://img.sofascore.com/api/v1/team/264278/image",
-    "away_team": "PWD SC",
-    "away_flag": "https://img.sofascore.com/api/v1/team/509474/image",
-    "start_time": "2026-12-29T14:30:00+05:45",
-    "end_time": "2026-12-29T16:30:00+05:45"
-  },
-  {
-    "id": "football::city-club-dhaka-dhaka-wanderers-club::2026-12-29T08:30:00.000Z",
-    "league": "Bangladesh Federation Cup",
-    "home_team": "City Club Dhaka",
-    "home_flag": "https://img.sofascore.com/api/v1/team/1079783/image",
-    "away_team": "Dhaka Wanderers Club",
-    "away_flag": "https://img.sofascore.com/api/v1/team/375011/image",
-    "start_time": "2026-12-29T14:30:00+05:45",
-    "end_time": "2026-12-29T16:30:00+05:45"
-  },
-  {
     "id": "football::melbourne-victory-wellington-phoenix::2026-12-29T08:30:00.000Z",
     "league": "A-League Men",
     "home_team": "Melbourne Victory",
