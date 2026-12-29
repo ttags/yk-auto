@@ -1,15 +1,5 @@
 [
   {
-    "id": "unknown::darts-darts::2026-12-28T19:00:00.000Z",
-    "league": "Darts Live - WM",
-    "home_team": "Darts",
-    "home_flag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-    "away_team": "Darts",
-    "away_flag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-    "start_time": "2026-12-29T01:00:00+05:45",
-    "end_time": "2026-12-29T04:00:00+05:45"
-  },
-  {
     "id": "basketball::new-orleans-pelicans-toronto-raptors::2026-12-29T00:30:00.000Z",
     "league": "NBA",
     "home_team": "Toronto Raptors",
@@ -18,16 +8,6 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/5539/image",
     "start_time": "2026-12-29T06:30:00+05:45",
     "end_time": "2026-12-29T09:00:00+05:45"
-  },
-  {
-    "id": "cricket::australia-new-zealand::2026-12-29T00:30:00.000Z",
-    "league": "Trans-Tasman Trophy",
-    "home_team": "Australia",
-    "home_flag": "https://img.sofascore.com/api/v1/team/187746/image",
-    "away_team": "New Zealand",
-    "away_flag": "https://img.sofascore.com/api/v1/team/187755/image",
-    "start_time": "2026-12-29T06:30:00+05:45",
-    "end_time": "2026-12-29T10:30:00+05:45"
   },
   {
     "id": "basketball::boston-celtics-cleveland-cavaliers::2026-12-29T01:00:00.000Z",
@@ -148,6 +128,16 @@
     "away_flag": "https://assets.footylogos.com/logos/asyut-petroleum/asyut-petroleum-logo-footylogos.svg",
     "start_time": "2026-12-29T18:45:00+05:45",
     "end_time": "2026-12-29T20:45:00+05:45"
+  },
+  {
+    "id": "unknown::darts-darts::2026-12-29T13:00:00.000Z",
+    "league": "Darts Live - WM",
+    "home_team": "Darts",
+    "home_flag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+    "away_team": "Darts",
+    "away_flag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+    "start_time": "2026-12-29T18:45:00+05:45",
+    "end_time": "2026-12-29T21:45:00+05:45"
   },
   {
     "id": "football::al-nasr-dubai-al-sharjah::2026-12-29T13:00:00.000Z",
@@ -328,6 +318,16 @@
     "away_flag": "https://assets.footylogos.com/logos/famalicao/famalicao-logo-footylogos.svg",
     "start_time": "2026-12-30T00:30:00+05:45",
     "end_time": "2026-12-30T02:45:00+05:45"
+  },
+  {
+    "id": "american-football::east-carolina-pirates-south-carolina-gamecocks::2026-12-29T19:00:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "South Carolina Gamecocks",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4278/image",
+    "away_team": "East Carolina Pirates",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4326/image",
+    "start_time": "2026-12-30T01:00:00+05:45",
+    "end_time": "2026-12-30T04:20:00+05:45"
   },
   {
     "id": "basketball::hapoel-tel-aviv-maccabi-tel-aviv::2026-12-29T19:00:00.000Z",
@@ -540,6 +540,16 @@
     "end_time": "2026-12-30T04:45:00+05:45"
   },
   {
+    "id": "american-football::clemson-tigers-oklahoma-state-cowboys::2026-12-29T22:30:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "Clemson Tigers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4308/image",
+    "away_team": "Oklahoma State Cowboys",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4281/image",
+    "start_time": "2026-12-30T04:30:00+05:45",
+    "end_time": "2026-12-30T07:50:00+05:45"
+  },
+  {
     "id": "cricket::australia-new-zealand::2026-12-29T23:30:00.000Z",
     "league": "🏆Test Series",
     "home_team": "Australia",
@@ -547,7 +557,7 @@
     "away_team": "New Zealand",
     "away_flag": "https://aimages.willow.tv/teamLogos/newzealand.png",
     "start_time": "2026-12-30T05:15:00+05:45",
-    "end_time": "2026-12-30T09:15:00+05:45"
+    "end_time": "2026-12-30T10:30:00+05:45"
   },
   {
     "id": "unknown::wwe-nxt-wwe-nxt::2026-12-30T01:00:00.000Z",
@@ -558,6 +568,16 @@
     "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd_ocMoLmX6ct3RO9vXjOxUOLp0rVKTMaUBojv_hvt7ar9Z2lG2jZkTpI&s=10",
     "start_time": "2026-12-30T07:00:00+05:45",
     "end_time": "2026-12-30T10:00:00+05:45"
+  },
+  {
+    "id": "american-football::houston-cougars-oregon-ducks::2026-12-30T02:00:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "Oregon Ducks",
+    "home_flag": "https://img.sofascore.com/api/v1/team/47372/image",
+    "away_team": "Houston Cougars",
+    "away_flag": "https://img.sofascore.com/api/v1/team/61358/image",
+    "start_time": "2026-12-30T08:00:00+05:45",
+    "end_time": "2026-12-30T11:20:00+05:45"
   },
   {
     "id": "cricket::australia-new-zealand::2026-12-30T02:00:00.000Z",
