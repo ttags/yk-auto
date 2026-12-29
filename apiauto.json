@@ -30,56 +30,6 @@
     "end_time": "2026-12-29T10:30:00+05:45"
   },
   {
-    "id": "hockey::buffalo-sabres-detroit-red-wings::2026-12-29T00:00:00.000Z",
-    "league": "NHL",
-    "home_team": "Buffalo Sabres",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3678/image",
-    "away_team": "Detroit Red Wings",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3685/image",
-    "start_time": "2026-12-29T06:00:00+05:45",
-    "end_time": "2026-12-29T08:30:00+05:45"
-  },
-  {
-    "id": "hockey::carolina-hurricanes-tampa-bay-lightning::2026-12-29T00:00:00.000Z",
-    "league": "NHL",
-    "home_team": "Carolina Hurricanes",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3680/image",
-    "away_team": "Tampa Bay Lightning",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3694/image",
-    "start_time": "2026-12-29T06:00:00+05:45",
-    "end_time": "2026-12-29T08:30:00+05:45"
-  },
-  {
-    "id": "hockey::edmonton-oilers-washington-capitals::2026-12-29T00:00:00.000Z",
-    "league": "NHL",
-    "home_team": "Washington Capitals",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3691/image",
-    "away_team": "Edmonton Oilers",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3686/image",
-    "start_time": "2026-12-29T06:00:00+05:45",
-    "end_time": "2026-12-29T08:30:00+05:45"
-  },
-  {
-    "id": "hockey::florida-panthers-nashville-predators::2026-12-29T00:00:00.000Z",
-    "league": "NHL",
-    "home_team": "Florida Panthers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3687/image",
-    "away_team": "Nashville Predators",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3705/image",
-    "start_time": "2026-12-29T06:00:00+05:45",
-    "end_time": "2026-12-29T08:30:00+05:45"
-  },
-  {
-    "id": "hockey::san-jose-sharks-winnipeg-jets::2026-12-29T00:00:00.000Z",
-    "league": "NHL",
-    "home_team": "Winnipeg Jets",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3676/image",
-    "away_team": "San Jose Sharks",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3696/image",
-    "start_time": "2026-12-29T06:00:00+05:45",
-    "end_time": "2026-12-29T08:30:00+05:45"
-  },
-  {
     "id": "basketball::new-orleans-pelicans-toronto-raptors::2026-12-29T00:30:00.000Z",
     "league": "NBA",
     "home_team": "Toronto Raptors",
