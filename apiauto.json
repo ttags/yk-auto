@@ -1,35 +1,5 @@
 [
   {
-    "id": "football::fc-arouca-gil-vicente::2026-12-28T19:00:00.000Z",
-    "league": "Liga Portugal Betclic",
-    "home_team": "Gil Vicente",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3010/image",
-    "away_team": "FC Arouca",
-    "away_flag": "https://img.sofascore.com/api/v1/team/25777/image",
-    "start_time": "2026-12-29T00:45:00+05:45",
-    "end_time": "2026-12-29T02:45:00+05:45"
-  },
-  {
-    "id": "american-football::army-knights-virginia-tech-hokies::2026-12-28T19:00:00.000Z",
-    "league": "NCAA Division FBS",
-    "home_team": "Virginia Tech Hokies",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4336/image",
-    "away_team": "Army Knights",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4351/image",
-    "start_time": "2026-12-29T01:00:00+05:45",
-    "end_time": "2026-12-29T04:20:00+05:45"
-  },
-  {
-    "id": "hockey::minnesota-wild-vegas-golden-knights::2026-12-28T19:00:00.000Z",
-    "league": "NHL",
-    "home_team": "Minnesota Wild",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3689/image",
-    "away_team": "Vegas Golden Knights",
-    "away_flag": "https://img.sofascore.com/api/v1/team/257523/image",
-    "start_time": "2026-12-29T01:00:00+05:45",
-    "end_time": "2026-12-29T03:30:00+05:45"
-  },
-  {
     "id": "unknown::darts-darts::2026-12-28T19:00:00.000Z",
     "league": "Darts Live - WM",
     "home_team": "Darts",
@@ -48,46 +18,6 @@
     "away_flag": "https://img.singhs.com.np/team/10214.png",
     "start_time": "2026-12-29T02:30:00+05:45",
     "end_time": "2026-12-29T04:30:00+05:45"
-  },
-  {
-    "id": "hockey::slovakia-u20-usa-u20::2026-12-28T20:30:00.000Z",
-    "league": "World Junior Ice Hockey Championships",
-    "home_team": "Slovakia U20",
-    "home_flag": "https://img.sofascore.com/api/v1/team/7961/image",
-    "away_team": "USA U20",
-    "away_flag": "https://img.sofascore.com/api/v1/team/39515/image",
-    "start_time": "2026-12-29T02:30:00+05:45",
-    "end_time": "2026-12-29T05:00:00+05:45"
-  },
-  {
-    "id": "football::cd-nacional-fc-porto::2026-12-28T21:00:00.000Z",
-    "league": "Liga Portugal Betclic",
-    "home_team": "FC Porto",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3002/image",
-    "away_team": "CD Nacional",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3013/image",
-    "start_time": "2026-12-29T02:45:00+05:45",
-    "end_time": "2026-12-29T04:45:00+05:45"
-  },
-  {
-    "id": "american-football::arizona-wildcats-duke-blue-devils::2026-12-28T22:00:00.000Z",
-    "league": "NCAA Division FBS",
-    "home_team": "Arizona Wildcats",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4343/image",
-    "away_team": "Duke Blue Devils",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4296/image",
-    "start_time": "2026-12-29T04:00:00+05:45",
-    "end_time": "2026-12-29T07:20:00+05:45"
-  },
-  {
-    "id": "hockey::canada-u20-latvia-u20::2026-12-28T23:00:00.000Z",
-    "league": "World Junior Ice Hockey Championships",
-    "home_team": "Canada U20",
-    "home_flag": "https://img.sofascore.com/api/v1/team/39511/image",
-    "away_team": "Latvia U20",
-    "away_flag": "https://img.sofascore.com/api/v1/team/39516/image",
-    "start_time": "2026-12-29T05:00:00+05:45",
-    "end_time": "2026-12-29T07:30:00+05:45"
   },
   {
     "id": "hockey::buffalo-sabres-detroit-red-wings::2026-12-29T00:00:00.000Z",
@@ -380,6 +310,16 @@
     "end_time": "2026-12-29T23:45:00+05:45"
   },
   {
+    "id": "cricket::india-women-south-africa-women::2026-12-29T16:00:00.000Z",
+    "league": "Twenty20 International Women",
+    "home_team": "South Africa Women",
+    "home_flag": "https://img.sofascore.com/api/v1/team/213118/image",
+    "away_team": "India Women",
+    "away_flag": "https://img.sofascore.com/api/v1/team/213119/image",
+    "start_time": "2026-12-29T22:00:00+05:45",
+    "end_time": "2026-12-30T02:00:00+05:45"
+  },
+  {
     "id": "unknown::jotko-muradov::2026-12-29T17:00:00.000Z",
     "league": "OKTAGON 100",
     "home_team": "JOTKO",
@@ -638,6 +578,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/37/image",
     "start_time": "2026-12-30T02:15:00+05:45",
     "end_time": "2026-12-30T04:15:00+05:45"
+  },
+  {
+    "id": "football::benfica-sporting-cp::2026-12-29T21:00:00.000Z",
+    "league": "Liga Portugal Betclic",
+    "home_team": "Benfica",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3006/image",
+    "away_team": "Sporting CP",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3001/image",
+    "start_time": "2026-12-30T02:45:00+05:45",
+    "end_time": "2026-12-30T04:45:00+05:45"
   },
   {
     "id": "unknown::wwe-nxt-wwe-nxt::2026-12-30T01:00:00.000Z",
