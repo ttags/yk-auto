@@ -50,16 +50,6 @@
     "end_time": "2026-12-30T03:30:00+05:45"
   },
   {
-    "id": "football::forest-green-rovers-solihull-moors::2026-12-29T19:00:00.000Z",
-    "league": "National League",
-    "home_team": "Forest Green Rovers",
-    "home_flag": "https://img.sofascore.com/api/v1/team/94/image",
-    "away_team": "Solihull Moors",
-    "away_flag": "https://img.sofascore.com/api/v1/team/7942/image",
-    "start_time": "2026-12-30T01:00:00+05:45",
-    "end_time": "2026-12-30T03:00:00+05:45"
-  },
-  {
     "id": "football::brighton-hove-albion-tottenham-hotspur::2026-12-29T19:30:00.000Z",
     "league": "Premier League",
     "home_team": "Tottenham Hotspur",
