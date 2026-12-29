@@ -27,7 +27,7 @@
     "away_team": "England",
     "away_flag": "https://aimages.willow.tv/teamLogos/england.png",
     "start_time": "2026-12-29T13:45:00+05:45",
-    "end_time": "2026-12-29T18:00:00+05:45"
+    "end_time": "2026-12-29T17:45:00+05:45"
   },
   {
     "id": "cricket::hobart-hurricanes-melbourne-stars::2026-12-29T08:00:00.000Z",
@@ -238,6 +238,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/43563/image",
     "start_time": "2026-12-30T00:00:00+05:45",
     "end_time": "2026-12-30T02:00:00+05:45"
+  },
+  {
+    "id": "hockey::czechia-u20-switzerland-u20::2026-12-29T18:00:00.000Z",
+    "league": "World Junior Ice Hockey Championships",
+    "home_team": "Switzerland U20",
+    "home_flag": "https://img.sofascore.com/api/v1/team/7689/image",
+    "away_team": "Czechia U20",
+    "away_flag": "https://img.sofascore.com/api/v1/team/39514/image",
+    "start_time": "2026-12-30T00:00:00+05:45",
+    "end_time": "2026-12-30T02:30:00+05:45"
   },
   {
     "id": "football::casa-pia-famalicao::2026-12-29T18:30:00.000Z",
@@ -470,6 +480,16 @@
     "end_time": "2026-12-30T04:45:00+05:45"
   },
   {
+    "id": "hockey::finland-u20-usa-u20::2026-12-29T20:30:00.000Z",
+    "league": "World Junior Ice Hockey Championships",
+    "home_team": "Finland U20",
+    "home_flag": "https://img.sofascore.com/api/v1/team/6391/image",
+    "away_team": "USA U20",
+    "away_flag": "https://img.sofascore.com/api/v1/team/39515/image",
+    "start_time": "2026-12-30T02:30:00+05:45",
+    "end_time": "2026-12-30T05:00:00+05:45"
+  },
+  {
     "id": "american-football::clemson-tigers-oklahoma-state-cowboys::2026-12-29T22:30:00.000Z",
     "league": "NCAA Division FBS",
     "home_team": "Clemson Tigers",
@@ -480,6 +500,16 @@
     "end_time": "2026-12-30T07:50:00+05:45"
   },
   {
+    "id": "hockey::canada-u20-norway-u20::2026-12-29T23:00:00.000Z",
+    "league": "World Junior Ice Hockey Championships",
+    "home_team": "Norway U20",
+    "home_flag": "https://img.sofascore.com/api/v1/team/43406/image",
+    "away_team": "Canada U20",
+    "away_flag": "https://img.sofascore.com/api/v1/team/39511/image",
+    "start_time": "2026-12-30T05:00:00+05:45",
+    "end_time": "2026-12-30T07:30:00+05:45"
+  },
+  {
     "id": "cricket::australia-new-zealand::2026-12-29T23:30:00.000Z",
     "league": "🏆Test Series",
     "home_team": "Australia",
@@ -487,7 +517,7 @@
     "away_team": "New Zealand",
     "away_flag": "https://aimages.willow.tv/teamLogos/newzealand.png",
     "start_time": "2026-12-30T05:15:00+05:45",
-    "end_time": "2026-12-30T10:30:00+05:45"
+    "end_time": "2026-12-30T09:30:00+05:45"
   },
   {
     "id": "basketball::atlanta-hawks-chicago-bulls::2026-12-30T00:00:00.000Z",
@@ -627,6 +657,16 @@
     "away_team": "WWE NXT",
     "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd_ocMoLmX6ct3RO9vXjOxUOLp0rVKTMaUBojv_hvt7ar9Z2lG2jZkTpI&s=10",
     "start_time": "2026-12-30T07:00:00+05:45",
+    "end_time": "2026-12-30T10:00:00+05:45"
+  },
+  {
+    "id": "hockey::germany-u20-sweden-u20::2026-12-30T01:30:00.000Z",
+    "league": "World Junior Ice Hockey Championships",
+    "home_team": "Sweden U20",
+    "home_flag": "https://img.sofascore.com/api/v1/team/39512/image",
+    "away_team": "Germany U20",
+    "away_flag": "https://img.sofascore.com/api/v1/team/43405/image",
+    "start_time": "2026-12-30T07:30:00+05:45",
     "end_time": "2026-12-30T10:00:00+05:45"
   },
   {
