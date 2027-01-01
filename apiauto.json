@@ -20,16 +20,6 @@
     "end_time": "2027-01-01T14:45:00+05:45"
   },
   {
-    "id": "cricket::d3-t20-d3-t20::2027-01-01T08:00:00.000Z",
-    "league": "D3 T20 Trophy",
-    "home_team": "D3 T20",
-    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-    "away_team": "D3 T20",
-    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-    "start_time": "2027-01-01T13:45:00+05:45",
-    "end_time": "2027-01-01T17:45:00+05:45"
-  },
-  {
     "id": "cricket::brisbane-heat-hobart-hurricanes::2027-01-01T08:00:00.000Z",
     "league": "Big Bash League",
     "home_team": "Brisbane Heat",
@@ -88,6 +78,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/3/image",
     "start_time": "2027-01-01T18:30:00+05:45",
     "end_time": "2027-01-01T20:30:00+05:45"
+  },
+  {
+    "id": "cricket::d3-t20-d3-t20::2027-01-01T13:00:00.000Z",
+    "league": "D3 T20 Trophy",
+    "home_team": "D3 T20",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+    "away_team": "D3 T20",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+    "start_time": "2027-01-01T18:45:00+05:45",
+    "end_time": "2027-01-01T22:45:00+05:45"
   },
   {
     "id": "football::abha-al-fateh::2027-01-01T13:00:00.000Z",
