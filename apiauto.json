@@ -420,13 +420,13 @@
     "end_time": "2027-01-02T11:00:00+05:45"
   },
   {
-    "id": "football::newcastle-jets-wellington::2027-01-02T04:00:00.000Z",
+    "id": "football::newcastle-jets-wellington-phoenix::2027-01-02T04:00:00.000Z",
     "league": "A-League Men",
-    "home_team": "Wellington",
-    "home_flag": "https://img.sofascore.com/api/v1/team/7568/image",
+    "home_team": "Wellington Phoenix",
+    "home_flag": "https://assets.footylogos.com/logos/wellington-phoenix/wellington-phoenix-logo-footylogos.svg",
     "away_team": "Newcastle Jets",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2934/image",
-    "start_time": "2027-01-02T10:00:00+05:45",
+    "away_flag": "https://assets.footylogos.com/logos/newcastle-jets/newcastle-jets-logo-footylogos.svg",
+    "start_time": "2027-01-02T09:45:00+05:45",
     "end_time": "2027-01-02T12:00:00+05:45"
   },
   {
@@ -453,29 +453,39 @@
     "id": "football::brisbane-roar-sydney-fc::2027-01-02T08:30:00.000Z",
     "league": "A-League Men",
     "home_team": "Sydney FC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/5971/image",
+    "home_flag": "https://assets.footylogos.com/logos/sydney-fc/sydney-fc-logo-footylogos.svg",
     "away_team": "Brisbane Roar",
-    "away_flag": "https://img.sofascore.com/api/v1/team/5968/image",
-    "start_time": "2027-01-02T14:40:00+05:45",
+    "away_flag": "https://assets.footylogos.com/logos/brisbane-roar/brisbane-roar-logo-footylogos.svg",
+    "start_time": "2027-01-02T14:25:00+05:45",
     "end_time": "2027-01-02T16:40:00+05:45"
   },
   {
     "id": "football::cagliari-genoa::2027-01-02T11:30:00.000Z",
     "league": "Serie A",
     "home_team": "Cagliari",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2719/image",
+    "home_flag": "https://assets.footylogos.com/logos/cagliari/cagliari-logo-footylogos.svg",
     "away_team": "Genoa",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2713/image",
-    "start_time": "2027-01-02T17:30:00+05:45",
+    "away_flag": "https://assets.footylogos.com/logos/genoa/genoa-logo-footylogos.svg",
+    "start_time": "2027-01-02T17:15:00+05:45",
     "end_time": "2027-01-02T19:30:00+05:45"
   },
   {
     "id": "football::brighton-hove-albion-manchester-united::2027-01-02T12:30:00.000Z",
     "league": "Premier League",
     "home_team": "Brighton & Hove Albion",
-    "home_flag": "https://img.singhs.com.np/team/10204.png",
+    "home_flag": "https://assets.footylogos.com/logos/brighton-hove-albion/brighton-hove-albion-logo-footylogos.svg",
     "away_team": "Manchester United",
-    "away_flag": "https://img.singhs.com.np/team/10260.png",
+    "away_flag": "https://assets.footylogos.com/logos/manchester-united/manchester-united-logo-footylogos.svg",
+    "start_time": "2027-01-02T18:15:00+05:45",
+    "end_time": "2027-01-02T20:15:00+05:45"
+  },
+  {
+    "id": "football::dundee-dundee-united::2027-01-02T12:30:00.000Z",
+    "league": "Scottish Premiership",
+    "home_team": "Dundee",
+    "home_flag": "https://assets.footylogos.com/logos/dundee/dundee-logo-footylogos.svg",
+    "away_team": "Dundee United",
+    "away_flag": "https://assets.footylogos.com/logos/dundee-united/dundee-united-logo-footylogos.svg",
     "start_time": "2027-01-02T18:15:00+05:45",
     "end_time": "2027-01-02T20:15:00+05:45"
   },
@@ -493,9 +503,9 @@
     "id": "football::atletico-madrid-rayo-vallecano::2027-01-02T13:00:00.000Z",
     "league": "LaLiga",
     "home_team": "Rayo Vallecano",
-    "home_flag": "https://img.singhs.com.np/team/8370.png",
+    "home_flag": "https://assets.footylogos.com/logos/rayo-vallecano/rayo-vallecano-logo-footylogos.svg",
     "away_team": "Atlético Madrid",
-    "away_flag": "https://img.singhs.com.np/team/9906.png",
+    "away_flag": "https://assets.footylogos.com/logos/atletico-madrid/atletico-madrid-logo-footylogos.svg",
     "start_time": "2027-01-02T18:45:00+05:45",
     "end_time": "2027-01-02T21:00:00+05:45"
   },
@@ -523,21 +533,71 @@
     "id": "football::fiorentina-lazio::2027-01-02T14:00:00.000Z",
     "league": "Serie A",
     "home_team": "Fiorentina",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2693/image",
+    "home_flag": "https://assets.footylogos.com/logos/fiorentina/fiorentina-logo-footylogos.svg",
     "away_team": "Lazio",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2699/image",
-    "start_time": "2027-01-02T20:00:00+05:45",
+    "away_flag": "https://assets.footylogos.com/logos/lazio/lazio-logo-footylogos.svg",
+    "start_time": "2027-01-02T19:45:00+05:45",
     "end_time": "2027-01-02T22:00:00+05:45"
   },
   {
     "id": "football::torino-venezia::2027-01-02T14:00:00.000Z",
     "league": "Serie A",
     "home_team": "Torino",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2696/image",
+    "home_flag": "https://assets.footylogos.com/logos/torino/torino-logo-footylogos.svg",
     "away_team": "Venezia",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2688/image",
-    "start_time": "2027-01-02T20:00:00+05:45",
+    "away_flag": "https://assets.footylogos.com/logos/venezia/venezia-logo-footylogos.svg",
+    "start_time": "2027-01-02T19:45:00+05:45",
     "end_time": "2027-01-02T22:00:00+05:45"
+  },
+  {
+    "id": "football::arsenal-ipswich-town::2027-01-02T15:00:00.000Z",
+    "league": "Premier League",
+    "home_team": "Arsenal",
+    "home_flag": "https://assets.footylogos.com/logos/arsenal/arsenal-logo-footylogos.svg",
+    "away_team": "Ipswich Town",
+    "away_flag": "https://assets.footylogos.com/logos/ipswich-town/ipswich-town-logo-footylogos.svg",
+    "start_time": "2027-01-02T20:45:00+05:45",
+    "end_time": "2027-01-02T23:00:00+05:45"
+  },
+  {
+    "id": "football::brentford-crystal-palace::2027-01-02T15:00:00.000Z",
+    "league": "Premier League",
+    "home_team": "Brentford",
+    "home_flag": "https://assets.footylogos.com/logos/brentford/brentford-logo-footylogos.svg",
+    "away_team": "Crystal Palace",
+    "away_flag": "https://assets.footylogos.com/logos/crystal-palace/crystal-palace-logo-footylogos.svg",
+    "start_time": "2027-01-02T20:45:00+05:45",
+    "end_time": "2027-01-02T23:00:00+05:45"
+  },
+  {
+    "id": "football::coventry-city-liverpool::2027-01-02T15:00:00.000Z",
+    "league": "Premier League",
+    "home_team": "Liverpool",
+    "home_flag": "https://assets.footylogos.com/logos/liverpool/liverpool-logo-footylogos.svg",
+    "away_team": "Coventry City",
+    "away_flag": "https://assets.footylogos.com/logos/coventry-city/coventry-city-logo-footylogos.svg",
+    "start_time": "2027-01-02T20:45:00+05:45",
+    "end_time": "2027-01-02T23:00:00+05:45"
+  },
+  {
+    "id": "football::fulham-nottingham-forest::2027-01-02T15:00:00.000Z",
+    "league": "Premier League",
+    "home_team": "Nottingham Forest",
+    "home_flag": "https://assets.footylogos.com/logos/nottingham-forest/nottingham-forest-logo-footylogos.svg",
+    "away_team": "Fulham",
+    "away_flag": "https://assets.footylogos.com/logos/fulham/fulham-logo-footylogos.svg",
+    "start_time": "2027-01-02T20:45:00+05:45",
+    "end_time": "2027-01-02T22:45:00+05:45"
+  },
+  {
+    "id": "football::hull-city-sunderland::2027-01-02T15:00:00.000Z",
+    "league": "Premier League",
+    "home_team": "Sunderland",
+    "home_flag": "https://assets.footylogos.com/logos/sunderland/sunderland-logo-footylogos.svg",
+    "away_team": "Hull City",
+    "away_flag": "https://assets.footylogos.com/logos/hull-city/hull-city-logo-footylogos.svg",
+    "start_time": "2027-01-02T20:45:00+05:45",
+    "end_time": "2027-01-02T23:00:00+05:45"
   },
   {
     "id": "football::al-shabab-diriyah::2027-01-02T15:00:00.000Z",
@@ -550,36 +610,6 @@
     "end_time": "2027-01-02T22:55:00+05:45"
   },
   {
-    "id": "football::arsenal-ipswich::2027-01-02T15:00:00.000Z",
-    "league": "Premier League",
-    "home_team": "Arsenal",
-    "home_flag": "https://img.sofascore.com/api/v1/team/42/image",
-    "away_team": "Ipswich",
-    "away_flag": "https://img.sofascore.com/api/v1/team/32/image",
-    "start_time": "2027-01-02T21:00:00+05:45",
-    "end_time": "2027-01-02T23:00:00+05:45"
-  },
-  {
-    "id": "football::brentford-crystal-palace::2027-01-02T15:00:00.000Z",
-    "league": "Premier League",
-    "home_team": "Brentford",
-    "home_flag": "https://img.sofascore.com/api/v1/team/50/image",
-    "away_team": "Crystal Palace",
-    "away_flag": "https://img.sofascore.com/api/v1/team/7/image",
-    "start_time": "2027-01-02T21:00:00+05:45",
-    "end_time": "2027-01-02T23:00:00+05:45"
-  },
-  {
-    "id": "football::coventry-liverpool::2027-01-02T15:00:00.000Z",
-    "league": "Premier League",
-    "home_team": "Liverpool",
-    "home_flag": "https://img.sofascore.com/api/v1/team/44/image",
-    "away_team": "Coventry",
-    "away_flag": "https://img.sofascore.com/api/v1/team/11/image",
-    "start_time": "2027-01-02T21:00:00+05:45",
-    "end_time": "2027-01-02T23:00:00+05:45"
-  },
-  {
     "id": "football::forest-fulham::2027-01-02T15:00:00.000Z",
     "league": "Premier League",
     "home_team": "Forest",
@@ -590,14 +620,14 @@
     "end_time": "2027-01-02T23:00:00+05:45"
   },
   {
-    "id": "football::hull-sunderland::2027-01-02T15:00:00.000Z",
-    "league": "Premier League",
-    "home_team": "Sunderland",
-    "home_flag": "https://img.sofascore.com/api/v1/team/41/image",
-    "away_team": "Hull",
-    "away_flag": "https://img.sofascore.com/api/v1/team/96/image",
+    "id": "football::levante-valencia::2027-01-02T15:00:00.000Z",
+    "league": "LaLiga",
+    "home_team": "Levante",
+    "home_flag": "https://assets.footylogos.com/logos/levante/levante-logo-footylogos.svg",
+    "away_team": "Valencia",
+    "away_flag": "https://assets.footylogos.com/logos/valencia/valencia-logo-footylogos.svg",
     "start_time": "2027-01-02T21:00:00+05:45",
-    "end_time": "2027-01-02T23:00:00+05:45"
+    "end_time": "2027-01-02T23:15:00+05:45"
   },
   {
     "id": "football::girona-sabadell::2027-01-02T15:30:00.000Z",
@@ -610,14 +640,14 @@
     "end_time": "2027-01-02T23:15:00+05:45"
   },
   {
-    "id": "football::levante-valencia::2027-01-02T15:30:00.000Z",
-    "league": "LaLiga",
-    "home_team": "Levante",
-    "home_flag": "https://img.sofascore.com/api/v1/team/2849/image",
-    "away_team": "Valencia",
-    "away_flag": "https://img.sofascore.com/api/v1/team/2828/image",
-    "start_time": "2027-01-02T21:15:00+05:45",
-    "end_time": "2027-01-02T23:15:00+05:45"
+    "id": "football::brest-olympique-marseille::2027-01-02T16:00:00.000Z",
+    "league": "Ligue 1",
+    "home_team": "Brest",
+    "home_flag": "https://assets.footylogos.com/logos/stade-brestois/stade-brestois-logo-footylogos.svg",
+    "away_team": "Olympique Marseille",
+    "away_flag": "https://assets.footylogos.com/logos/marseille/marseille-logo-footylogos.svg",
+    "start_time": "2027-01-02T21:45:00+05:45",
+    "end_time": "2027-01-02T23:45:00+05:45"
   },
   {
     "id": "football::brest-marseille::2027-01-02T16:00:00.000Z",
@@ -630,6 +660,16 @@
     "end_time": "2027-01-03T00:00:00+05:45"
   },
   {
+    "id": "football::monopoli-team-altamura::2027-01-02T16:30:00.000Z",
+    "league": "Serie C",
+    "home_team": "Monopoli",
+    "home_flag": "https://assets.footylogos.com/logos/monopoli/monopoli-logo-footylogos.svg",
+    "away_team": "Team Altamura",
+    "away_flag": "https://assets.footylogos.com/logos/team-altamura/team-altamura-logo-footylogos.svg",
+    "start_time": "2027-01-02T22:15:00+05:45",
+    "end_time": "2027-01-03T00:15:00+05:45"
+  },
+  {
     "id": "football::al-khaleej-al-qadsiah::2027-01-02T16:30:00.000Z",
     "league": "Saudi Pro League",
     "home_team": "Al-Qadsiah",
@@ -638,6 +678,26 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/167228/image",
     "start_time": "2027-01-02T22:30:00+05:45",
     "end_time": "2027-01-03T00:30:00+05:45"
+  },
+  {
+    "id": "football::as-roma-frosinone::2027-01-02T17:00:00.000Z",
+    "league": "Serie A",
+    "home_team": "AS Roma",
+    "home_flag": "https://assets.footylogos.com/logos/roma/roma-logo-footylogos.svg",
+    "away_team": "Frosinone",
+    "away_flag": "https://assets.footylogos.com/logos/frosinone/frosinone-logo-footylogos.svg",
+    "start_time": "2027-01-02T22:45:00+05:45",
+    "end_time": "2027-01-03T00:45:00+05:45"
+  },
+  {
+    "id": "football::eyupspor-galatasaray::2027-01-02T17:00:00.000Z",
+    "league": "Süper Lig",
+    "home_team": "Galatasaray",
+    "home_flag": "https://assets.footylogos.com/logos/galatasaray/galatasaray-logo-footylogos.svg",
+    "away_team": "Eyüpspor",
+    "away_flag": "https://assets.footylogos.com/logos/eyupspor/eyupspor-logo-footylogos.svg",
+    "start_time": "2027-01-02T22:45:00+05:45",
+    "end_time": "2027-01-03T00:45:00+05:45"
   },
   {
     "id": "american-football::oklahoma-wisconsin::2027-01-02T17:00:00.000Z",
@@ -660,13 +720,13 @@
     "end_time": "2027-01-03T01:00:00+05:45"
   },
   {
-    "id": "football::aston-villa-bournemouth::2027-01-02T17:30:00.000Z",
+    "id": "football::afc-bournemouth-aston-villa::2027-01-02T17:30:00.000Z",
     "league": "Premier League",
-    "home_team": "Bournemouth",
-    "home_flag": "https://img.sofascore.com/api/v1/team/60/image",
+    "home_team": "AFC Bournemouth",
+    "home_flag": "https://assets.footylogos.com/logos/afc-bournemouth/afc-bournemouth-logo-footylogos.svg",
     "away_team": "Aston Villa",
-    "away_flag": "https://img.sofascore.com/api/v1/team/40/image",
-    "start_time": "2027-01-02T23:30:00+05:45",
+    "away_flag": "https://assets.footylogos.com/logos/aston-villa/aston-villa-logo-footylogos.svg",
+    "start_time": "2027-01-02T23:15:00+05:45",
     "end_time": "2027-01-03T01:30:00+05:45"
   },
   {
