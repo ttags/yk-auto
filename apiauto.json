@@ -1,25 +1,5 @@
 [
   {
-    "id": "american-football::bengals-ravens::2027-01-01T01:30:00.000Z",
-    "league": "NFL",
-    "home_team": "Bengals",
-    "home_flag": "https://img.sofascore.com/api/v1/team/4416/image",
-    "away_team": "Ravens",
-    "away_flag": "https://img.sofascore.com/api/v1/team/4413/image",
-    "start_time": "2027-01-01T07:15:00+05:45",
-    "end_time": "2027-01-01T10:35:00+05:45"
-  },
-  {
-    "id": "basketball::knicks-suns::2027-01-01T02:00:00.000Z",
-    "league": "NBA",
-    "home_team": "Suns",
-    "home_flag": "https://img.sofascore.com/api/v1/team/3416/image",
-    "away_team": "Knicks",
-    "away_flag": "https://img.sofascore.com/api/v1/team/3421/image",
-    "start_time": "2027-01-01T08:00:00+05:45",
-    "end_time": "2027-01-01T10:30:00+05:45"
-  },
-  {
     "id": "cricket::bbl-2026-bbl-2026::2027-01-01T04:00:00.000Z",
     "league": "🏆Big Bash League 2026",
     "home_team": "BBL 2026",
@@ -340,6 +320,16 @@
     "end_time": "2027-01-02T00:30:00+05:45"
   },
   {
+    "id": "american-football::iowa-notre-dame::2027-01-01T17:00:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "Notre Dame",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4372/image",
+    "away_team": "Iowa",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4322/image",
+    "start_time": "2027-01-01T23:00:00+05:45",
+    "end_time": "2027-01-02T02:20:00+05:45"
+  },
+  {
     "id": "football::burnley-sheffield-utd::2027-01-01T17:30:00.000Z",
     "league": "Championship",
     "home_team": "Burnley",
@@ -348,6 +338,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/15/image",
     "start_time": "2027-01-01T23:30:00+05:45",
     "end_time": "2027-01-02T01:30:00+05:45"
+  },
+  {
+    "id": "basketball::osceola-magic-w-knicks::2027-01-01T20:00:00.000Z",
+    "league": "NBA G League",
+    "home_team": "W. Knicks",
+    "home_flag": "https://img.sofascore.com/api/v1/team/186344/image",
+    "away_team": "Osceola Magic",
+    "away_flag": "https://img.sofascore.com/api/v1/team/270117/image",
+    "start_time": "2027-01-02T02:00:00+05:45",
+    "end_time": "2027-01-02T04:30:00+05:45"
   },
   {
     "id": "football::everton-leeds::2027-01-01T20:00:00.000Z",
@@ -360,6 +360,26 @@
     "end_time": "2027-01-02T04:00:00+05:45"
   },
   {
+    "id": "american-football::byu-georgia-bulldogs::2027-01-01T21:00:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "Georgia Bulldogs",
+    "home_flag": "https://img.sofascore.com/api/v1/team/47358/image",
+    "away_team": "BYU",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4330/image",
+    "start_time": "2027-01-02T03:00:00+05:45",
+    "end_time": "2027-01-02T06:20:00+05:45"
+  },
+  {
+    "id": "basketball::spurs-wizards::2027-01-01T22:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Wizards",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3431/image",
+    "away_team": "Spurs",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3429/image",
+    "start_time": "2027-01-02T04:00:00+05:45",
+    "end_time": "2027-01-02T06:30:00+05:45"
+  },
+  {
     "id": "unknown::smackdown-smackdown::2027-01-02T00:00:00.000Z",
     "league": "Friday Night SmackDown",
     "home_team": "SmackDown",
@@ -368,6 +388,66 @@
     "away_flag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
     "start_time": "2027-01-02T06:00:00+05:45",
     "end_time": "2027-01-02T09:00:00+05:45"
+  },
+  {
+    "id": "basketball::clippers-raptors::2027-01-02T00:30:00.000Z",
+    "league": "NBA",
+    "home_team": "Raptors",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3433/image",
+    "away_team": "Clippers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3425/image",
+    "start_time": "2027-01-02T06:30:00+05:45",
+    "end_time": "2027-01-02T09:00:00+05:45"
+  },
+  {
+    "id": "basketball::magic-pistons::2027-01-02T00:30:00.000Z",
+    "league": "NBA",
+    "home_team": "Pistons",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3424/image",
+    "away_team": "Magic",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3437/image",
+    "start_time": "2027-01-02T06:30:00+05:45",
+    "end_time": "2027-01-02T09:00:00+05:45"
+  },
+  {
+    "id": "american-football::texas-wake-forest::2027-01-02T01:00:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "Wake Forest",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4327/image",
+    "away_team": "Texas",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4332/image",
+    "start_time": "2027-01-02T07:00:00+05:45",
+    "end_time": "2027-01-02T10:20:00+05:45"
+  },
+  {
+    "id": "basketball::76ers-bucks::2027-01-02T01:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Bucks",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3410/image",
+    "away_team": "76ers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3420/image",
+    "start_time": "2027-01-02T07:00:00+05:45",
+    "end_time": "2027-01-02T09:30:00+05:45"
+  },
+  {
+    "id": "basketball::mavericks-rockets::2027-01-02T01:30:00.000Z",
+    "league": "NBA",
+    "home_team": "Rockets",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3412/image",
+    "away_team": "Mavericks",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3411/image",
+    "start_time": "2027-01-02T07:30:00+05:45",
+    "end_time": "2027-01-02T10:00:00+05:45"
+  },
+  {
+    "id": "basketball::celtics-jazz::2027-01-02T02:30:00.000Z",
+    "league": "NBA",
+    "home_team": "Jazz",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3434/image",
+    "away_team": "Celtics",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3422/image",
+    "start_time": "2027-01-02T08:30:00+05:45",
+    "end_time": "2027-01-02T11:00:00+05:45"
   },
   {
     "id": "football::newcastle-jets-wellington::2027-01-02T04:00:00.000Z",
@@ -588,6 +668,16 @@
     "away_flag": "https://img.sofascore.com/api/v1/team/167228/image",
     "start_time": "2027-01-02T22:30:00+05:45",
     "end_time": "2027-01-03T00:30:00+05:45"
+  },
+  {
+    "id": "american-football::oklahoma-wisconsin::2027-01-02T17:00:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "Wisconsin",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4301/image",
+    "away_team": "Oklahoma",
+    "away_flag": "https://img.sofascore.com/api/v1/team/47360/image",
+    "start_time": "2027-01-02T23:00:00+05:45",
+    "end_time": "2027-01-03T02:20:00+05:45"
   },
   {
     "id": "football::frosinone-roma::2027-01-02T17:00:00.000Z",
