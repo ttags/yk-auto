@@ -440,6 +440,16 @@
     "end_time": "2027-01-01T23:00:00+05:45"
   },
   {
+    "id": "cricket::al-hilal-al-nassr::2027-01-01T16:30:00.000Z",
+    "league": "🏆Saudi Pro League",
+    "home_team": "Al Nassr",
+    "home_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/101918.png",
+    "away_team": "Al Hilal",
+    "away_flag": "https://images.fotmob.com/image_resources/logo/teamlogo/2529.png",
+    "start_time": "2027-01-01T22:15:00+05:45",
+    "end_time": "2027-01-02T02:15:00+05:45"
+  },
+  {
     "id": "football::al-hilal-al-nassr::2027-01-01T16:30:00.000Z",
     "league": "Saudi Pro League",
     "home_team": "Al-Nassr",
