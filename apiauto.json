@@ -1,5 +1,85 @@
 [
   {
+    "id": "football::everton-leeds-united::2027-01-01T20:00:00.000Z",
+    "league": "Premier League",
+    "home_team": "Everton",
+    "home_flag": "https://img.sofascore.com/api/v1/team/48/image",
+    "away_team": "Leeds United",
+    "away_flag": "https://img.sofascore.com/api/v1/team/34/image",
+    "start_time": "2027-01-02T02:00:00+05:45",
+    "end_time": "2027-01-02T04:00:00+05:45"
+  },
+  {
+    "id": "unknown::aew-dynamic-aew-dynamic::2027-01-01T21:00:00.000Z",
+    "league": "AEW DYNAMIC",
+    "home_team": "AEW DYNAMIC",
+    "home_flag": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+    "away_team": "AEW DYNAMIC",
+    "away_flag": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+    "start_time": "2027-01-02T02:45:00+05:45",
+    "end_time": "2027-01-02T05:45:00+05:45"
+  },
+  {
+    "id": "unknown::wwe-friday-night-smackdown-wwe-friday-night-smackdown::2027-01-02T00:00:00.000Z",
+    "league": "WWE Friday Night SmackDown",
+    "home_team": "WWE Friday Night SmackDown",
+    "home_flag": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
+    "away_team": "WWE Friday Night SmackDown",
+    "away_flag": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
+    "start_time": "2027-01-02T06:00:00+05:45",
+    "end_time": "2027-01-02T09:00:00+05:45"
+  },
+  {
+    "id": "tennis::tennis-evento-tennis-evento::2027-01-02T00:00:00.000Z",
+    "league": "TENNIS | EVENTO",
+    "home_team": "TENNIS | EVENTO",
+    "home_flag": "https://i.ibb.co/jPv7P49q/Sktenn.png",
+    "away_team": "TENNIS | EVENTO",
+    "away_flag": "https://i.ibb.co/jPv7P49q/Sktenn.png",
+    "start_time": "2027-01-02T06:05:00+05:45",
+    "end_time": "2027-01-02T09:05:00+05:45"
+  },
+  {
+    "id": "american-football::texas-longhorns-wake-forest-demon-deacons::2027-01-02T01:00:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "Wake Forest Demon Deacons",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4327/image",
+    "away_team": "Texas Longhorns",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4332/image",
+    "start_time": "2027-01-02T07:00:00+05:45",
+    "end_time": "2027-01-02T10:20:00+05:45"
+  },
+  {
+    "id": "basketball::milwaukee-bucks-philadelphia-76ers::2027-01-02T01:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Milwaukee Bucks",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3410/image",
+    "away_team": "Philadelphia 76ers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3420/image",
+    "start_time": "2027-01-02T07:00:00+05:45",
+    "end_time": "2027-01-02T09:30:00+05:45"
+  },
+  {
+    "id": "basketball::dallas-mavericks-houston-rockets::2027-01-02T01:30:00.000Z",
+    "league": "NBA",
+    "home_team": "Houston Rockets",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3412/image",
+    "away_team": "Dallas Mavericks",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3411/image",
+    "start_time": "2027-01-02T07:30:00+05:45",
+    "end_time": "2027-01-02T10:00:00+05:45"
+  },
+  {
+    "id": "basketball::boston-celtics-utah-jazz::2027-01-02T02:30:00.000Z",
+    "league": "NBA",
+    "home_team": "Utah Jazz",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3434/image",
+    "away_team": "Boston Celtics",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3422/image",
+    "start_time": "2027-01-02T08:30:00+05:45",
+    "end_time": "2027-01-02T11:00:00+05:45"
+  },
+  {
     "id": "football::newcastle-jets-wellington-phoenix::2027-01-02T04:00:00.000Z",
     "league": "A-League Men",
     "home_team": "Wellington Phoenix",
@@ -7,7 +87,67 @@
     "away_team": "Newcastle Jets",
     "away_flag": "https://assets.footylogos.com/logos/newcastle-jets/newcastle-jets-logo-footylogos.svg",
     "start_time": "2027-01-02T09:45:00+05:45",
-    "end_time": "2027-01-02T11:45:00+05:45"
+    "end_time": "2027-01-02T12:00:00+05:45"
+  },
+  {
+    "id": "football::brisbane-roar-sydney-fc::2027-01-02T06:00:00.000Z",
+    "league": "A-League Women",
+    "home_team": "Sydney FC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/174106/image",
+    "away_team": "Brisbane Roar",
+    "away_flag": "https://img.sofascore.com/api/v1/team/174078/image",
+    "start_time": "2027-01-02T11:50:00+05:45",
+    "end_time": "2027-01-02T13:50:00+05:45"
+  },
+  {
+    "id": "football::canberra-united-melbourne-victory::2027-01-02T06:00:00.000Z",
+    "league": "A-League Women",
+    "home_team": "Canberra United",
+    "home_flag": "https://img.sofascore.com/api/v1/team/174098/image",
+    "away_team": "Melbourne Victory",
+    "away_flag": "https://img.sofascore.com/api/v1/team/174100/image",
+    "start_time": "2027-01-02T12:00:00+05:45",
+    "end_time": "2027-01-02T14:00:00+05:45"
+  },
+  {
+    "id": "basketball::cairns-taipans-illawarra-hawks::2027-01-02T06:30:00.000Z",
+    "league": "NBL",
+    "home_team": "Illawarra Hawks",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3613/image",
+    "away_team": "Cairns Taipans",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3604/image",
+    "start_time": "2027-01-02T12:30:00+05:45",
+    "end_time": "2027-01-02T15:00:00+05:45"
+  },
+  {
+    "id": "cricket::d3-t20-d3-t20::2027-01-02T06:30:00.000Z",
+    "league": "D3 T20 Trophy",
+    "home_team": "D3 T20",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+    "away_team": "D3 T20",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+    "start_time": "2027-01-02T12:30:00+05:45",
+    "end_time": "2027-01-02T16:30:00+05:45"
+  },
+  {
+    "id": "football::adelaide-united-western-sydney-wanderers::2027-01-02T07:00:00.000Z",
+    "league": "A-League Women",
+    "home_team": "Western Sydney Wanderers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/174108/image",
+    "away_team": "Adelaide United",
+    "away_flag": "https://img.sofascore.com/api/v1/team/174076/image",
+    "start_time": "2027-01-02T13:00:00+05:45",
+    "end_time": "2027-01-02T15:00:00+05:45"
+  },
+  {
+    "id": "cricket::bbl-bbl::2027-01-02T08:00:00.000Z",
+    "league": "Big Bash League",
+    "home_team": "BBL",
+    "home_flag": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+    "away_team": "BBL",
+    "away_flag": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+    "start_time": "2027-01-02T14:00:00+05:45",
+    "end_time": "2027-01-02T18:00:00+05:45"
   },
   {
     "id": "cricket::perth-scorchers-sydney-thunder::2027-01-02T08:00:00.000Z",
@@ -30,6 +170,36 @@
     "end_time": "2027-01-02T16:25:00+05:45"
   },
   {
+    "id": "basketball::adelaide-36ers-south-east-melbourne-phoenix::2027-01-02T08:30:00.000Z",
+    "league": "NBL",
+    "home_team": "Adelaide 36ers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3612/image",
+    "away_team": "South East Melbourne Phoenix",
+    "away_flag": "https://img.sofascore.com/api/v1/team/325629/image",
+    "start_time": "2027-01-02T14:30:00+05:45",
+    "end_time": "2027-01-02T17:00:00+05:45"
+  },
+  {
+    "id": "unknown::cross-country-cross-country::2027-01-02T09:30:00.000Z",
+    "league": "Cross Country",
+    "home_team": "Cross Country",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqKCIozN5_y-Ln8mOOXrOk9srIsJrZPZlpF43uJrKX3w&s=10",
+    "away_team": "Cross Country",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqKCIozN5_y-Ln8mOOXrOk9srIsJrZPZlpF43uJrKX3w&s=10",
+    "start_time": "2027-01-02T15:15:00+05:45",
+    "end_time": "2027-01-02T18:15:00+05:45"
+  },
+  {
+    "id": "unknown::biathlon-biathlon::2027-01-02T10:30:00.000Z",
+    "league": "BIATHLON",
+    "home_team": "BIATHLON",
+    "home_flag": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
+    "away_team": "BIATHLON",
+    "away_flag": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
+    "start_time": "2027-01-02T16:30:00+05:45",
+    "end_time": "2027-01-02T19:30:00+05:45"
+  },
+  {
     "id": "football::cagliari-genoa::2027-01-02T11:30:00.000Z",
     "league": "Serie A",
     "home_team": "Cagliari",
@@ -37,7 +207,7 @@
     "away_team": "Genoa",
     "away_flag": "https://assets.footylogos.com/logos/genoa/genoa-logo-footylogos.svg",
     "start_time": "2027-01-02T17:15:00+05:45",
-    "end_time": "2027-01-02T19:15:00+05:45"
+    "end_time": "2027-01-02T19:30:00+05:45"
   },
   {
     "id": "football::brighton-hove-albion-manchester-united::2027-01-02T12:30:00.000Z",
@@ -47,7 +217,7 @@
     "away_team": "Manchester United",
     "away_flag": "https://assets.footylogos.com/logos/manchester-united/manchester-united-logo-footylogos.svg",
     "start_time": "2027-01-02T18:15:00+05:45",
-    "end_time": "2027-01-02T20:15:00+05:45"
+    "end_time": "2027-01-02T20:30:00+05:45"
   },
   {
     "id": "football::dundee-dundee-united::2027-01-02T12:30:00.000Z",
@@ -57,7 +227,17 @@
     "away_team": "Dundee United",
     "away_flag": "https://assets.footylogos.com/logos/dundee-united/dundee-united-logo-footylogos.svg",
     "start_time": "2027-01-02T18:15:00+05:45",
-    "end_time": "2027-01-02T20:15:00+05:45"
+    "end_time": "2027-01-02T20:30:00+05:45"
+  },
+  {
+    "id": "unknown::cycling-evento-cycling-evento::2027-01-02T12:30:00.000Z",
+    "league": "CYCLING EVENTO",
+    "home_team": "CYCLING EVENTO",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1vaixfJa-lFwIUiknNdDwDqoj4d1IVTk2dMldB5TkAg&s=10",
+    "away_team": "CYCLING EVENTO",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1vaixfJa-lFwIUiknNdDwDqoj4d1IVTk2dMldB5TkAg&s=10",
+    "start_time": "2027-01-02T18:35:00+05:45",
+    "end_time": "2027-01-02T21:35:00+05:45"
   },
   {
     "id": "football::atletico-madrid-rayo-vallecano::2027-01-02T13:00:00.000Z",
@@ -67,7 +247,37 @@
     "away_team": "Atlético Madrid",
     "away_flag": "https://assets.footylogos.com/logos/atletico-madrid/atletico-madrid-logo-footylogos.svg",
     "start_time": "2027-01-02T18:45:00+05:45",
-    "end_time": "2027-01-02T20:45:00+05:45"
+    "end_time": "2027-01-02T21:00:00+05:45"
+  },
+  {
+    "id": "football::eibar-real-sociedad-b::2027-01-02T13:00:00.000Z",
+    "league": "LaLiga 2",
+    "home_team": "Eibar",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2839/image",
+    "away_team": "Real Sociedad B",
+    "away_flag": "https://img.sofascore.com/api/v1/team/24360/image",
+    "start_time": "2027-01-02T19:00:00+05:45",
+    "end_time": "2027-01-02T21:00:00+05:45"
+  },
+  {
+    "id": "football::namungo-fc-singida-black-stars-sc::2027-01-02T13:00:00.000Z",
+    "league": "Tanzanian Premier League",
+    "home_team": "Namungo FC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/327299/image",
+    "away_team": "Singida Black Stars SC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/353799/image",
+    "start_time": "2027-01-02T19:00:00+05:45",
+    "end_time": "2027-01-02T21:00:00+05:45"
+  },
+  {
+    "id": "football::al-faisaly-al-riyadh::2027-01-02T13:30:00.000Z",
+    "league": "Saudi Pro League",
+    "home_team": "Al Faisaly",
+    "home_flag": "https://img.sofascore.com/api/v1/team/56035/image",
+    "away_team": "Al-Riyadh",
+    "away_flag": "https://img.sofascore.com/api/v1/team/168088/image",
+    "start_time": "2027-01-02T19:30:00+05:45",
+    "end_time": "2027-01-02T21:30:00+05:45"
   },
   {
     "id": "football::fiorentina-lazio::2027-01-02T14:00:00.000Z",
@@ -77,7 +287,7 @@
     "away_team": "Lazio",
     "away_flag": "https://assets.footylogos.com/logos/lazio/lazio-logo-footylogos.svg",
     "start_time": "2027-01-02T19:45:00+05:45",
-    "end_time": "2027-01-02T21:45:00+05:45"
+    "end_time": "2027-01-02T22:00:00+05:45"
   },
   {
     "id": "football::torino-venezia::2027-01-02T14:00:00.000Z",
@@ -87,7 +297,17 @@
     "away_team": "Venezia",
     "away_flag": "https://assets.footylogos.com/logos/venezia/venezia-logo-footylogos.svg",
     "start_time": "2027-01-02T19:45:00+05:45",
-    "end_time": "2027-01-02T21:45:00+05:45"
+    "end_time": "2027-01-02T22:00:00+05:45"
+  },
+  {
+    "id": "unknown::ski-jumping-ski-jumping::2027-01-02T14:30:00.000Z",
+    "league": "SKI JUMPING",
+    "home_team": "SKI JUMPING",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS1lC5_d2OjkGD4By0OkD-jyCoGJ-_pekhreNq-Fk6EQ&s=10",
+    "away_team": "SKI JUMPING",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS1lC5_d2OjkGD4By0OkD-jyCoGJ-_pekhreNq-Fk6EQ&s=10",
+    "start_time": "2027-01-02T20:30:00+05:45",
+    "end_time": "2027-01-02T23:30:00+05:45"
   },
   {
     "id": "football::arsenal-ipswich-town::2027-01-02T15:00:00.000Z",
@@ -97,7 +317,7 @@
     "away_team": "Ipswich Town",
     "away_flag": "https://assets.footylogos.com/logos/ipswich-town/ipswich-town-logo-footylogos.svg",
     "start_time": "2027-01-02T20:45:00+05:45",
-    "end_time": "2027-01-02T22:45:00+05:45"
+    "end_time": "2027-01-02T23:00:00+05:45"
   },
   {
     "id": "football::brentford-crystal-palace::2027-01-02T15:00:00.000Z",
@@ -107,7 +327,7 @@
     "away_team": "Crystal Palace",
     "away_flag": "https://assets.footylogos.com/logos/crystal-palace/crystal-palace-logo-footylogos.svg",
     "start_time": "2027-01-02T20:45:00+05:45",
-    "end_time": "2027-01-02T22:45:00+05:45"
+    "end_time": "2027-01-02T23:00:00+05:45"
   },
   {
     "id": "football::coventry-city-liverpool::2027-01-02T15:00:00.000Z",
@@ -117,7 +337,7 @@
     "away_team": "Coventry City",
     "away_flag": "https://assets.footylogos.com/logos/coventry-city/coventry-city-logo-footylogos.svg",
     "start_time": "2027-01-02T20:45:00+05:45",
-    "end_time": "2027-01-02T22:45:00+05:45"
+    "end_time": "2027-01-02T23:00:00+05:45"
   },
   {
     "id": "football::fulham-nottingham-forest::2027-01-02T15:00:00.000Z",
@@ -127,7 +347,7 @@
     "away_team": "Fulham",
     "away_flag": "https://assets.footylogos.com/logos/fulham/fulham-logo-footylogos.svg",
     "start_time": "2027-01-02T20:45:00+05:45",
-    "end_time": "2027-01-02T22:45:00+05:45"
+    "end_time": "2027-01-02T23:00:00+05:45"
   },
   {
     "id": "football::hull-city-sunderland::2027-01-02T15:00:00.000Z",
@@ -137,7 +357,87 @@
     "away_team": "Hull City",
     "away_flag": "https://assets.footylogos.com/logos/hull-city/hull-city-logo-footylogos.svg",
     "start_time": "2027-01-02T20:45:00+05:45",
-    "end_time": "2027-01-02T22:45:00+05:45"
+    "end_time": "2027-01-02T23:00:00+05:45"
+  },
+  {
+    "id": "football::al-shabab-diriyah::2027-01-02T15:00:00.000Z",
+    "league": "Saudi Pro League",
+    "home_team": "Diriyah",
+    "home_flag": "https://img.sofascore.com/api/v1/team/853574/image",
+    "away_team": "Al-Shabab",
+    "away_flag": "https://img.sofascore.com/api/v1/team/34313/image",
+    "start_time": "2027-01-02T20:55:00+05:45",
+    "end_time": "2027-01-02T22:55:00+05:45"
+  },
+  {
+    "id": "football::epl-goal-rush-epl-goal-rush::2027-01-02T15:00:00.000Z",
+    "league": "Premier League",
+    "home_team": "EPL Goal Rush",
+    "home_flag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBQuK9f83R-ZR8UuTd9cAuDw0iRlnsA6BktkcSzGtkUarFGjxrwrz87NJ6TgcU5c6uDEYC1rGahGofzkMFFfABHpeLggTOmsG3xQDknM3OjWLgdPBfdDFm0dIEXNUp5tYg_wfLREEuE92_3wUz7Kd-kuJtX8aohww70b_xJA0eGKVVPdPUkdXPTUC-xUA/s1600/1000027519.png",
+    "away_team": "EPL Goal Rush",
+    "away_flag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBQuK9f83R-ZR8UuTd9cAuDw0iRlnsA6BktkcSzGtkUarFGjxrwrz87NJ6TgcU5c6uDEYC1rGahGofzkMFFfABHpeLggTOmsG3xQDknM3OjWLgdPBfdDFm0dIEXNUp5tYg_wfLREEuE92_3wUz7Kd-kuJtX8aohww70b_xJA0eGKVVPdPUkdXPTUC-xUA/s1600/1000027519.png",
+    "start_time": "2027-01-02T20:56:00+05:45",
+    "end_time": "2027-01-02T22:56:00+05:45"
+  },
+  {
+    "id": "football::bristol-rovers-northampton-town::2027-01-02T15:00:00.000Z",
+    "league": "League Two",
+    "home_team": "Northampton Town",
+    "home_flag": "https://img.sofascore.com/api/v1/team/57/image",
+    "away_team": "Bristol Rovers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/76/image",
+    "start_time": "2027-01-02T21:00:00+05:45",
+    "end_time": "2027-01-02T23:00:00+05:45"
+  },
+  {
+    "id": "football::burton-albion-stockport-county::2027-01-02T15:00:00.000Z",
+    "league": "League One",
+    "home_team": "Stockport County",
+    "home_flag": "https://img.sofascore.com/api/v1/team/10/image",
+    "away_team": "Burton Albion",
+    "away_flag": "https://img.sofascore.com/api/v1/team/134/image",
+    "start_time": "2027-01-02T21:00:00+05:45",
+    "end_time": "2027-01-02T23:00:00+05:45"
+  },
+  {
+    "id": "football::cambridge-united-mansfield-town::2027-01-02T15:00:00.000Z",
+    "league": "League One",
+    "home_team": "Cambridge United",
+    "home_flag": "https://img.sofascore.com/api/v1/team/63/image",
+    "away_team": "Mansfield Town",
+    "away_flag": "https://img.sofascore.com/api/v1/team/70/image",
+    "start_time": "2027-01-02T21:00:00+05:45",
+    "end_time": "2027-01-02T23:00:00+05:45"
+  },
+  {
+    "id": "football::exeter-city-gillingham::2027-01-02T15:00:00.000Z",
+    "league": "League Two",
+    "home_team": "Gillingham",
+    "home_flag": "https://img.sofascore.com/api/v1/team/20/image",
+    "away_team": "Exeter City",
+    "away_flag": "https://img.sofascore.com/api/v1/team/86/image",
+    "start_time": "2027-01-02T21:00:00+05:45",
+    "end_time": "2027-01-02T23:00:00+05:45"
+  },
+  {
+    "id": "football::falkirk-fc-hibernian::2027-01-02T15:00:00.000Z",
+    "league": "Scottish Premiership",
+    "home_team": "Falkirk FC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2363/image",
+    "away_team": "Hibernian",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2354/image",
+    "start_time": "2027-01-02T21:00:00+05:45",
+    "end_time": "2027-01-02T23:00:00+05:45"
+  },
+  {
+    "id": "football::heart-of-midlothian-kilmarnock::2027-01-02T15:00:00.000Z",
+    "league": "Scottish Premiership",
+    "home_team": "Heart of Midlothian",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2353/image",
+    "away_team": "Kilmarnock",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2347/image",
+    "start_time": "2027-01-02T21:00:00+05:45",
+    "end_time": "2027-01-02T23:00:00+05:45"
   },
   {
     "id": "football::levante-valencia::2027-01-02T15:00:00.000Z",
@@ -147,7 +447,77 @@
     "away_team": "Valencia",
     "away_flag": "https://assets.footylogos.com/logos/valencia/valencia-logo-footylogos.svg",
     "start_time": "2027-01-02T21:00:00+05:45",
+    "end_time": "2027-01-02T23:15:00+05:45"
+  },
+  {
+    "id": "football::luton-town-plymouth-argyle::2027-01-02T15:00:00.000Z",
+    "league": "League One",
+    "home_team": "Plymouth Argyle",
+    "home_flag": "https://img.sofascore.com/api/v1/team/71/image",
+    "away_team": "Luton Town",
+    "away_flag": "https://img.sofascore.com/api/v1/team/72/image",
+    "start_time": "2027-01-02T21:00:00+05:45",
     "end_time": "2027-01-02T23:00:00+05:45"
+  },
+  {
+    "id": "football::motherwell-st-johnstone::2027-01-02T15:00:00.000Z",
+    "league": "Scottish Premiership",
+    "home_team": "Motherwell",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2346/image",
+    "away_team": "St. Johnstone",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2348/image",
+    "start_time": "2027-01-02T21:00:00+05:45",
+    "end_time": "2027-01-02T23:00:00+05:45"
+  },
+  {
+    "id": "rugby::dragons-scarlets::2027-01-02T15:00:00.000Z",
+    "league": "United Rugby Championship",
+    "home_team": "Scarlets",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4205/image",
+    "away_team": "Dragons",
+    "away_flag": "https://img.sofascore.com/api/v1/team/8084/image",
+    "start_time": "2027-01-02T21:00:00+05:45",
+    "end_time": "2027-01-02T23:00:00+05:45"
+  },
+  {
+    "id": "rugby::fidelity-adt-lions-sharks::2027-01-02T15:00:00.000Z",
+    "league": "United Rugby Championship",
+    "home_team": "Sharks",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4187/image",
+    "away_team": "Fidelity ADT Lions",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4184/image",
+    "start_time": "2027-01-02T21:00:00+05:45",
+    "end_time": "2027-01-02T23:00:00+05:45"
+  },
+  {
+    "id": "rugby::glasgow-warriors-zebre-rugby::2027-01-02T15:00:00.000Z",
+    "league": "United Rugby Championship",
+    "home_team": "Zebre Rugby",
+    "home_flag": "https://img.sofascore.com/api/v1/team/75331/image",
+    "away_team": "Glasgow Warriors",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4214/image",
+    "start_time": "2027-01-02T21:00:00+05:45",
+    "end_time": "2027-01-02T23:00:00+05:45"
+  },
+  {
+    "id": "rugby::bath-rugby-saracens::2027-01-02T15:00:00.000Z",
+    "league": "Prem Rugby",
+    "home_team": "Saracens",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4197/image",
+    "away_team": "Bath Rugby",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4196/image",
+    "start_time": "2027-01-02T21:05:00+05:45",
+    "end_time": "2027-01-02T23:05:00+05:45"
+  },
+  {
+    "id": "football::ce-sabadell-girona-fc::2027-01-02T15:30:00.000Z",
+    "league": "LaLiga 2",
+    "home_team": "Girona FC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/24264/image",
+    "away_team": "CE Sabadell",
+    "away_flag": "https://img.sofascore.com/api/v1/team/24335/image",
+    "start_time": "2027-01-02T21:15:00+05:45",
+    "end_time": "2027-01-02T23:15:00+05:45"
   },
   {
     "id": "football::brest-olympique-marseille::2027-01-02T16:00:00.000Z",
@@ -160,6 +530,46 @@
     "end_time": "2027-01-02T23:45:00+05:45"
   },
   {
+    "id": "football::dodoma-jiji-fc-tra-united-sc::2027-01-02T16:00:00.000Z",
+    "league": "Tanzanian Premier League",
+    "home_team": "Dodoma Jiji FC",
+    "home_flag": "https://img.sofascore.com/api/v1/team/360785/image",
+    "away_team": "TRA United SC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/380759/image",
+    "start_time": "2027-01-02T22:00:00+05:45",
+    "end_time": "2027-01-03T00:00:00+05:45"
+  },
+  {
+    "id": "football::olympique-de-marseille-stade-brestois::2027-01-02T16:00:00.000Z",
+    "league": "Ligue 1",
+    "home_team": "Stade Brestois",
+    "home_flag": "https://img.sofascore.com/api/v1/team/1715/image",
+    "away_team": "Olympique de Marseille",
+    "away_flag": "https://img.sofascore.com/api/v1/team/1641/image",
+    "start_time": "2027-01-02T22:00:00+05:45",
+    "end_time": "2027-01-03T00:00:00+05:45"
+  },
+  {
+    "id": "hockey::germany-u20-norway-u20::2027-01-02T16:00:00.000Z",
+    "league": "World Junior Ice Hockey Championships",
+    "home_team": "Norway U20",
+    "home_flag": "https://img.sofascore.com/api/v1/team/43406/image",
+    "away_team": "Germany U20",
+    "away_flag": "https://img.sofascore.com/api/v1/team/43405/image",
+    "start_time": "2027-01-02T22:00:00+05:45",
+    "end_time": "2027-01-03T00:30:00+05:45"
+  },
+  {
+    "id": "unknown::college-gameday-college-gameday::2027-01-02T16:00:00.000Z",
+    "league": "College GameDay",
+    "home_team": "College GameDay",
+    "home_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZAZLm4MEGcVg2M3e1d9NInswFDpDuffYBVGKPQbhlIw&s=10",
+    "away_team": "College GameDay",
+    "away_flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZAZLm4MEGcVg2M3e1d9NInswFDpDuffYBVGKPQbhlIw&s=10",
+    "start_time": "2027-01-02T22:00:00+05:45",
+    "end_time": "2027-01-03T01:00:00+05:45"
+  },
+  {
     "id": "football::monopoli-team-altamura::2027-01-02T16:30:00.000Z",
     "league": "Serie C",
     "home_team": "Monopoli",
@@ -170,6 +580,16 @@
     "end_time": "2027-01-03T00:15:00+05:45"
   },
   {
+    "id": "football::al-khaleej-al-qadsiah::2027-01-02T16:30:00.000Z",
+    "league": "Saudi Pro League",
+    "home_team": "Al-Qadsiah",
+    "home_flag": "https://img.sofascore.com/api/v1/team/56027/image",
+    "away_team": "Al-Khaleej",
+    "away_flag": "https://img.sofascore.com/api/v1/team/167228/image",
+    "start_time": "2027-01-02T22:30:00+05:45",
+    "end_time": "2027-01-03T00:30:00+05:45"
+  },
+  {
     "id": "football::as-roma-frosinone::2027-01-02T17:00:00.000Z",
     "league": "Serie A",
     "home_team": "AS Roma",
@@ -177,7 +597,7 @@
     "away_team": "Frosinone",
     "away_flag": "https://assets.footylogos.com/logos/frosinone/frosinone-logo-footylogos.svg",
     "start_time": "2027-01-02T22:45:00+05:45",
-    "end_time": "2027-01-03T00:45:00+05:45"
+    "end_time": "2027-01-03T01:00:00+05:45"
   },
   {
     "id": "football::eyupspor-galatasaray::2027-01-02T17:00:00.000Z",
@@ -190,6 +610,26 @@
     "end_time": "2027-01-03T00:45:00+05:45"
   },
   {
+    "id": "american-football::oklahoma-sooners-wisconsin-badgers::2027-01-02T17:00:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "Wisconsin Badgers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4301/image",
+    "away_team": "Oklahoma Sooners",
+    "away_flag": "https://img.sofascore.com/api/v1/team/47360/image",
+    "start_time": "2027-01-02T23:00:00+05:45",
+    "end_time": "2027-01-03T02:20:00+05:45"
+  },
+  {
+    "id": "unknown::horse-racing-horse-racing::2027-01-02T17:00:00.000Z",
+    "league": "Horse Racing",
+    "home_team": "Horse Racing",
+    "home_flag": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
+    "away_team": "Horse Racing",
+    "away_flag": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
+    "start_time": "2027-01-02T23:00:00+05:45",
+    "end_time": "2027-01-03T02:00:00+05:45"
+  },
+  {
     "id": "football::afc-bournemouth-aston-villa::2027-01-02T17:30:00.000Z",
     "league": "Premier League",
     "home_team": "AFC Bournemouth",
@@ -197,17 +637,107 @@
     "away_team": "Aston Villa",
     "away_flag": "https://assets.footylogos.com/logos/aston-villa/aston-villa-logo-footylogos.svg",
     "start_time": "2027-01-02T23:15:00+05:45",
+    "end_time": "2027-01-03T01:30:00+05:45"
+  },
+  {
+    "id": "rugby::connacht-rugby-munster::2027-01-02T17:30:00.000Z",
+    "league": "United Rugby Championship",
+    "home_team": "Connacht Rugby",
+    "home_flag": "https://img.sofascore.com/api/v1/team/8083/image",
+    "away_team": "Munster",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4203/image",
+    "start_time": "2027-01-02T23:15:00+05:45",
     "end_time": "2027-01-03T01:15:00+05:45"
   },
   {
-    "id": "football::osasuna-real-sociedad::2027-01-02T19:00:00.000Z",
+    "id": "football::burgos-club-de-futbol-real-valladolid::2027-01-02T17:30:00.000Z",
+    "league": "LaLiga 2",
+    "home_team": "Real Valladolid",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2831/image",
+    "away_team": "Burgos Club de Fútbol",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2854/image",
+    "start_time": "2027-01-02T23:30:00+05:45",
+    "end_time": "2027-01-03T01:30:00+05:45"
+  },
+  {
+    "id": "football::osasuna-real-sociedad::2027-01-02T17:30:00.000Z",
     "league": "LaLiga",
     "home_team": "Real Sociedad",
     "home_flag": "https://assets.footylogos.com/logos/real-sociedad/real-sociedad-logo-footylogos.svg",
     "away_team": "Osasuna",
     "away_flag": "https://assets.footylogos.com/logos/osasuna/osasuna-logo-footylogos.svg",
-    "start_time": "2027-01-03T00:45:00+05:45",
+    "start_time": "2027-01-02T23:30:00+05:45",
     "end_time": "2027-01-03T02:45:00+05:45"
+  },
+  {
+    "id": "rugby::benetton-treviso-edinburgh-rugby::2027-01-02T17:30:00.000Z",
+    "league": "United Rugby Championship",
+    "home_team": "Edinburgh Rugby",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4206/image",
+    "away_team": "Benetton Treviso",
+    "away_flag": "https://img.sofascore.com/api/v1/team/21798/image",
+    "start_time": "2027-01-02T23:30:00+05:45",
+    "end_time": "2027-01-03T01:30:00+05:45"
+  },
+  {
+    "id": "rugby::cardiff-rugby-ospreys::2027-01-02T17:30:00.000Z",
+    "league": "United Rugby Championship",
+    "home_team": "Cardiff Rugby",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4215/image",
+    "away_team": "Ospreys",
+    "away_flag": "https://img.sofascore.com/api/v1/team/8082/image",
+    "start_time": "2027-01-02T23:30:00+05:45",
+    "end_time": "2027-01-03T01:30:00+05:45"
+  },
+  {
+    "id": "rugby::exeter-chiefs-leicester-tigers::2027-01-02T17:30:00.000Z",
+    "league": "Prem Rugby",
+    "home_team": "Leicester Tigers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4193/image",
+    "away_team": "Exeter Chiefs",
+    "away_flag": "https://img.sofascore.com/api/v1/team/43335/image",
+    "start_time": "2027-01-02T23:30:00+05:45",
+    "end_time": "2027-01-03T01:30:00+05:45"
+  },
+  {
+    "id": "rugby::harlequin-fc-newcastle-red-bulls::2027-01-02T17:30:00.000Z",
+    "league": "Prem Rugby",
+    "home_team": "Newcastle Red Bulls",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4192/image",
+    "away_team": "Harlequin FC",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4201/image",
+    "start_time": "2027-01-02T23:30:00+05:45",
+    "end_time": "2027-01-03T01:30:00+05:45"
+  },
+  {
+    "id": "basketball::charlotte-hornets-cleveland-cavaliers::2027-01-02T18:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Charlotte Hornets",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3430/image",
+    "away_team": "Cleveland Cavaliers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3432/image",
+    "start_time": "2027-01-03T00:00:00+05:45",
+    "end_time": "2027-01-03T02:30:00+05:45"
+  },
+  {
+    "id": "hockey::finland-u20-switzerland-u20::2027-01-02T18:00:00.000Z",
+    "league": "World Junior Ice Hockey Championships",
+    "home_team": "Finland U20",
+    "home_flag": "https://img.sofascore.com/api/v1/team/6391/image",
+    "away_team": "Switzerland U20",
+    "away_flag": "https://img.sofascore.com/api/v1/team/7689/image",
+    "start_time": "2027-01-03T00:00:00+05:45",
+    "end_time": "2027-01-03T02:30:00+05:45"
+  },
+  {
+    "id": "hockey::florida-panthers-montreal-canadiens::2027-01-02T18:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Florida Panthers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3687/image",
+    "away_team": "Montréal Canadiens",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3690/image",
+    "start_time": "2027-01-03T00:00:00+05:45",
+    "end_time": "2027-01-03T02:30:00+05:45"
   },
   {
     "id": "football::psv-volendam::2027-01-02T19:00:00.000Z",
@@ -220,6 +750,26 @@
     "end_time": "2027-01-03T02:45:00+05:45"
   },
   {
+    "id": "basketball::depaul-blue-demons-providence-friars::2027-01-02T19:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "DePaul Blue Demons",
+    "home_flag": "https://img.sofascore.com/api/v1/team/86686/image",
+    "away_team": "Providence Friars",
+    "away_flag": "https://img.sofascore.com/api/v1/team/87350/image",
+    "start_time": "2027-01-03T01:00:00+05:45",
+    "end_time": "2027-01-03T03:30:00+05:45"
+  },
+  {
+    "id": "unknown::darts-pdc-darts-pdc::2027-01-02T19:00:00.000Z",
+    "league": "DARTS PDC",
+    "home_team": "DARTS PDC",
+    "home_flag": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
+    "away_team": "DARTS PDC",
+    "away_flag": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
+    "start_time": "2027-01-03T01:00:00+05:45",
+    "end_time": "2027-01-03T04:00:00+05:45"
+  },
+  {
     "id": "football::milan-monza::2027-01-02T19:30:00.000Z",
     "league": "Serie A",
     "home_team": "Monza",
@@ -230,6 +780,16 @@
     "end_time": "2027-01-03T03:30:00+05:45"
   },
   {
+    "id": "football::ac-milan-monza::2027-01-02T20:00:00.000Z",
+    "league": "Serie A",
+    "home_team": "Monza",
+    "home_flag": "https://img.sofascore.com/api/v1/team/2729/image",
+    "away_team": "AC Milan",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2692/image",
+    "start_time": "2027-01-03T01:45:00+05:45",
+    "end_time": "2027-01-03T03:45:00+05:45"
+  },
+  {
     "id": "football::barcelona-espanyol::2027-01-02T20:00:00.000Z",
     "league": "LaLiga",
     "home_team": "Espanyol",
@@ -237,7 +797,7 @@
     "away_team": "Barcelona",
     "away_flag": "https://assets.footylogos.com/logos/barcelona/barcelona-logo-footylogos.svg",
     "start_time": "2027-01-03T01:45:00+05:45",
-    "end_time": "2027-01-03T03:45:00+05:45"
+    "end_time": "2027-01-03T04:00:00+05:45"
   },
   {
     "id": "football::monaco-nice::2027-01-02T20:00:00.000Z",
@@ -260,6 +820,66 @@
     "end_time": "2027-01-03T03:45:00+05:45"
   },
   {
+    "id": "rugby::leinster-rugby-ulster-rugby::2027-01-02T20:00:00.000Z",
+    "league": "United Rugby Championship",
+    "home_team": "Leinster Rugby",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4210/image",
+    "away_team": "Ulster Rugby",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4211/image",
+    "start_time": "2027-01-03T01:45:00+05:45",
+    "end_time": "2027-01-03T03:45:00+05:45"
+  },
+  {
+    "id": "football::aj-auxerre-lorient::2027-01-02T20:00:00.000Z",
+    "league": "Ligue 1",
+    "home_team": "Lorient",
+    "home_flag": "https://img.sofascore.com/api/v1/team/1656/image",
+    "away_team": "AJ Auxerre",
+    "away_flag": "https://img.sofascore.com/api/v1/team/1646/image",
+    "start_time": "2027-01-03T02:00:00+05:45",
+    "end_time": "2027-01-03T04:00:00+05:45"
+  },
+  {
+    "id": "football::almeria-granada::2027-01-02T20:00:00.000Z",
+    "league": "LaLiga 2",
+    "home_team": "Granada",
+    "home_flag": "https://img.sofascore.com/api/v1/team/33779/image",
+    "away_team": "Almería",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2858/image",
+    "start_time": "2027-01-03T02:00:00+05:45",
+    "end_time": "2027-01-03T04:00:00+05:45"
+  },
+  {
+    "id": "football::angers-toulouse::2027-01-02T20:00:00.000Z",
+    "league": "Ligue 1",
+    "home_team": "Toulouse",
+    "home_flag": "https://img.sofascore.com/api/v1/team/1681/image",
+    "away_team": "Angers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/1684/image",
+    "start_time": "2027-01-03T02:00:00+05:45",
+    "end_time": "2027-01-03T04:00:00+05:45"
+  },
+  {
+    "id": "football::as-monaco-ogc-nice::2027-01-02T20:00:00.000Z",
+    "league": "Ligue 1",
+    "home_team": "AS Monaco",
+    "home_flag": "https://img.sofascore.com/api/v1/team/1653/image",
+    "away_team": "OGC Nice",
+    "away_flag": "https://img.sofascore.com/api/v1/team/1661/image",
+    "start_time": "2027-01-03T02:00:00+05:45",
+    "end_time": "2027-01-03T04:00:00+05:45"
+  },
+  {
+    "id": "football::stade-rennais-troyes::2027-01-02T20:00:00.000Z",
+    "league": "Ligue 1",
+    "home_team": "Troyes",
+    "home_flag": "https://img.sofascore.com/api/v1/team/1652/image",
+    "away_team": "Stade Rennais",
+    "away_flag": "https://img.sofascore.com/api/v1/team/1658/image",
+    "start_time": "2027-01-03T02:00:00+05:45",
+    "end_time": "2027-01-03T04:00:00+05:45"
+  },
+  {
     "id": "football::santa-clara-sporting-cp::2027-01-02T20:30:00.000Z",
     "league": "Primeira Liga",
     "home_team": "Sporting CP",
@@ -267,7 +887,377 @@
     "away_team": "Santa Clara",
     "away_flag": "https://assets.footylogos.com/logos/santa-clara/santa-clara-logo-footylogos.svg",
     "start_time": "2027-01-03T02:15:00+05:45",
-    "end_time": "2027-01-03T04:15:00+05:45"
+    "end_time": "2027-01-03T04:30:00+05:45"
+  },
+  {
+    "id": "hockey::czechia-u20-sweden-u20::2027-01-02T20:30:00.000Z",
+    "league": "World Junior Ice Hockey Championships",
+    "home_team": "Czechia U20",
+    "home_flag": "https://img.sofascore.com/api/v1/team/39514/image",
+    "away_team": "Sweden U20",
+    "away_flag": "https://img.sofascore.com/api/v1/team/39512/image",
+    "start_time": "2027-01-03T02:30:00+05:45",
+    "end_time": "2027-01-03T05:00:00+05:45"
+  },
+  {
+    "id": "hockey::detroit-red-wings-edmonton-oilers::2027-01-02T20:30:00.000Z",
+    "league": "NHL",
+    "home_team": "Detroit Red Wings",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3685/image",
+    "away_team": "Edmonton Oilers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3686/image",
+    "start_time": "2027-01-03T02:30:00+05:45",
+    "end_time": "2027-01-03T05:00:00+05:45"
+  },
+  {
+    "id": "american-football::louisiana-tech-bulldogs-memphis-tigers::2027-01-02T21:00:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "Louisiana Tech Bulldogs",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4304/image",
+    "away_team": "Memphis Tigers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4319/image",
+    "start_time": "2027-01-03T03:00:00+05:45",
+    "end_time": "2027-01-03T06:20:00+05:45"
+  },
+  {
+    "id": "american-football::jacksonville-jaguars-washington-commanders::2027-01-02T21:30:00.000Z",
+    "league": "NFL",
+    "home_team": "Jacksonville Jaguars",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4386/image",
+    "away_team": "Washington Commanders",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4432/image",
+    "start_time": "2027-01-03T03:30:00+05:45",
+    "end_time": "2027-01-03T06:50:00+05:45"
+  },
+  {
+    "id": "american-football::north-dakota-state-bison-ohio-bobcats::2027-01-02T21:30:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "North Dakota State Bison",
+    "home_flag": "https://img.sofascore.com/api/v1/team/347100/image",
+    "away_team": "Ohio Bobcats",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4350/image",
+    "start_time": "2027-01-03T03:30:00+05:45",
+    "end_time": "2027-01-03T06:50:00+05:45"
+  },
+  {
+    "id": "basketball::denver-nuggets-new-york-knicks::2027-01-02T22:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Denver Nuggets",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3417/image",
+    "away_team": "New York Knicks",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3421/image",
+    "start_time": "2027-01-03T04:00:00+05:45",
+    "end_time": "2027-01-03T06:30:00+05:45"
+  },
+  {
+    "id": "basketball::maryland-terrapins-ucla-bruins::2027-01-02T23:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "Maryland Terrapins",
+    "home_flag": "https://img.sofascore.com/api/v1/team/34611/image",
+    "away_team": "UCLA Bruins",
+    "away_flag": "https://img.sofascore.com/api/v1/team/34626/image",
+    "start_time": "2027-01-03T05:00:00+05:45",
+    "end_time": "2027-01-03T07:30:00+05:45"
+  },
+  {
+    "id": "hockey::latvia-u20-usa-u20::2027-01-02T23:00:00.000Z",
+    "league": "World Junior Ice Hockey Championships",
+    "home_team": "USA U20",
+    "home_flag": "https://img.sofascore.com/api/v1/team/39515/image",
+    "away_team": "Latvia U20",
+    "away_flag": "https://img.sofascore.com/api/v1/team/39516/image",
+    "start_time": "2027-01-03T05:00:00+05:45",
+    "end_time": "2027-01-03T07:30:00+05:45"
+  },
+  {
+    "id": "basketball::indiana-pacers-minnesota-timberwolves::2027-01-03T00:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Indiana Pacers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3419/image",
+    "away_team": "Minnesota Timberwolves",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3426/image",
+    "start_time": "2027-01-03T06:00:00+05:45",
+    "end_time": "2027-01-03T08:30:00+05:45"
+  },
+  {
+    "id": "basketball::miami-heat-new-orleans-pelicans::2027-01-03T00:00:00.000Z",
+    "league": "NBA",
+    "home_team": "New Orleans Pelicans",
+    "home_flag": "https://img.sofascore.com/api/v1/team/5539/image",
+    "away_team": "Miami Heat",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3435/image",
+    "start_time": "2027-01-03T06:00:00+05:45",
+    "end_time": "2027-01-03T08:30:00+05:45"
+  },
+  {
+    "id": "hockey::boston-bruins-columbus-blue-jackets::2027-01-03T00:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Columbus Blue Jackets",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3683/image",
+    "away_team": "Boston Bruins",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3677/image",
+    "start_time": "2027-01-03T06:00:00+05:45",
+    "end_time": "2027-01-03T08:30:00+05:45"
+  },
+  {
+    "id": "hockey::buffalo-sabres-tampa-bay-lightning::2027-01-03T00:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Tampa Bay Lightning",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3694/image",
+    "away_team": "Buffalo Sabres",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3678/image",
+    "start_time": "2027-01-03T06:00:00+05:45",
+    "end_time": "2027-01-03T08:30:00+05:45"
+  },
+  {
+    "id": "hockey::calgary-flames-winnipeg-jets::2027-01-03T00:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Winnipeg Jets",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3676/image",
+    "away_team": "Calgary Flames",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3679/image",
+    "start_time": "2027-01-03T06:00:00+05:45",
+    "end_time": "2027-01-03T08:30:00+05:45"
+  },
+  {
+    "id": "hockey::carolina-hurricanes-nashville-predators::2027-01-03T00:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Carolina Hurricanes",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3680/image",
+    "away_team": "Nashville Predators",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3705/image",
+    "start_time": "2027-01-03T06:00:00+05:45",
+    "end_time": "2027-01-03T08:30:00+05:45"
+  },
+  {
+    "id": "hockey::minnesota-wild-st-louis-blues::2027-01-03T00:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Minnesota Wild",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3689/image",
+    "away_team": "St. Louis Blues",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3695/image",
+    "start_time": "2027-01-03T06:00:00+05:45",
+    "end_time": "2027-01-03T08:30:00+05:45"
+  },
+  {
+    "id": "hockey::ottawa-senators-washington-capitals::2027-01-03T00:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Washington Capitals",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3691/image",
+    "away_team": "Ottawa Senators",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3700/image",
+    "start_time": "2027-01-03T06:00:00+05:45",
+    "end_time": "2027-01-03T08:30:00+05:45"
+  },
+  {
+    "id": "hockey::san-jose-sharks-toronto-maple-leafs::2027-01-03T00:00:00.000Z",
+    "league": "NHL",
+    "home_team": "San Jose Sharks",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3696/image",
+    "away_team": "Toronto Maple Leafs",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3693/image",
+    "start_time": "2027-01-03T06:00:00+05:45",
+    "end_time": "2027-01-03T08:30:00+05:45"
+  },
+  {
+    "id": "unknown::aew-collision-aew-collision::2027-01-03T00:00:00.000Z",
+    "league": "AEW COLLISION ",
+    "home_team": "AEW COLLISION",
+    "home_flag": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+    "away_team": "AEW COLLISION",
+    "away_flag": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+    "start_time": "2027-01-03T06:00:00+05:45",
+    "end_time": "2027-01-03T09:00:00+05:45"
+  },
+  {
+    "id": "basketball::atlanta-hawks-dallas-mavericks::2027-01-03T00:30:00.000Z",
+    "league": "NBA",
+    "home_team": "Atlanta Hawks",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3423/image",
+    "away_team": "Dallas Mavericks",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3411/image",
+    "start_time": "2027-01-03T06:30:00+05:45",
+    "end_time": "2027-01-03T09:00:00+05:45"
+  },
+  {
+    "id": "american-football::iowa-state-cyclones-lsu-tigers::2027-01-03T01:00:00.000Z",
+    "league": "NCAA Division FBS",
+    "home_team": "LSU Tigers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4284/image",
+    "away_team": "Iowa State Cyclones",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4374/image",
+    "start_time": "2027-01-03T06:50:00+05:45",
+    "end_time": "2027-01-03T10:10:00+05:45"
+  },
+  {
+    "id": "american-football::kansas-city-chiefs-los-angeles-chargers::2027-01-03T01:00:00.000Z",
+    "league": "NFL",
+    "home_team": "Los Angeles Chargers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/4429/image",
+    "away_team": "Kansas City Chiefs",
+    "away_flag": "https://img.sofascore.com/api/v1/team/4422/image",
+    "start_time": "2027-01-03T07:00:00+05:45",
+    "end_time": "2027-01-03T10:20:00+05:45"
+  },
+  {
+    "id": "basketball::chicago-bulls-los-angeles-lakers::2027-01-03T01:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Chicago Bulls",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3409/image",
+    "away_team": "Los Angeles Lakers",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3427/image",
+    "start_time": "2027-01-03T07:00:00+05:45",
+    "end_time": "2027-01-03T09:30:00+05:45"
+  },
+  {
+    "id": "basketball::new-mexico-lobos-utep-miners::2027-01-03T01:00:00.000Z",
+    "league": "NCAA Men's Division I",
+    "home_team": "UTEP Miners",
+    "home_flag": "https://img.sofascore.com/api/v1/team/41208/image",
+    "away_team": "New Mexico Lobos",
+    "away_flag": "https://img.sofascore.com/api/v1/team/41214/image",
+    "start_time": "2027-01-03T07:00:00+05:45",
+    "end_time": "2027-01-03T09:30:00+05:45"
+  },
+  {
+    "id": "basketball::oklahoma-city-thunder-utah-jazz::2027-01-03T01:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Oklahoma City Thunder",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3418/image",
+    "away_team": "Utah Jazz",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3434/image",
+    "start_time": "2027-01-03T07:00:00+05:45",
+    "end_time": "2027-01-03T09:30:00+05:45"
+  },
+  {
+    "id": "hockey::chicago-blackhawks-dallas-stars::2027-01-03T01:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Dallas Stars",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3684/image",
+    "away_team": "Chicago Blackhawks",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3681/image",
+    "start_time": "2027-01-03T07:00:00+05:45",
+    "end_time": "2027-01-03T09:30:00+05:45"
+  },
+  {
+    "id": "unknown::charros-de-jalisco-tomateros-de-culiacan::2027-01-03T01:00:00.000Z",
+    "league": "Liga Mexicana del Pacifico",
+    "home_team": "Tomateros de Culiacán",
+    "home_flag": "https://img.sofascore.com/api/v1/team/189177/image",
+    "away_team": "Charros de Jalisco",
+    "away_flag": "https://img.sofascore.com/api/v1/team/407245/image",
+    "start_time": "2027-01-03T07:05:00+05:45",
+    "end_time": "2027-01-03T10:05:00+05:45"
+  },
+  {
+    "id": "basketball::brooklyn-nets-golden-state-warriors::2027-01-03T01:30:00.000Z",
+    "league": "NBA",
+    "home_team": "Golden State Warriors",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3428/image",
+    "away_team": "Brooklyn Nets",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3436/image",
+    "start_time": "2027-01-03T07:30:00+05:45",
+    "end_time": "2027-01-03T10:00:00+05:45"
+  },
+  {
+    "id": "hockey::canada-u20-slovakia-u20::2027-01-03T01:30:00.000Z",
+    "league": "World Junior Ice Hockey Championships",
+    "home_team": "Canada U20",
+    "home_flag": "https://img.sofascore.com/api/v1/team/39511/image",
+    "away_team": "Slovakia U20",
+    "away_flag": "https://img.sofascore.com/api/v1/team/7961/image",
+    "start_time": "2027-01-03T07:30:00+05:45",
+    "end_time": "2027-01-03T10:00:00+05:45"
+  },
+  {
+    "id": "basketball::phoenix-suns-sacramento-kings::2027-01-03T02:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Phoenix Suns",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3416/image",
+    "away_team": "Sacramento Kings",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3413/image",
+    "start_time": "2027-01-03T08:00:00+05:45",
+    "end_time": "2027-01-03T10:30:00+05:45"
+  },
+  {
+    "id": "hockey::los-angeles-kings-new-jersey-devils::2027-01-03T02:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Los Angeles Kings",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3688/image",
+    "away_team": "New Jersey Devils",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3704/image",
+    "start_time": "2027-01-03T08:00:00+05:45",
+    "end_time": "2027-01-03T10:30:00+05:45"
+  },
+  {
+    "id": "basketball::boston-celtics-portland-trail-blazers::2027-01-03T03:00:00.000Z",
+    "league": "NBA",
+    "home_team": "Portland Trail Blazers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/3414/image",
+    "away_team": "Boston Celtics",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3422/image",
+    "start_time": "2027-01-03T09:00:00+05:45",
+    "end_time": "2027-01-03T11:30:00+05:45"
+  },
+  {
+    "id": "hockey::colorado-avalanche-vegas-golden-knights::2027-01-03T03:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Vegas Golden Knights",
+    "home_flag": "https://img.sofascore.com/api/v1/team/257523/image",
+    "away_team": "Colorado Avalanche",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3682/image",
+    "start_time": "2027-01-03T09:00:00+05:45",
+    "end_time": "2027-01-03T11:30:00+05:45"
+  },
+  {
+    "id": "hockey::new-york-islanders-seattle-kraken::2027-01-03T03:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Seattle Kraken",
+    "home_flag": "https://img.sofascore.com/api/v1/team/381707/image",
+    "away_team": "New York Islanders",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3703/image",
+    "start_time": "2027-01-03T09:00:00+05:45",
+    "end_time": "2027-01-03T11:30:00+05:45"
+  },
+  {
+    "id": "hockey::utah-mammoth-vancouver-canucks::2027-01-03T03:00:00.000Z",
+    "league": "NHL",
+    "home_team": "Utah Mammoth",
+    "home_flag": "https://img.sofascore.com/api/v1/team/530472/image",
+    "away_team": "Vancouver Canucks",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3692/image",
+    "start_time": "2027-01-03T09:00:00+05:45",
+    "end_time": "2027-01-03T11:30:00+05:45"
+  },
+  {
+    "id": "basketball::new-zealand-breakers-perth-wildcats::2027-01-03T04:00:00.000Z",
+    "league": "NBL",
+    "home_team": "New Zealand Breakers",
+    "home_flag": "https://img.sofascore.com/api/v1/team/122090/image",
+    "away_team": "Perth Wildcats",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3609/image",
+    "start_time": "2027-01-03T10:00:00+05:45",
+    "end_time": "2027-01-03T12:30:00+05:45"
+  },
+  {
+    "id": "basketball::brisbane-bullets-melbourne-united::2027-01-03T06:00:00.000Z",
+    "league": "NBL",
+    "home_team": "Brisbane Bullets",
+    "home_flag": "https://img.sofascore.com/api/v1/team/233139/image",
+    "away_team": "Melbourne United",
+    "away_flag": "https://img.sofascore.com/api/v1/team/3608/image",
+    "start_time": "2027-01-03T12:00:00+05:45",
+    "end_time": "2027-01-03T14:30:00+05:45"
+  },
+  {
+    "id": "football::melbourne-victory-perth-glory::2027-01-03T06:00:00.000Z",
+    "league": "A-League Men",
+    "home_team": "Melbourne Victory",
+    "home_flag": "https://img.sofascore.com/api/v1/team/5970/image",
+    "away_team": "Perth Glory",
+    "away_flag": "https://img.sofascore.com/api/v1/team/2945/image",
+    "start_time": "2027-01-03T12:00:00+05:45",
+    "end_time": "2027-01-03T14:00:00+05:45"
   },
   {
     "id": "cricket::adelaide-strikers-sydney-sixers::2027-01-03T08:00:00.000Z",
@@ -277,7 +1267,7 @@
     "away_team": "Adelaide Strikers",
     "away_flag": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313465.logo.png",
     "start_time": "2027-01-03T14:00:00+05:45",
-    "end_time": "2027-01-03T18:00:00+05:45"
+    "end_time": "2027-01-03T18:15:00+05:45"
   },
   {
     "id": "cricket::england-south-africa::2027-01-03T08:30:00.000Z",
@@ -287,7 +1277,7 @@
     "away_team": "England",
     "away_flag": "https://aimages.willow.tv/teamLogos/england.png",
     "start_time": "2027-01-03T14:15:00+05:45",
-    "end_time": "2027-01-03T18:15:00+05:45"
+    "end_time": "2027-01-03T18:30:00+05:45"
   },
   {
     "id": "cricket::india-zimbabwe::2027-01-03T08:30:00.000Z",
