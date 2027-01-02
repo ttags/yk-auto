@@ -90,16 +90,6 @@
     "end_time": "2027-01-02T12:00:00+05:45"
   },
   {
-    "id": "football::brisbane-roar-sydney-fc::2027-01-02T06:00:00.000Z",
-    "league": "A-League Women",
-    "home_team": "Sydney FC",
-    "home_flag": "https://img.sofascore.com/api/v1/team/174106/image",
-    "away_team": "Brisbane Roar",
-    "away_flag": "https://img.sofascore.com/api/v1/team/174078/image",
-    "start_time": "2027-01-02T11:50:00+05:45",
-    "end_time": "2027-01-02T13:50:00+05:45"
-  },
-  {
     "id": "football::canberra-united-melbourne-victory::2027-01-02T06:00:00.000Z",
     "league": "A-League Women",
     "home_team": "Canberra United",
@@ -167,7 +157,7 @@
     "away_team": "Brisbane Roar",
     "away_flag": "https://assets.footylogos.com/logos/brisbane-roar/brisbane-roar-logo-footylogos.svg",
     "start_time": "2027-01-02T14:25:00+05:45",
-    "end_time": "2027-01-02T16:25:00+05:45"
+    "end_time": "2027-01-02T16:40:00+05:45"
   },
   {
     "id": "basketball::adelaide-36ers-south-east-melbourne-phoenix::2027-01-02T08:30:00.000Z",
